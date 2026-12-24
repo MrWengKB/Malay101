@@ -42,10 +42,11 @@ tools/check.mjs       consistency check: node tools/check.mjs
 
 | Module | Chapters |
 | :--- | :--- |
-| **M1 Syntax Skeleton** | sounds · word order · pronouns · negation · aspect |
+| **M1 Syntax Skeleton** | sounds · word order · pronouns · negation · aspect and helping words · questions · prepositions · comparison · joining words |
 | **M2 The Affix Engine** | ber- · ter- · meN- · di- and the zero passive · -kan and -i |
 | **M3 Nominalization & Discourse** | noun builders · particles · doubling |
 | **M4 Register Shift** | two registers · affixes that disappear · contractions |
+| **M5 Numbers, Time & Manners** | numbers · time · politeness and reactions |
 
 Routes: `#/credits`, `#/m1`, `#/m2/men`, `#/roots/ajar`, `#/loanwords`, `#/drill`, `#/drill/syntax`.
 

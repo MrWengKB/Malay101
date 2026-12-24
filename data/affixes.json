@@ -128,6 +128,17 @@
 { "root": "tadbir", "en": "administer", "zh": "管理", "rule": "keep" }, { "root": "tafsir", "en": "interpret", "zh": "诠释", "rule": "keep" }, { "root": "ternak", "en": "breed (animals)", "zh": "饲养", "rule": "keep" }
 ],
 "words": [
+{ "word": "kedua", "root": "dua", "breakdown": ["ke-", "dua"], "gloss_en": "second", "gloss_zh": "第二", "module_ref": "M5-num" },
+{ "word": "ketiga", "root": "tiga", "breakdown": ["ke-", "tiga"], "gloss_en": "third", "gloss_zh": "第三", "module_ref": "M5-num" },
+{ "word": "kedua-dua", "root": "dua", "breakdown": ["ke-", "dua × 2"], "gloss_en": "both", "gloss_zh": "两个都", "module_ref": "M5-num" },
+{ "word": "ketiga-tiga", "root": "tiga", "breakdown": ["ke-", "tiga × 2"], "gloss_en": "all three", "gloss_zh": "三个都", "module_ref": "M5-num" },
+{ "word": "pertiga", "root": "tiga", "breakdown": ["per-", "tiga"], "gloss_en": "third (⅓)", "gloss_zh": "三分之一", "module_ref": "M5-num" },
+{ "word": "setinggi", "root": "tinggi", "breakdown": ["se-", "tinggi"], "gloss_en": "as tall as", "gloss_zh": "跟…一样高", "module_ref": "M1-cmp" },
+{ "word": "termurah", "root": "murah", "breakdown": ["ter-", "murah"], "gloss_en": "cheapest", "gloss_zh": "最便宜", "module_ref": "M2-ter" },
+{ "word": "terbaik", "root": "baik", "breakdown": ["ter-", "baik"], "gloss_en": "best", "gloss_zh": "最好", "module_ref": "M2-ter" },
+{ "word": "menunggu", "root": "tunggu", "breakdown": ["men-", "tunggu"], "gloss_en": "to wait", "gloss_zh": "等", "module_ref": "M2-men" },
+{ "word": "memandu", "root": "pandu", "breakdown": ["mem-", "pandu"], "gloss_en": "to drive", "gloss_zh": "开车", "module_ref": "M2-men" },
+{ "word": "mendapat", "root": "dapat", "breakdown": ["men-", "dapat"], "gloss_en": "to get", "gloss_zh": "得到", "module_ref": "M2-men" },
 { "word": "berpasangan", "root": "pasang", "breakdown": ["ber-", "pasang", "-an"], "gloss_en": "in pairs", "gloss_zh": "成对", "module_ref": "M2-ber" },
 { "word": "berdatangan", "root": "datang", "breakdown": ["ber-", "datang", "-an"], "gloss_en": "to arrive one after another", "gloss_zh": "纷纷到来", "module_ref": "M2-ber", "dict": false },
 { "word": "berdasarkan", "root": "dasar", "breakdown": ["ber-", "dasar", "-kan"], "gloss_en": "based on", "gloss_zh": "根据", "module_ref": "M2-ber" },

@@ -1,6 +1,6 @@
 {
 "modules": [
-{ "id": "m1", "code": "M1", "title": "Syntax Skeleton", "lead": "Sounds, word order, pronouns, negation and aspect. After this module you can build a correct plain sentence.", "chapters": [
+{ "id": "m1", "code": "M1", "title": "Syntax Skeleton", "lead": "Sounds, word order, pronouns, negation, aspect, questions, prepositions, comparison and joining words. After this module you can build a correct plain sentence.", "chapters": [
 
 { "id": "sounds", "ref": "M1-sounds", "title": "Spelling and sound", "blocks": [
 { "type": "text", "t": "Malay spelling is almost fully regular. Only one letter hides two sounds: *e*. Switch on the **é Helper** in the header to see which is which." },
@@ -59,6 +59,20 @@
 { "id": "ord-8", "baku": "Beliau tinggal di rumah kuning itu.", "gloss_literal": "3SG.HON live at house yellow that", "colloquial": "Dia tinggal kat rumah kuning tu.", "colloquial_literal": "3SG live at house yellow that", "gloss_en": "He/she lives in that yellow house.", "gloss_zh": "他/她住在那座黄色的房子里。", "source": "10657698/imperiex" },
 { "id": "ord-9", "baku": "Tolong berikan saya sehelai kertas.", "gloss_literal": "help give.KAN 1SG one.CLF paper", "colloquial": "Tolong bagi saya sehelai kertas.", "colloquial_literal": "help give 1SG one.CLF paper", "gloss_en": "Please hand me a sheet of paper.", "gloss_zh": "请给我一张纸。", "source": "10655125/imperiex" }
 ] },
+{ "type": "text", "t": "*Ada* covers both “have” and “there is”. Its negative is *tiada* or *tidak ada*, spoken *tak ada*." },
+{ "type": "table", "head": ["Use of *ada*", "Example", "Chinese"], "zhCol": 2, "rows": [
+["have", "*Saya ada dua orang anak.* I have two children.", "有"],
+["there is", "*Ada orang di luar.* There is someone outside.", "有"],
+["be there, be in", "*Dia ada di rumah.* He/she is at home.", "在"],
+["none", "*Tiada masalah.* No problem.", "没有"]
+] },
+{ "type": "text", "t": "Formal Malay does have two words for “is”. Use *ialah* before a person or thing, and *adalah* before a quality or a preposition. Speech usually leaves both out." },
+{ "type": "examples", "items": [
+{ "id": "order-is-1", "baku": "Iskandar ialah kawan baik saya.", "gloss_literal": "Iskandar be friend good 1SG", "colloquial": "Iskandar kawan baik saya.", "colloquial_literal": "Iskandar friend good 1SG", "gloss_en": "Iskandar is my best friend.", "gloss_zh": "Iskandar 是我最好的朋友。", "source": "5491981/Adou_Fr" },
+{ "id": "order-is-2", "baku": "Hadiah ini adalah untuk ibu saya.", "gloss_literal": "gift this be for mother 1SG", "colloquial": "Hadiah ni untuk mak saya.", "colloquial_literal": "gift this for mum 1SG", "gloss_en": "This gift is for my mother.", "gloss_zh": "这份礼物是给我妈妈的。" },
+{ "id": "order-is-3", "baku": "Ada sedikit susu di dalam botol itu.", "gloss_literal": "there.is a.little milk at inside bottle that", "colloquial": "Ada sikit susu dalam botol tu.", "colloquial_literal": "there.is a.little milk inside bottle that", "gloss_en": "There is a little milk in the bottle.", "gloss_zh": "那个瓶子里有一点牛奶。", "source": "10655085/imperiex" }
+] },
+{ "type": "text", "t": "To say how something is done, put a quality after the verb, often with *dengan*: *berjalan cepat* walk fast, *dengan cepat* quickly. Some are doubled: *perlahan-lahan* slowly." },
 { "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["Measure words work like 量词: *tiga orang pelajar* = 三个学生. *Se-* is 一.", "*Yang* does the job of 的, but the description comes after the noun."] },
 { "type": "table", "zh": true, "caption": "Compounds that are Chinese in reverse: the main word comes first", "head": ["Malay", "Literally", "Chinese", "English"], "rows": [
 ["*kereta api*", "vehicle + fire", "火车", "train"],
@@ -86,7 +100,7 @@
 ["they", "*mereka*", "*mereka*", "*diorang*"]
 ] },
 { "type": "text", "t": "With strangers and elders, Malaysians avoid “you” and use a title instead: *encik*, *puan*, *cikgu*, *abang*, *kakak*. Short forms attach to the noun: *bukuku* my book, *bukumu* your book, *bukunya* his/her book." },
-{"type": "text", "t": "*Dia* does not show sex, and neither does *adik* or *anak*. Add *lelaki* (male) or *perempuan* (female) when it matters: *adik lelaki* younger brother, *adik perempuan* younger sister."},
+{"type": "text", "t": "*Dia* does not show sex, and neither does *adik* or *anak*. Add *lelaki* (male) or *perempuan* (female) when it matters: *adik lelaki* younger brother, *adik perempuan* younger sister. For animals, use *jantan* (male) and *betina* (female): *ayam jantan* rooster, *ayam betina* hen."},
 {"type": "text", "t": "In news and other writing, *ia* also means he/she, and often “it”. It is used as the subject; after a verb or a preposition, use *dia*."},
 {"type": "text", "t": "*Aku* and *engkau* can also attach to the front of a bare verb, often in songs and messages: *Surat itu sudah kubaca* I have read that letter. *Sudah kaubaca?* Have you read it?"},
 {"type": "text", "t": "Polite speech often leaves out both “I” and “you”. A shop assistant asks *Boleh dibantu?* “Can I help you?”, literally “can be helped?”"},
@@ -98,8 +112,22 @@
 { "id": "pro-5", "baku": "Kami berdua suka bermain golf.", "gloss_literal": "1PL.EXCL ber.two like ber.play golf", "colloquial": "Kitorang berdua suka main golf.", "colloquial_literal": "1PL.EXCL ber.two like play golf", "gloss_en": "We both like playing golf.", "gloss_zh": "我们俩都喜欢打高尔夫。", "source": "9700645/imperiex" },
 { "id": "pro-6", "baku": "Sudah lama kita tidak berjumpa.", "gloss_literal": "already long 1PL.INCL not ber.meet", "colloquial": "Lama dah kita tak jumpa.", "colloquial_literal": "long already 1PL.INCL not meet", "gloss_en": "It's been ages since we last met.", "gloss_zh": "咱们好久没见了。", "source": "10656052/imperiex" }
 ] },
-{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["*Kita* is northern Mandarin 咱们. *Kami* is 我们 when it leaves the listener out."] },
-{ "type": "callout", "lang": "JP", "title": "Compared with Japanese and Korean", "items": ["Using a title instead of “you” is the same habit as 先生 or 선생님."] }
+{ "type": "table", "caption": "Mine and self", "head": ["Meaning", "Malay", "Example", "Chinese"], "zhCol": 3, "rows": [
+["mine, yours", "*milik* (formal) · *punya* (spoken)", "*Buku ini milik saya.* · *Buku ni saya punya.* This book is mine.", "我的"],
+["oneself", "*diri*", "*menjaga diri* take care of oneself", "自己"],
+["by oneself, one's own", "*sendiri*", "*Saya masak sendiri.* I cook it myself. · *rumah sendiri* one's own house", "自己"],
+["alone", "*seorang diri*", "*tinggal seorang diri* live alone", "独自"]
+] },
+{ "type": "table", "caption": "Here and there", "head": ["Place", "Where", "Chinese"], "zhCol": 2, "rows": [
+["*di sini*", "here, near me", "这里"],
+["*di situ*", "there, near you, or a place just mentioned", "那里"],
+["*di sana*", "over there, far from both of us", "那边"]
+] },
+{ "type": "examples", "items": [
+{ "id": "pro-self-1", "baku": "Saya sedang bercakap tentang diri saya sendiri.", "gloss_literal": "1SG PROG ber.talk about self 1SG own", "colloquial": "Saya tengah cakap pasal diri saya sendiri.", "colloquial_literal": "1SG PROG talk about self 1SG own", "gloss_en": "I'm talking about myself.", "gloss_zh": "我在说我自己。", "source": "9686840/imperiex" }
+] },
+{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["*Kita* is northern Mandarin 咱们. *Kami* is 我们 when it leaves the listener out.", "*Saya punya buku* for “my book” follows 我的书, but it is bazaar Malay. The standard form is *buku saya*."] },
+{ "type": "callout", "lang": "JP", "title": "Compared with Japanese and Korean", "items": ["Using a title instead of “you” is the same habit as 先生 or 선생님.", "*Sini*, *situ*, *sana* split like ここ, そこ, あそこ and 여기, 거기, 저기."] }
 ] },
 
 { "id": "negation", "ref": "M1-neg", "title": "Negation: tidak, bukan, belum, jangan", "blocks": [
@@ -122,7 +150,7 @@
 { "type": "callout", "lang": "KR", "title": "Compared with Korean, Japanese and German", "items": ["*Tidak* and *bukan* split like Korean 안 and 아니다, or Japanese ～ない and ～じゃない.", "German _nicht_ and _kein_ split too, but along a different line."] }
 ] },
 
-{ "id": "aspect", "ref": "M1-asp", "title": "Aspect markers", "blocks": [
+{ "id": "aspect", "ref": "M1-asp", "title": "Aspect markers and helping words", "blocks": [
 { "type": "text", "t": "Verbs have no tense. A marker before the verb says where you are in the action, and time words such as *semalam* (yesterday) and *esok* (tomorrow) do the rest. Leave the marker out when the time is already clear." },
 { "type": "table", "head": ["Marker", "Meaning", "Example", "Chinese"], "zhCol": 3, "rows": [
 ["*sudah* · *telah* (written)", "done, already", "*sudah makan* has eaten", "了 / 已经"],
@@ -143,7 +171,156 @@
 { "id": "asp-7", "baku": "Saya baru balik dari Kuala Lumpur.", "gloss_literal": "1SG just go.back from Kuala Lumpur", "colloquial": "Saya baru balik dari KL.", "colloquial_literal": "1SG just go.back from KL", "gloss_en": "I just came back from Kuala Lumpur.", "gloss_zh": "我刚从吉隆坡回来。", "source": "5900189/Adou_Fr" },
 { "id": "asp-8", "baku": "Saya akan berkahwin pada bulan Oktober.", "gloss_literal": "1SG will ber.marry on month October", "colloquial": "Saya nak kahwin bulan Oktober.", "colloquial_literal": "1SG going.to marry month October", "gloss_en": "I'm getting married in October.", "gloss_zh": "我十月要结婚了。", "source": "10653680/imperiex" },
 { "id": "asp-9", "baku": "Saya pernah mendengarnya sebelum ini.", "gloss_literal": "1SG ever meN.hear.3SG before this", "colloquial": "Saya pernah dengar sebelum ni.", "colloquial_literal": "1SG ever hear before this", "gloss_en": "I have heard of it before.", "gloss_zh": "我以前听说过。", "source": "9683010/imperiex" }
-] }
+] },
+{ "type": "text", "t": "*Baru* can also mean “only then”: *Makan dahulu, baru pergi.* Eat first, and only then go." },
+{ "type": "table", "caption": "Can, must, want", "head": ["Helping word", "Meaning", "Example", "Chinese"], "zhCol": 3, "rows": [
+["*boleh*", "can, may", "*boleh masuk* may come in", "可以 / 会"],
+["*dapat*", "be able to, manage to", "*tidak dapat tidur* cannot sleep", "能"],
+["*hendak* · *mahu*", "want to", "*hendak makan* want to eat", "要"],
+["*mesti*", "must", "*mesti pergi* must go", "必须 / 一定"],
+["*perlu*", "need to", "*perlu tunggu* need to wait", "需要"],
+["*patut*", "should", "*patut tidur* should sleep", "应该"],
+["*kena* (spoken)", "have to", "*kena bayar* have to pay", "得"],
+["*tidak perlu* · *tak payah* (spoken)", "don't have to", "*tidak perlu bayar* no need to pay", "不用"]
+] },
+{ "type": "text", "t": "*Habis* means finished or used up. Before a verb it says the action is over: *habis kerja* finish work." },
+{ "type": "examples", "items": [
+{ "id": "help-1", "baku": "Saya mesti pergi ke kelas.", "gloss_literal": "1SG must go to class", "colloquial": "Saya kena pergi kelas.", "colloquial_literal": "1SG must go class", "gloss_en": "I have to go to class.", "gloss_zh": "我得去上课。", "source": "10183617/Kazuki278" },
+{ "id": "help-2", "baku": "Saya tidak boleh memandu.", "gloss_literal": "1SG not can meN.drive", "colloquial": "Saya tak boleh memandu.", "colloquial_literal": "1SG not can meN.drive", "gloss_en": "I can't drive.", "gloss_zh": "我不能开车。", "source": "10162972/Kazuki278" },
+{ "id": "help-3", "baku": "Awak tidak perlu datang esok.", "gloss_literal": "2SG not need come tomorrow", "colloquial": "Awak tak payah datang esok.", "colloquial_literal": "2SG not need come tomorrow", "gloss_en": "You don't have to come tomorrow.", "gloss_zh": "你明天不用来。" },
+{ "id": "help-4", "baku": "Nasi sudah habis.", "gloss_literal": "rice already finished", "colloquial": "Nasi dah habis.", "colloquial_literal": "rice already finished", "gloss_en": "The rice is finished.", "gloss_zh": "饭没了。" }
+] },
+{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["*Baru* covers both 刚 (*baru sampai* 刚到) and 才 (*baru pergi* 才去).", "*Habis kerja* is close to 做完工作, but *habis* comes before the verb."] }
+] },
+
+{ "id": "questions", "ref": "M1-ques", "title": "Questions and answers", "blocks": [
+{ "type": "text", "t": "The question word can stay where the answer would go: *Awak tinggal di mana?* It can also move to the front, and formal Malay then often adds [-kah]: *Di manakah awak tinggal?*" },
+{ "type": "table", "head": ["Question word", "Asks for", "Example", "Chinese"], "zhCol": 3, "rows": [
+["*apa*", "what", "*Apa ini?* What is this?", "什么"],
+["*siapa*", "who, whose", "*Siapa nama awak?* What is your name? · *buku siapa* whose book", "谁"],
+["*yang mana*", "which one", "*Awak suka yang mana?* Which one do you like?", "哪个"],
+["*di mana* · *ke mana* · *dari mana*", "where, where to, where from", "*Awak hendak ke mana?* Where are you going?", "哪里"],
+["*bila*", "when", "*Bila awak sampai?* When did you arrive?", "什么时候"],
+["*berapa*", "how many, how much", "*Berapa orang?* How many people?", "几 / 多少"],
+["*mengapa* · *kenapa*", "why", "*Mengapa lambat?* Why so late?", "为什么"],
+["*bagaimana*", "how", "*Bagaimana rasanya?* How does it taste?", "怎么 / 怎么样"]
+] },
+{ "type": "text", "t": "A yes/no question needs only a rising voice. Formal Malay can put *adakah* in front. Speech often adds *tak* or *ke* at the end: *Awak nak tak?* Do you want it?" },
+{ "type": "table", "caption": "The answer repeats the key word", "head": ["Question", "Yes", "No", "Chinese"], "zhCol": 3, "rows": [
+["*Awak minum kopi?* Do you drink coffee?", "*Ya.* · *Minum.*", "*Tidak.*", "喝 / 不喝"],
+["*Boleh?* Can I?", "*Boleh.*", "*Tidak boleh.*", "可以 / 不可以"],
+["*Sudah makan?* Have you eaten?", "*Sudah.*", "*Belum.*", "吃了 / 还没"],
+["*Ini buku awak?* Is this your book?", "*Ya.*", "*Bukan.*", "是 / 不是"],
+["*Ada masa?* Do you have time?", "*Ada.*", "*Tiada.*", "有 / 没有"]
+] },
+{ "type": "examples", "items": [
+{ "id": "ques-1", "baku": "Awak tinggal di mana?", "gloss_literal": "2SG live at where", "colloquial": "Awak tinggal kat mana?", "colloquial_literal": "2SG live at where", "gloss_en": "Where do you live?", "gloss_zh": "你住在哪里？" },
+{ "id": "ques-2", "baku": "Siapa ada di rumah?", "gloss_literal": "who be.present at house", "colloquial": "Siapa ada kat rumah?", "colloquial_literal": "who be.present at house", "gloss_en": "Who's at home?", "gloss_zh": "谁在家？", "source": "5900191/Adou_Fr" },
+{ "id": "ques-3", "baku": "Berapakah harga baju ini?", "gloss_literal": "how.much.KAH price shirt this", "colloquial": "Berapa harga baju ni?", "colloquial_literal": "how.much price shirt this", "gloss_en": "How much is this shirt?", "gloss_zh": "这件衣服多少钱？" },
+{ "id": "ques-4", "baku": "Adakah awak sudah makan?", "gloss_literal": "Q 2SG already eat", "colloquial": "Awak dah makan?", "colloquial_literal": "2SG already eat", "gloss_en": "Have you eaten?", "gloss_zh": "你吃了吗？" },
+{ "id": "ques-5", "baku": "Bolehkah saya masuk?", "gloss_literal": "can.KAH 1SG enter", "colloquial": "Boleh saya masuk?", "colloquial_literal": "can 1SG enter", "gloss_en": "May I come in?", "gloss_zh": "我可以进来吗？" },
+{ "id": "ques-6", "baku": "Dia guru, bukan?", "gloss_literal": "3SG teacher not", "colloquial": "Dia cikgu, kan?", "colloquial_literal": "3SG teacher right", "gloss_en": "He/she is a teacher, right?", "gloss_zh": "他/她是老师，对吧？" }
+] },
+{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["The question word can stay in place, as in Chinese: *Awak tinggal di mana?* = 你住在哪里？", "Repeating the word is the natural answer: *Boleh? Boleh.* = 可以吗？可以。", "Spoken *Boleh tak?* is close to 可不可以？"] }
+] },
+
+{ "id": "prepositions", "ref": "M1-prep", "title": "Prepositions and position", "blocks": [
+{ "type": "table", "head": ["Word", "Use", "Example", "Chinese"], "zhCol": 3, "rows": [
+["*di*", "at, in (a place)", "*di rumah* at home", "在"],
+["*ke*", "to (a place)", "*ke pejabat* to the office", "到 / 去"],
+["*dari*", "from (a place or time)", "*dari Ipoh* from Ipoh · *dari pagi* since morning", "从"],
+["*daripada*", "from (a person), made of, than", "*surat daripada ibu* a letter from mother", "从 / 用 / 比"],
+["*kepada*", "to (a person)", "*kepada Ali* to Ali", "给"],
+["*pada*", "at, on (a time)", "*pada hari Isnin* on Monday", "在"],
+["*dengan*", "with, by", "*dengan kawan* with a friend · *dengan bas* by bus", "跟 / 用"],
+["*untuk*", "for", "*untuk awak* for you", "为 / 给"],
+["*tentang*", "about", "*tentang kerja* about work", "关于"],
+["*tanpa*", "without", "*tanpa gula* without sugar", "没有"]
+] },
+{ "type": "text", "t": "Speech uses *dari* for *daripada* too, and *kat* for *di*. *Kat* can also stand for *kepada*." },
+{ "type": "text", "t": "For an exact position, add a place word after *di*. Swap *di* for *ke* or *dari* to show movement: *ke dalam* into, *dari luar* from outside." },
+{ "type": "table", "head": ["Position", "Example", "English", "Chinese"], "zhCol": 3, "rows": [
+["*di atas*", "*di atas meja*", "on, above the table", "上面"],
+["*di bawah*", "*di bawah kerusi*", "under the chair", "下面"],
+["*di dalam*", "*di dalam beg*", "inside the bag", "里面"],
+["*di luar*", "*di luar rumah*", "outside the house", "外面"],
+["*di depan* · *di hadapan*", "*di depan kedai*", "in front of the shop", "前面"],
+["*di belakang*", "*di belakang pintu*", "behind the door", "后面"],
+["*di sebelah*", "*di sebelah bank*", "next to the bank", "旁边"],
+["*di antara*", "*di antara dua kereta*", "between two cars", "中间"]
+] },
+{ "type": "text", "t": "Write *di* and *ke* apart from a place, but join the prefix [di-] to a verb: *di rumah* at home, *dimakan* eaten." },
+{ "type": "examples", "items": [
+{ "id": "prep-1", "baku": "Buku itu di atas meja.", "gloss_literal": "book that at top table", "colloquial": "Buku tu atas meja.", "colloquial_literal": "book that top table", "gloss_en": "The book is on the table.", "gloss_zh": "那本书在桌子上。" },
+{ "id": "prep-2", "baku": "Saya mendapat surat daripada ibu saya.", "gloss_literal": "1SG meN.get letter from mother 1SG", "colloquial": "Saya dapat surat dari mak saya.", "colloquial_literal": "1SG get letter from mum 1SG", "gloss_en": "I got a letter from my mother.", "gloss_zh": "我收到了妈妈的信。" },
+{ "id": "prep-3", "baku": "Dia memberi buku itu kepada Ali.", "gloss_literal": "3SG meN.give book that to Ali", "colloquial": "Dia bagi buku tu kat Ali.", "colloquial_literal": "3SG give book that to Ali", "gloss_en": "He/she gave the book to Ali.", "gloss_zh": "他/她把那本书给了阿里。" },
+{ "id": "prep-4", "baku": "Meja ini dibuat daripada kayu.", "gloss_literal": "table this di.make from wood", "colloquial": "Meja ni dibuat dari kayu.", "colloquial_literal": "table this di.make from wood", "gloss_en": "This table is made of wood.", "gloss_zh": "这张桌子是木头做的。" },
+{ "id": "prep-5", "baku": "Kami pergi ke Melaka dengan bas.", "gloss_literal": "1PL.EXCL go to Malacca with bus", "colloquial": "Kitorang pergi Melaka naik bas.", "colloquial_literal": "1PL.EXCL go Malacca ride bus", "gloss_en": "We went to Malacca by bus.", "gloss_zh": "我们坐巴士去马六甲。" },
+{ "id": "prep-6", "baku": "Permaisuri itu berdiri di sebelah raja.", "gloss_literal": "queen that ber.stand at side king", "gloss_en": "The queen stood beside the king.", "gloss_zh": "王后站在国王旁边。", "source": "10778232/imperiex" }
+] },
+{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["The place word comes before the noun: *di atas meja* is “在上面桌子”, against 在桌子上.", "Chinese 从 covers both *dari* (places, times) and *daripada* (people)."] }
+] },
+
+{ "id": "comparison", "ref": "M1-cmp", "title": "Comparing and degree", "blocks": [
+{ "type": "table", "head": ["Meaning", "Pattern", "Example", "Chinese"], "zhCol": 3, "rows": [
+["more than", "*lebih* … *daripada*", "*lebih mahal daripada itu* more expensive than that", "比…更"],
+["less", "*kurang* …", "*kurang manis* less sweet", "没那么"],
+["as … as", "[se-] + quality · *sama* … *dengan*", "*setinggi Ali* · *sama tinggi dengan Ali* as tall as Ali", "跟…一样"],
+["most", "*paling* … · [ter-] + quality", "*paling murah* · *termurah* cheapest", "最"],
+["more and more", "*semakin* …", "*semakin mahal* more and more expensive", "越来越"],
+["the more, the more", "*makin* … *makin* …", "*makin lama makin mahal* the longer, the more expensive", "越…越…"]
+] },
+{ "type": "text", "t": "Better and best are regular: *baik* good, *lebih baik* better, *terbaik* or *paling baik* best." },
+{ "type": "table", "caption": "How much", "head": ["Word", "Place", "Example", "Chinese"], "zhCol": 3, "rows": [
+["*sangat*", "before the quality", "*sangat besar* very big", "很"],
+["*sekali*", "after the quality", "*besar sekali* very big", "非常"],
+["*agak*", "before", "*agak besar* rather big", "有点"],
+["*cukup*", "before", "*cukup besar* big enough", "够"],
+["*terlalu*", "before", "*terlalu besar* too big", "太"]
+] },
+{ "type": "examples", "items": [
+{ "id": "cmp-1", "baku": "Kereta api lebih cepat daripada bas.", "gloss_literal": "car fire more fast than bus", "colloquial": "Kereta api lagi cepat dari bas.", "colloquial_literal": "car fire more fast than bus", "gloss_en": "Trains are faster than buses.", "gloss_zh": "火车比巴士快。" },
+{ "id": "cmp-2", "baku": "Jam kamu lebih mahal daripada jam saya.", "gloss_literal": "watch 2SG more expensive than watch 1SG", "colloquial": "Jam kau lagi mahal dari jam aku.", "colloquial_literal": "watch 2SG more expensive than watch 1SG", "gloss_en": "Your watch is more expensive than mine.", "gloss_zh": "你的手表比我的贵。", "source_colloquial": "9688110/imperiex" },
+{ "id": "cmp-3", "baku": "Adik saya setinggi saya.", "gloss_literal": "younger.sibling 1SG se.tall 1SG", "colloquial": "Adik saya sama tinggi dengan saya.", "colloquial_literal": "younger.sibling 1SG same tall with 1SG", "gloss_en": "My younger brother/sister is as tall as me.", "gloss_zh": "我弟弟/妹妹跟我一样高。" },
+{ "id": "cmp-4", "baku": "Ini kedai yang paling murah.", "gloss_literal": "this shop REL most cheap", "colloquial": "Ni kedai paling murah.", "colloquial_literal": "this shop most cheap", "gloss_en": "This is the cheapest shop.", "gloss_zh": "这是最便宜的店。" },
+{ "id": "cmp-5", "baku": "Cuaca semakin panas.", "gloss_literal": "weather increasingly hot", "colloquial": "Cuaca makin panas.", "colloquial_literal": "weather increasingly hot", "gloss_en": "The weather is getting hotter.", "gloss_zh": "天气越来越热。" }
+] },
+{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["The thing you compare with comes last: *Ali lebih tinggi daripada saya* = 阿里比我高.", "*Lebih* cannot be left out, although 比 alone is enough in Chinese."] }
+] },
+
+{ "id": "joining", "ref": "M1-join", "title": "Joining words and clauses", "blocks": [
+{ "type": "text", "t": "Put the joining word in front of the clause. The word order inside the clause does not change." },
+{ "type": "table", "head": ["Word", "Meaning", "Example", "Chinese"], "zhCol": 3, "rows": [
+["*dan*", "and", "*teh dan kopi* tea and coffee", "和"],
+["*atau*", "or", "*teh atau kopi* tea or coffee", "或者 / 还是"],
+["*tetapi*", "but", "*murah tetapi baik* cheap but good", "但是"],
+["*jadi*", "so", "*Hujan, jadi kami balik.* It rained, so we went back.", "所以"],
+["*kerana*", "because", "*kerana hujan* because of rain", "因为"],
+["*supaya*", "so that", "*supaya tidak lupa* so as not to forget", "以便 / 免得"],
+["*jika* · *kalau*", "if", "*kalau hujan* if it rains", "如果"],
+["*walaupun*", "although", "*walaupun mahal* although it is expensive", "虽然"]
+] },
+{ "type": "table", "caption": "Time", "head": ["Word", "Meaning", "Example", "Chinese"], "zhCol": 3, "rows": [
+["*apabila*", "when", "*apabila dia sampai* when he/she arrives", "当…的时候"],
+["*semasa* · *ketika*", "while, during", "*semasa makan* while eating", "…的时候"],
+["*sambil*", "while also doing", "*makan sambil berjalan* eat while walking", "一边…一边"],
+["*sebelum*", "before", "*sebelum tidur* before sleeping", "…之前"],
+["*selepas*", "after", "*selepas makan* after eating", "…之后"],
+["*sejak*", "since", "*sejak semalam* since yesterday", "自从"],
+["*sehingga*", "until", "*sehingga malam* until night", "直到"]
+] },
+{ "type": "text", "t": "*Bila* asks “when?” and *apabila* joins two clauses. Speech uses *bila* for both." },
+{ "type": "text", "t": "*Yang* starts a clause that describes a noun: *orang yang menelefon saya* the person who phoned me. If the noun receives the action, the verb is bare after I, you or we: *buku yang saya beli* the book I bought." },
+{ "type": "link", "href": "#/m2/passive", "t": "Why the verb is bare: di- and the zero passive" },
+{ "type": "examples", "items": [
+{ "id": "join-1", "baku": "Saya lambat kerana hujan.", "gloss_literal": "1SG late because rain", "colloquial": "Saya lambat sebab hujan.", "colloquial_literal": "1SG late because rain", "gloss_en": "I'm late because of the rain.", "gloss_zh": "我因为下雨迟到了。" },
+{ "id": "join-2", "baku": "Saya mahu pergi, tetapi saya tiada wang.", "gloss_literal": "1SG want go but 1SG there.is.no money", "colloquial": "Saya nak pergi, tapi saya tak ada duit.", "colloquial_literal": "1SG want go but 1SG not have money", "gloss_en": "I want to go, but I don't have money.", "gloss_zh": "我想去，但是我没有钱。", "source": "5200278/Adou_Fr" },
+{ "id": "join-3", "baku": "Kalau hujan, kami tidak pergi.", "gloss_literal": "if rain 1PL.EXCL not go", "colloquial": "Kalau hujan, kitorang tak pergi.", "colloquial_literal": "if rain 1PL.EXCL not go", "gloss_en": "If it rains, we won't go.", "gloss_zh": "如果下雨，我们就不去。" },
+{ "id": "join-4", "baku": "Mereka berbual sambil meminum kopi.", "gloss_literal": "3PL ber.chat while meN.drink coffee", "colloquial": "Diorang berbual sambil minum kopi.", "colloquial_literal": "3PL ber.chat while drink coffee", "gloss_en": "They chatted while drinking coffee.", "gloss_zh": "他们一边喝咖啡一边聊天。", "source": "10657691/imperiex" },
+{ "id": "join-5", "baku": "Saya memerlukan peta supaya saya tidak sesat.", "gloss_literal": "1SG meN.need.KAN map so.that 1SG not lost", "colloquial": "Saya perlukan peta supaya tak sesat.", "colloquial_literal": "1SG need.KAN map so.that not lost", "gloss_en": "I need a map so that I don't get lost.", "gloss_zh": "我需要地图，免得迷路。", "source": "10700327/imperiex" },
+{ "id": "join-6", "baku": "Walaupun sudah tua, dia masih kuat.", "gloss_literal": "although already old 3SG still strong", "colloquial": "Walaupun dah tua, dia masih kuat.", "colloquial_literal": "although already old 3SG still strong", "gloss_en": "Although he/she is old, he/she is still strong.", "gloss_zh": "虽然他/她老了，但还很强壮。" }
+] },
+{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["One joining word is enough. *Walaupun* does not need a partner like 但, and *kerana* does not need 所以.", "Time words come before the clause: *sebelum makan* = 吃饭之前, *selepas makan* = 吃饭之后."] }
 ] }
 ] },
 
@@ -274,6 +451,7 @@
 ["[ke-] × 2 [-an]", "somewhat, -ish", "*kemerah-merahan* reddish"],
 ["verb + [meN-] verb", "each other", "*tolong-menolong* help one another"],
 ["sound change", "all sorts of, this way and that", "*sayur-mayur* all sorts of vegetables · *gerak-geri* movements, behaviour"],
+["noun × 2 [-an]", "all kinds of", "*buah-buahan* fruits · *sayur-sayuran* vegetables"],
 ["noun × 2 [-an]", "toy or imitation", "*orang-orangan* scarecrow · *rumah-rumahan* toy house"],
 ["fixed words", "learn them whole", "*kadang-kadang* sometimes · *kura-kura* tortoise"]
 ] },
@@ -345,8 +523,10 @@
 ["*bagaimana*", "*macam mana*", "how"],
 ["*seperti*", "*macam*", "like"],
 ["[-kah]", "*ke*", "question marker, after the word"],
+["*beri*", "*bagi*", "give"],
 ["*sangat mahal*", "*mahal sangat* · *mahal gila*", "very expensive"]
 ] },
+{ "type": "text", "t": "Spoken *bagi* also means “let”: *Bagi saya tengok* Let me see. In standard Malay *bagi* means “for”, and “let” is *biar*: *Biar saya lihat*." },
 { "type": "examples", "items": [
 { "id": "con-1", "baku": "Awak hendak pergi ke mana?", "gloss_literal": "2SG want go to where", "colloquial": "Awak nak pergi mana?", "colloquial_literal": "2SG want go where", "gloss_en": "Where are you going?", "gloss_zh": "你要去哪里？" },
 { "id": "con-2", "baku": "Saya hendak minum air sahaja.", "gloss_literal": "1SG want drink water only", "colloquial": "Saya nak minum air je.", "colloquial_literal": "1SG want drink water only", "gloss_en": "I just want some water.", "gloss_zh": "我只想喝水。" },
@@ -355,6 +535,109 @@
 { "id": "con-5", "baku": "Mengapa awak berhenti?", "gloss_literal": "why 2SG stop", "colloquial": "Kenapa awak berhenti?", "colloquial_literal": "why 2SG stop", "gloss_en": "Why did you stop?", "gloss_zh": "你为什么停下来？", "source": "10657665/imperiex" },
 { "id": "con-6", "baku": "Terima kasih kerana menolong saya!", "gloss_literal": "receive love because meN.help 1SG", "colloquial": "Terima kasih sebab tolong aku!", "colloquial_literal": "receive love because help 1SG", "gloss_en": "Thanks for helping me!", "gloss_zh": "谢谢你帮我！", "source_colloquial": "4977084/feudalism" }
 ] }
+] }
+] },
+
+{ "id": "m5", "code": "M5", "title": "Numbers, Time & Manners", "lead": "Counting, clock and calendar, and the small words of everyday courtesy.", "chapters": [
+
+{ "id": "numbers", "ref": "M5-num", "title": "Numbers", "blocks": [
+{ "type": "table", "head": ["Numbers", "Malay"], "rows": [
+["0–5", "*kosong* · *satu* · *dua* · *tiga* · *empat* · *lima*"],
+["6–10", "*enam* · *tujuh* · *lapan* · *sembilan* · *sepuluh*"],
+["11–19: *belas*", "*sebelas* 11 · *dua belas* 12 · *lima belas* 15"],
+["tens: *puluh*", "*dua puluh* 20 · *dua puluh lima* 25"],
+["hundreds: *ratus*", "*seratus* 100 · *tiga ratus empat puluh* 340"],
+["thousands: *ribu*", "*seribu* 1,000 · *dua ribu* 2,000"],
+["millions: *juta*", "*sejuta* 1,000,000 · *dua juta* 2,000,000"]
+] },
+{ "type": "text", "t": "One becomes [se-] in front of these units: *sepuluh*, *seratus*, *seribu*." },
+{ "type": "table", "caption": "Numbers at work", "head": ["Use", "Malay", "English", "Chinese"], "zhCol": 3, "rows": [
+["order", "*pertama* · *kedua* · *ketiga*", "first · second · third", "第一 · 第二 · 第三"],
+["the whole group", "*kedua-dua* · *ketiga-tiga*", "both · all three", "两个都 · 三个都"],
+["people together", "*berdua* · *bertiga*", "the two of … · the three of …", "两个人 · 三个人"],
+["times", "*sekali* · *dua kali*", "once · twice", "一次 · 两次"],
+["fractions", "*setengah* · *suku* · *tiga suku* · *dua pertiga*", "½ · ¼ · ¾ · ⅔", "一半 · 四分之一 · 四分之三 · 三分之二"],
+["decimals, percent", "*dua perpuluhan lima* · *sepuluh peratus*", "2.5 · 10%", "二点五 · 百分之十"],
+["large, vague", "*berpuluh-puluh* · *beratus-ratus*", "dozens of · hundreds of", "几十 · 几百"],
+["about", "*lebih kurang sepuluh*", "about ten", "大约十"]
+] },
+{ "type": "text", "t": "Position matters: *anak kedua* is the second child, *kedua-dua anak* is both children." },
+{ "type": "examples", "items": [
+{ "id": "num-1", "baku": "Ini ialah rumah ketiga saya.", "gloss_literal": "this be house third 1SG", "colloquial": "Ni rumah ketiga saya.", "colloquial_literal": "this house third 1SG", "gloss_en": "This is my third home.", "gloss_zh": "这是我的第三个家。", "source": "11029346/imperiex" },
+{ "id": "num-2", "baku": "Kedua-dua anak saya tinggal di Johor.", "gloss_literal": "both child 1SG live at Johor", "colloquial": "Dua-dua anak saya tinggal kat Johor.", "colloquial_literal": "both child 1SG live at Johor", "gloss_en": "Both my children live in Johor.", "gloss_zh": "我的两个孩子都住在柔佛。" },
+{ "id": "num-3", "baku": "Harganya tiga ringgit lima puluh sen.", "gloss_literal": "price.3SG three ringgit five ten sen", "gloss_en": "The price is RM3.50.", "gloss_zh": "价格是三令吉五十仙。" },
+{ "id": "num-4", "baku": "Saya telah melakukannya sebanyak tiga kali.", "gloss_literal": "1SG already meN.do.KAN.3SG as.many.as three time", "colloquial": "Saya dah buat tiga kali.", "colloquial_literal": "1SG already do three time", "gloss_en": "I have done it three times.", "gloss_zh": "我已经做过三次了。", "source": "10732586/imperiex" }
+] },
+{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["Tens and units work like Chinese: *dua puluh lima* = 二十五.", "There is no word for 万. Count in thousands: *sepuluh ribu* = 一万, *seratus ribu* = 十万, *sejuta* = 一百万.", "A zero in the middle is not said: *seratus lima* = 一百零五.", "Fractions name the top number first: *dua pertiga* = 三分之二."] }
+] },
+
+{ "id": "time", "ref": "M5-time", "title": "Time, days and months", "blocks": [
+{ "type": "text", "t": "*Pukul* gives the clock time and comes before the number. *Jam* after a number counts hours: *pukul dua* two o'clock, *dua jam* two hours." },
+{ "type": "table", "head": ["Clock", "Malay"], "rows": [
+["3:00", "*pukul tiga*"],
+["3:10", "*pukul tiga sepuluh minit*"],
+["3:30", "*pukul tiga setengah*"],
+["3:45", "*pukul tiga empat puluh lima minit*"]
+] },
+{ "type": "table", "head": ["Part of the day", "Roughly", "Example", "Chinese"], "zhCol": 3, "rows": [
+["*pagi*", "after midnight to late morning", "*pukul lapan pagi* 8 a.m.", "早上"],
+["*tengah hari*", "around noon", "*pukul dua belas tengah hari* 12 noon", "中午"],
+["*petang*", "afternoon to sunset", "*pukul lima petang* 5 p.m.", "下午"],
+["*malam*", "after dark", "*pukul sembilan malam* 9 p.m.", "晚上"]
+] },
+{ "type": "table", "caption": "Days and months", "head": ["", "Malay"], "rows": [
+["Monday to Sunday", "*Isnin* · *Selasa* · *Rabu* · *Khamis* · *Jumaat* · *Sabtu* · *Ahad*"],
+["January to June", "*Januari* · *Februari* · *Mac* · *April* · *Mei* · *Jun*"],
+["July to December", "*Julai* · *Ogos* · *September* · *Oktober* · *November* · *Disember*"]
+] },
+{ "type": "text", "t": "Say *hari Isnin* on Monday, *bulan Mac* in March. Dates run day, month, year: *31 Ogos 1957*." },
+{ "type": "table", "head": ["Past", "Now", "Coming", "Chinese"], "zhCol": 3, "rows": [
+["*semalam* yesterday", "*hari ini* today", "*esok* tomorrow · *lusa* the day after", "昨天 · 今天 · 明天 · 后天"],
+["*minggu lepas* last week", "*minggu ini* this week", "*minggu depan* next week", "上星期 · 这星期 · 下星期"],
+["*tahun lepas* last year", "*tahun ini* this year", "*tahun depan* next year", "去年 · 今年 · 明年"],
+["*tadi* a while ago", "*sekarang* now", "*nanti* later", "刚才 · 现在 · 等一下"]
+] },
+{ "type": "examples", "items": [
+{ "id": "time-1", "baku": "Tumpang tanya, pukul berapa sekarang?", "gloss_literal": "may.I ask strike how.many now", "colloquial": "Tumpang tanya, sekarang pukul berapa?", "colloquial_literal": "may.I ask now strike how.many", "gloss_en": "Excuse me, what time is it now?", "gloss_zh": "请问，现在几点？", "source": "9683017/imperiex" },
+{ "id": "time-2", "baku": "Saya bangun pada pukul enam pagi.", "gloss_literal": "1SG get.up at strike six morning", "colloquial": "Saya bangun pukul enam pagi.", "colloquial_literal": "1SG get.up strike six morning", "gloss_en": "I get up at six in the morning.", "gloss_zh": "我早上六点起床。" },
+{ "id": "time-3", "baku": "Mesyuarat itu pada hari Khamis, pukul tiga setengah petang.", "gloss_literal": "meeting that on day Thursday strike three half afternoon", "colloquial": "Mesyuarat tu hari Khamis, pukul tiga setengah petang.", "colloquial_literal": "meeting that day Thursday strike three half afternoon", "gloss_en": "The meeting is on Thursday at 3:30 in the afternoon.", "gloss_zh": "会议在星期四下午三点半。" },
+{ "id": "time-4", "baku": "Saya menunggu selama dua jam.", "gloss_literal": "1SG meN.wait for two hour", "colloquial": "Saya tunggu dua jam.", "colloquial_literal": "1SG wait two hour", "gloss_en": "I waited for two hours.", "gloss_zh": "我等了两个小时。" },
+{ "id": "time-5", "baku": "Khamis minggu depan ialah hari cuti.", "gloss_literal": "Thursday week front be day holiday", "colloquial": "Khamis minggu depan cuti.", "colloquial_literal": "Thursday week front holiday", "gloss_en": "Thursday next week is a holiday.", "gloss_zh": "下星期四是假日。", "source": "9714158/imperiex" }
+] },
+{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["*Pukul dua* and *dua jam* split like 两点 and 两个小时.", "*Depan* is 前, but in time it points to the future: *bulan depan* = 下个月, not 前一个月.", "The part of the day comes after the hour: *pukul lapan pagi* = 早上八点."] }
+] },
+
+{ "id": "polite", "ref": "M5-pol", "title": "Politeness and reactions", "blocks": [
+{ "type": "table", "head": ["Say", "When", "Chinese"], "zhCol": 2, "rows": [
+["*terima kasih*", "thank you", "谢谢"],
+["*sama-sama*", "you're welcome", "不客气"],
+["*maaf* · *minta maaf*", "sorry", "对不起"],
+["*tumpang tanya*", "excuse me, may I ask", "请问"],
+["*apa khabar?* · *khabar baik*", "how are you? · I'm fine", "你好吗？ · 我很好"],
+["*selamat pagi* · *selamat petang*", "good morning · good afternoon", "早安 · 下午好"],
+["*selamat jalan* · *selamat tinggal*", "goodbye, to the one leaving · to the one staying", "慢走 · 再见"]
+] },
+{ "type": "table", "head": ["“Please”", "Use", "Example", "Chinese"], "zhCol": 3, "rows": [
+["*sila*", "invite, or give a polite instruction", "*Sila duduk.* Please sit down.", "请"],
+["*jemput*", "invite a guest", "*Jemput makan.* Please eat.", "请"],
+["*tolong*", "ask someone to do something for you", "*Tolong buka pintu.* Please open the door.", "麻烦你 / 帮忙"]
+] },
+{ "type": "table", "head": ["Reaction", "Feeling", "Chinese"], "zhCol": 2, "rows": [
+["*alamak*", "oh no", "糟糕"],
+["*aduh*", "ouch", "哎哟"],
+["*wah*", "wow", "哇"],
+["*eh*", "surprise, or to get attention", "诶"],
+["*nah*", "here, take it", "喏"]
+] },
+{ "type": "text", "t": "A quality with [-nya] makes an exclamation: *Mahalnya!* How expensive!" },
+{ "type": "examples", "items": [
+{ "id": "pol-1", "baku": "Sila duduk.", "gloss_literal": "please sit", "colloquial": "Duduklah.", "colloquial_literal": "sit.LAH", "gloss_en": "Please sit down.", "gloss_zh": "请坐。" },
+{ "id": "pol-2", "baku": "Tolong tutup pintu itu.", "gloss_literal": "help close door that", "colloquial": "Tolong tutup pintu tu.", "colloquial_literal": "help close door that", "gloss_en": "Please close the door.", "gloss_zh": "麻烦你把门关上。" },
+{ "id": "pol-3", "baku": "Maaf, boleh awak ulang?", "gloss_literal": "sorry can 2SG repeat", "colloquial": "Maaf, boleh ulang?", "colloquial_literal": "sorry can repeat", "gloss_en": "Sorry, could you repeat that?", "gloss_zh": "对不起，你可以再说一遍吗？", "source": "1762784/Adou_Fr" },
+{ "id": "pol-4", "baku": "Boleh saya pergi dahulu?", "gloss_literal": "can 1SG go first", "colloquial": "Boleh saya pergi dulu?", "colloquial_literal": "can 1SG go first", "gloss_en": "May I go first?", "gloss_zh": "我可以先走吗？", "source": "10677811/imperiex" },
+{ "id": "pol-5", "baku": "Wah, sedapnya makanan ini!", "gloss_literal": "wow delicious.NYA eat.AN this", "colloquial": "Wah, sedapnya makanan ni!", "colloquial_literal": "wow delicious.NYA eat.AN this", "gloss_en": "Wow, this food is so delicious!", "gloss_zh": "哇，这食物真好吃！" }
+] },
+{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["*Sila* and *jemput* are 请 for an invitation. For a favour, 请帮我… is *tolong*.", "*Mahalnya!* works like 好贵啊！"] }
 ] }
 ] }
 ],
