@@ -273,7 +273,13 @@
 { "id": "red-4", "baku": "Hati-hati! Lantai basah.", "gloss_literal": "careful floor wet", "colloquial": "Jaga-jaga! Lantai basah.", "colloquial_literal": "careful floor wet", "gloss_en": "Be careful! The floor is wet.", "gloss_zh": "小心！地板是湿的。", "source": "10180840/Kazuki278" },
 { "id": "red-5", "baku": "Kita tidak perlu tergesa-gesa.", "gloss_literal": "1PL.INCL not need in.a.hurry", "colloquial": "Tak payah tergesa-gesa.", "colloquial_literal": "no need in.a.hurry", "gloss_en": "We don't have to hurry.", "gloss_zh": "咱们不用着急。", "source": "10653399/imperiex" }
 ] },
-{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["Casual doubling matches 走走, 看看.", "Thorough doubling matches 好好: *jaga baik-baik* = 好好照顾."] }
+{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["Doubled verbs share the same light, casual feel: *melihat-lihat* is 随便看看.", "Thorough doubling matches 好好: *jaga baik-baik* = 好好照顾."] },
+{ "type": "table", "zh": true, "caption": "Doubling in Malay and Chinese", "head": ["Sense", "Malay", "Chinese"], "rows": [
+["casually, for fun", "*jalan-jalan* stroll · *duduk-duduk* sit around · *melihat-lihat* look around", "逛逛 · 坐坐 · 随便看看"],
+["briefly, or give it a try", "doubling does not mean this", "等等 · 试试"],
+["again and again", "*berulang-ulang* repeatedly", "not with 看看; Chinese says 看了又看"],
+["several, various", "*buku-buku* books", "not 书书; a few nouns double to mean “every”: 人人, 天天"]
+] }
 ] }
 ] },
 
