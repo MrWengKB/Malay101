@@ -162,11 +162,11 @@
 { "id": "ter-1", "baku": "Pintu itu terbuka.", "gloss_literal": "door that ter.open", "colloquial": "Pintu tu terbuka.", "colloquial_literal": "door that ter.open", "gloss_en": "The door is open.", "gloss_zh": "那扇门开着。" },
 { "id": "ter-2", "baku": "Saya tertidur di dalam bas.", "gloss_literal": "1SG ter.sleep at inside bus", "colloquial": "Saya tertidur dalam bas.", "colloquial_literal": "1SG ter.sleep inside bus", "gloss_en": "I fell asleep on the bus.", "gloss_zh": "我在巴士上睡着了。" },
 { "id": "ter-3", "baku": "Ini bangunan tertinggi di Malaysia.", "gloss_literal": "this building ter.tall at Malaysia", "colloquial": "Ni bangunan paling tinggi kat Malaysia.", "colloquial_literal": "this building most tall at Malaysia", "gloss_en": "This is the tallest building in Malaysia.", "gloss_zh": "这是马来西亚最高的建筑。" },
-{ "id": "ter-4", "baku": "Beg ini tidak terangkat.", "gloss_literal": "bag this not ter.lift", "colloquial": "Beg ni tak terangkat.", "colloquial_literal": "bag this not ter.lift", "gloss_en": "This bag can't be lifted.", "gloss_zh": "这个包提不动。" },
+{ "id": "ter-4", "baku": "Beg ini tidak terangkat.", "gloss_literal": "bag this not ter.lift", "colloquial": "Beg ni tak terangkat.", "colloquial_literal": "bag this not ter.lift", "gloss_en": "This bag can't be lifted.", "gloss_zh": "这个包提不起来。" },
 { "id": "ter-5", "baku": "Alamak, saya terlupa membawa dompet!", "gloss_literal": "oh.no 1SG ter.forget meN.bring wallet", "colloquial": "Alamak, saya terlupa bawa dompet!", "colloquial_literal": "oh.no 1SG ter.forget bring wallet", "gloss_en": "Oh no, I forgot to bring my wallet!", "gloss_zh": "糟糕，我忘了带钱包！", "source_colloquial": "5200283/Adou_Fr" },
 { "id": "ter-6", "baku": "Dia selalu terlupa duitnya.", "gloss_literal": "3SG always ter.forget money.3SG", "colloquial": "Dia selalu terlupa duit dia.", "colloquial_literal": "3SG always ter.forget money 3SG", "gloss_en": "He or she always forgets their money.", "gloss_zh": "他老是把钱忘了。", "source": "10167102/Kazuki278" }
 ] },
-{ "type": "callout", "lang": "JP", "title": "Compared with Japanese and Chinese", "items": ["*Terbuka* against *membuka* is the pair 開く and 開ける.", "Accidental [ter-] covers much of ～てしまう.", "*Tidak ter-* for “cannot manage to” matches Chinese 提不动, 吃不完."] },
+{ "type": "callout", "lang": "JP", "title": "Compared with Japanese and Chinese", "items": ["*Terbuka* against *membuka* is the pair 開く and 開ける.", "Accidental [ter-] covers much of ～てしまう.", "*Tidak ter-* for “cannot manage to” matches Chinese 提不起来, 吃不完."] },
 { "type": "roots", "items": ["kenal", "tulis", "dengar", "besar"] }
 ] },
 

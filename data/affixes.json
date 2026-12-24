@@ -141,7 +141,7 @@
 { "word": "tertidur", "root": "tidur", "breakdown": ["ter-", "tidur"], "gloss_en": "to fall asleep", "gloss_zh": "睡着", "module_ref": "M2-ter" },
 { "word": "menidurkan", "root": "tidur", "breakdown": ["men-", "tidur", "-kan"], "gloss_en": "to put to sleep", "gloss_zh": "哄睡", "module_ref": "M2-val" },
 { "word": "tertinggi", "root": "tinggi", "breakdown": ["ter-", "tinggi"], "gloss_en": "tallest, highest", "gloss_zh": "最高", "module_ref": "M2-ter" },
-{ "word": "terangkat", "root": "angkat", "breakdown": ["ter-", "angkat"], "gloss_en": "lifted; able to be lifted", "gloss_zh": "提得动", "module_ref": "M2-ter" },
+{ "word": "terangkat", "root": "angkat", "breakdown": ["ter-", "angkat"], "gloss_en": "lifted; able to be lifted", "gloss_zh": "提得起来", "module_ref": "M2-ter" },
 { "word": "bangunan", "root": "bangun", "breakdown": ["bangun", "-an"], "gloss_en": "building", "gloss_zh": "建筑物", "module_ref": "M3-nom" },
 { "word": "memasak", "root": "masak", "breakdown": ["me-", "masak"], "gloss_en": "to cook", "gloss_zh": "煮", "module_ref": "M2-men" },
 { "word": "mencari", "root": "cari", "breakdown": ["men-", "cari"], "gloss_en": "to look for", "gloss_zh": "找", "module_ref": "M2-men" },
