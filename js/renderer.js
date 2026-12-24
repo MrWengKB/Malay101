@@ -83,7 +83,7 @@ export function example(x) {
 }
 function affix(id) {
   const a = db.affixes.affixes[id];
-  return `<p><span class="tag">${esc(a.label)}</span> ${esc(a.name)}</p>${a.tables.map(table).join('')}`
+  return `<p><span class="tag">${esc(a.label)}</span> ${esc(a.name)}</p>${a.caveat ? `<p>${rich(a.caveat)}</p>` : ''}${a.tables.map(table).join('')}`
     + (a.notes ? `<ul class="notes">${a.notes.map(n => `<li>${rich(n)}</li>`).join('')}</ul>` : '') + (a.callout ? callout(a.callout) : '');
 }
 export const rootCards = list => `<ul class="root">${list.map(r => `<li><a href="#/roots/${r.root}"><b>${plainMalay(r.root)}</b> ${esc(r.gloss_en)}${zh(r.gloss_zh)}<br><span class="meta">${r.derivatives.slice(0, 4).map(d => mark(d.word)).join(', ')} …</span></a></li>`).join('')}</ul>`;

@@ -26,7 +26,7 @@
 ["most, with qualities", "*terbesar* biggest · *tertinggi* tallest"]
 ] } ],
 "notes": ["Before r the prefix is [te-]: *terasa* be felt (*rasa*)."] },
-"men": { "label": "meN-", "name": "Active verb, usually with an object. The capital N stands for a nasal that adapts to the next sound.", "tables": [
+"men": { "label": "meN-", "name": "Active verb, usually with an object. The capital N stands for a nasal that adapts to the next sound.", "caveat": "A few common ones take no object: *menangis* cry, *menari* dance, *membesar* grow bigger. Add [-kan] or [-i] and an object is expected: *membesarkan anak* bring up a child.", "tables": [
 { "caption": "The nasal rule", "key": "nasal", "head": ["Root starts with", "Prefix", "First letter", "Examples"], "rows": [
 ["p", "[mem-]", "**p drops**", "*pukul* → *memukul* hit"],
 ["b, f, v", "[mem-]", "stays", "*baca* → *membaca* read"],
@@ -125,6 +125,8 @@
 { "root": "tadbir", "en": "administer", "zh": "管理", "rule": "keep" }, { "root": "tafsir", "en": "interpret", "zh": "诠释", "rule": "keep" }, { "root": "ternak", "en": "breed (animals)", "zh": "饲养", "rule": "keep" }
 ],
 "words": [
+{ "word": "menangis", "root": "tangis", "breakdown": ["men-", "tangis"], "gloss_en": "to cry", "gloss_zh": "哭", "module_ref": "M2-men" },
+{ "word": "menari", "root": "tari", "breakdown": ["men-", "tari"], "gloss_en": "to dance", "gloss_zh": "跳舞", "module_ref": "M2-men" },
 { "word": "membeli", "root": "beli", "breakdown": ["mem-", "beli"], "gloss_en": "to buy", "gloss_zh": "买", "module_ref": "M2-men" },
 { "word": "membelikan", "root": "beli", "breakdown": ["mem-", "beli", "-kan"], "gloss_en": "to buy for someone", "gloss_zh": "给…买", "module_ref": "M2-val" },
 { "word": "membayar", "root": "bayar", "breakdown": ["mem-", "bayar"], "gloss_en": "to pay", "gloss_zh": "付款", "module_ref": "M2-men" },

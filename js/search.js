@@ -23,7 +23,7 @@ function build() {
       if (b.type === 'table') table(b);
       else if (b.type === 'text') put({ type: 'Rule', title: b.t, from: c.title, href });
       else if (b.type === 'examples') b.items.forEach(x => put({ type: 'Example', title: `*${x.baku}*`, en: x.gloss_en, zh: x.gloss_zh, more: x.colloquial, from: c.title, href }));
-      else if (b.type === 'affix') { const a = db.affixes.affixes[b.id]; a.tables.forEach(table); (a.notes || []).forEach(n => put({ type: 'Rule', title: n, from: c.title, href })); }
+      else if (b.type === 'affix') { const a = db.affixes.affixes[b.id]; if (a.caveat) put({ type: 'Rule', title: a.caveat, from: c.title, href }); a.tables.forEach(table); (a.notes || []).forEach(n => put({ type: 'Rule', title: n, from: c.title, href })); }
     }
   }
 }
