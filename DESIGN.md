@@ -73,6 +73,7 @@ Example sentence:
 - Before adding a word that contains `e`, look it up at prpm.dbp.gov.my. Kamus Dewan prints /e/ as é and leaves schwa unmarked. Add /e/ words to `taling.json`. Use the dictionary to check facts only, never to copy definitions. Its robots.txt asks for 10 seconds between requests.
 - Use MIMOS (GFDL, GPL) and Kaikki / Wiktionary (CC BY-SA) to check forms and origins only. Copying their text would put their share-alike terms on this site. Do not use OpenJLPT-Malay as evidence of natural Malay: its Malay is AI-translated.
 - Downloads and working files live in `~/GitHub-repos/Malay101-raw`, never in this repo.
+- *Dia* and *beliau* are always “he/she” and 他/她, *-nya* is “his/her” and 他/她的, unless the Malay makes the gender clear. *Mereka* is “they” and 他们.
 - Translations say only what the Malay says. *Beg ini tidak terangkat* is “This bag can't be lifted”, not “too heavy to lift”.
 - Prefer Malaysian standard words: *maklumat*, not *informasi*, in examples.
 

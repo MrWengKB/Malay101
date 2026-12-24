@@ -48,7 +48,7 @@
 ] } ],
 "notes": ["Memory aid: **p t k s** are the voiceless starters that vanish. [c] is voiceless too, but it stays.", "A prefix after [meN-] is not a root, so its p stays: *memperkenalkan* introduce. *Mempunyai* own is a fixed exception.", "*Fikir* think was once spelled *pikir* and still drops its first letter: *memikirkan* think about.", "*Kaji* has two verbs: *mengkaji* study, research, and *mengaji* recite the Quran."],
 "callout": { "lang": "KR", "title": "Compared with Korean and Italian", "items": ["The nasal shifts to where the next consonant is made, as in Italian _impossibile, indiretto_.", "Korean does the reverse and nasalises the stop itself: 국물 [궁물]."] } },
-"di": { "label": "di-", "name": "Object-first verb for he, she, they and named people. No sound changes at all.", "tables": [
+"di": { "label": "di-", "name": "Object-first verb for he/she, they and named people. No sound changes at all.", "tables": [
 { "head": ["Active", "With di-", "Meaning"], "rows": [
 ["*menulis*", "*ditulis*", "be written: the t comes back"],
 ["*memukul*", "*dipukul*", "be hit: the p comes back"],
