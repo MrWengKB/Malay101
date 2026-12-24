@@ -158,7 +158,7 @@
   {"word":"keturunan","breakdown":["ke-","turun","-an"],"pos":"n","gloss_en":"descent, descendant","gloss_zh":"后代; 血统","register":"neutral","module_ref":"M3-nom"},
   {"word":"penurunan","breakdown":["pen-","turun","-an"],"pos":"n","gloss_en":"decrease","gloss_zh":"下降","register":"neutral","module_ref":"M3-nom"}
  ]},
- {"root":"tinggal","gloss_en":"live, stay; remain","gloss_zh":"住; 剩","etymology":"Austronesian","derivatives":[
+ {"root":"tinggal","gloss_en":"live, stay; remain","gloss_zh":"住; 剩","etymology":"Origin uncertain","derivatives":[
   {"word":"meninggal","breakdown":["men-","tinggal"],"pos":"v.intrans","gloss_en":"to pass away","gloss_zh":"去世","register":"neutral","module_ref":"M2-men"},
   {"word":"meninggalkan","breakdown":["men-","tinggal","-kan"],"pos":"v.trans","gloss_en":"to leave (behind)","gloss_zh":"离开, 留下","register":"neutral","module_ref":"M2-val"},
   {"word":"ditinggalkan","breakdown":["di-","tinggal","-kan"],"pos":"v.pass","gloss_en":"to be left behind","gloss_zh":"被留下","register":"neutral","module_ref":"M2-pass"},
@@ -179,7 +179,7 @@
   {"word":"permulaan","breakdown":["per-","mula","-an"],"pos":"n","gloss_en":"beginning","gloss_zh":"开端","register":"neutral","module_ref":"M3-nom"},
   {"word":"mula-mula","breakdown":["mula × 2"],"pos":"adv","gloss_en":"at first","gloss_zh":"起初","register":"neutral","module_ref":"M3-red"}
  ]},
- {"root":"ubah","gloss_en":"change","gloss_zh":"改变","etymology":"Austronesian","derivatives":[
+ {"root":"ubah","gloss_en":"change","gloss_zh":"改变","etymology":"Origin uncertain","derivatives":[
   {"word":"berubah","breakdown":["ber-","ubah"],"pos":"v.intrans","gloss_en":"to change (by itself)","gloss_zh":"变","register":"neutral","module_ref":"M2-ber"},
   {"word":"mengubah","breakdown":["meng-","ubah"],"pos":"v.trans","gloss_en":"to change (something)","gloss_zh":"改变","register":"neutral","module_ref":"M2-men"},
   {"word":"diubah","breakdown":["di-","ubah"],"pos":"v.pass","gloss_en":"to be changed","gloss_zh":"被改变","register":"neutral","module_ref":"M2-pass","dict":false},
@@ -193,7 +193,7 @@
   {"word":"kesatuan","breakdown":["ke-","satu","-an"],"pos":"n","gloss_en":"union","gloss_zh":"联盟, 工会","register":"neutral","module_ref":"M3-nom"},
   {"word":"penyatuan","breakdown":["peny-","satu","-an"],"pos":"n","gloss_en":"unification","gloss_zh":"统一","register":"neutral","module_ref":"M3-nom"}
  ]},
- {"root":"bantu","gloss_en":"help","gloss_zh":"帮助","etymology":"Austronesian","derivatives":[
+ {"root":"bantu","gloss_en":"help","gloss_zh":"帮助","etymology":"Origin uncertain","derivatives":[
   {"word":"membantu","breakdown":["mem-","bantu"],"pos":"v.trans","gloss_en":"to help","gloss_zh":"帮助","register":"neutral","module_ref":"M2-men"},
   {"word":"dibantu","breakdown":["di-","bantu"],"pos":"v.pass","gloss_en":"to be helped","gloss_zh":"得到帮助","register":"neutral","module_ref":"M2-pass","dict":false},
   {"word":"bantuan","breakdown":["bantu","-an"],"pos":"n","gloss_en":"help, aid","gloss_zh":"援助","register":"neutral","module_ref":"M3-nom"},
@@ -220,7 +220,7 @@
   {"word":"terasa","breakdown":["te-","rasa"],"pos":"v.stat","gloss_en":"to be felt","gloss_zh":"感觉到","register":"neutral","module_ref":"M2-ter"},
   {"word":"perasaan","breakdown":["pe-","rasa","-an"],"pos":"n","gloss_en":"feeling","gloss_zh":"感情","register":"neutral","module_ref":"M3-nom"}
  ]},
- {"root":"terima","gloss_en":"receive, accept","gloss_zh":"接受","etymology":"Austronesian","derivatives":[
+ {"root":"terima","gloss_en":"receive, accept","gloss_zh":"接受","etymology":"Origin uncertain","derivatives":[
   {"word":"menerima","breakdown":["men-","terima"],"pos":"v.trans","gloss_en":"to receive, accept","gloss_zh":"收到, 接受","register":"neutral","module_ref":"M2-men"},
   {"word":"diterima","breakdown":["di-","terima"],"pos":"v.pass","gloss_en":"to be received, accepted","gloss_zh":"被接受","register":"neutral","module_ref":"M2-pass"},
   {"word":"penerima","breakdown":["pen-","terima"],"pos":"n","gloss_en":"recipient","gloss_zh":"收件人","register":"neutral","module_ref":"M3-nom"},
