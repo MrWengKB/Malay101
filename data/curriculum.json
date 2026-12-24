@@ -590,6 +590,7 @@
 ["January to June", "*Januari* · *Februari* · *Mac* · *April* · *Mei* · *Jun*"],
 ["July to December", "*Julai* · *Ogos* · *September* · *Oktober* · *November* · *Disember*"]
 ] },
+{ "type": "text", "t": "With the **é Helper** on, five months show é: *Februari*, *Mei*, *September*, *November*, *Disember*. The é in these names is supported by Wiktionary." },
 { "type": "text", "t": "Say *hari Isnin* on Monday, *bulan Mac* in March. Dates run day, month, year: *31 Ogos 1957*." },
 { "type": "table", "head": ["Past", "Now", "Coming", "Chinese"], "zhCol": 3, "rows": [
 ["*semalam* yesterday", "*hari ini* today", "*esok* tomorrow · *lusa* the day after", "昨天 · 今天 · 明天 · 后天"],
