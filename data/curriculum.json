@@ -15,7 +15,7 @@
 ["[sy]", "/ʃ/", "*syukur* gratitude · *syarikat* company", "Mostly Arabic and English loans"],
 ["[-a]", "final open a is usually /ə/ on the west coast and in the south", "*saya* I · *apa* what", "Said as a clear /a/ in formal *sebutan baku*"]
 ] },
-{ "type": "callout", "lang": "ZH", "title": "Hanyu Pinyin shortcuts", "zh": true, "items": ["[c] is close to Pinyin **j** in 家 jiā, with the tongue a little further back.", "Schwa [e] is Pinyin **e** in 了 le and 的 de.", "[p t k] are Pinyin **b d g**, not p t k. Malay [b d g] are truly voiced, which Mandarin lacks."] },
+{ "type": "callout", "lang": "ZH", "title": "Hanyu Pinyin shortcuts", "zh": true, "items": ["[c] is close to Pinyin **c** in 次 cì, with a subtle difference: Pinyin c is “ts” with a strong puff of air. For Malay [c] the tongue sits a little further back, as in English _cheese_, and there is hardly any puff.", "Schwa [e] is Pinyin **e** in 了 le and 的 de.", "[p t k] are Pinyin **b d g**, not p t k. Malay [b d g] are truly voiced, which Mandarin lacks."] },
 { "type": "callout", "lang": "IT", "title": "Italian shortcuts", "items": ["[c] is the consonant of _ciao_, before every vowel: *cari* sounds like “ciari”.", "[p t k] are the stops of _pane, tavolo, casa_.", "Each syllable gets similar time. Do not swallow vowels the way English does."] },
 { "type": "text", "t": "A few pairs differ only in this vowel:" },
 { "type": "table", "head": ["Schwa /ə/", "", "Taling /e/", ""], "rows": [

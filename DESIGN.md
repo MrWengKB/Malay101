@@ -13,7 +13,7 @@
 
 ## 2. Cross-linguistic anchors
 
-- `c` is unaspirated /tʃ/, close to Pinyin `j` and the same as Italian *ciao*. Never /k/ or /s/.
+- `c` is unaspirated /tʃ/, the same as Italian *ciao*. For Chinese readers, compare it to Pinyin `c` (Kevin's choice, not `j`) and always state the difference: Pinyin `c` is /tsʰ/, further forward and with a strong puff. Never /k/ or /s/.
 - `e` is schwa by default (*kelas, sebelum, belum*, and *bela* "care for"), like Pinyin `e` in 了 and 的. The minority sound /e/ is shown as `é` by the helper (*méja, téh*, and *béla* "defend").
 - Even syllable timing and unaspirated `p t k`, close to Italian and Mandarin.
 - Italian: head-initial noun phrases (*rumah besar* = *casa grande*).
