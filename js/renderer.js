@@ -63,6 +63,7 @@ const wordLink = w => (w.dict === false ? '' : dictLink(w.word));
 export const refLink = ref => { const r = db.refs.get(ref); return r ? `<a href="${r.href}">${esc(r.title)}</a>` : ''; };
 
 function table(t) {
+  if (t.zh && !state.zh) return '';
   const drop = !state.zh && t.zhCol !== undefined ? t.zhCol : -1;
   const row = (cells, tag) => `<tr>${cells.map((c, i) => (i === drop ? '' : `<${tag}${tag === 'th' ? ' scope="col"' : ''}>${rich(c)}</${tag}>`)).join('')}</tr>`;
   return `<div class="scroll" tabindex="0" role="region" aria-label="${esc(t.caption || 'Table')}"><table>${t.caption ? `<caption>${rich(t.caption)}</caption>` : ''}<thead>${row(t.head, 'th')}</thead><tbody>${t.rows.map(r => row(r, 'td')).join('')}</tbody></table></div>`;

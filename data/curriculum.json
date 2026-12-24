@@ -56,7 +56,19 @@
 { "id": "ord-8", "baku": "Beliau tinggal di rumah kuning itu.", "gloss_literal": "3SG.HON live at house yellow that", "colloquial": "Dia tinggal kat rumah kuning tu.", "colloquial_literal": "3SG live at house yellow that", "gloss_en": "He or she lives in that yellow house.", "gloss_zh": "他住在那座黄色的房子里。", "source": "10657698/imperiex" },
 { "id": "ord-9", "baku": "Tolong berikan saya sehelai kertas.", "gloss_literal": "help give.KAN 1SG one.CLF paper", "colloquial": "Tolong bagi saya sehelai kertas.", "colloquial_literal": "help give 1SG one.CLF paper", "gloss_en": "Please hand me a sheet of paper.", "gloss_zh": "请给我一张纸。", "source": "10655125/imperiex" }
 ] },
-{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["Measure words work like 量词: *tiga orang pelajar* = 三个学生. *Se-* is 一.", "*Yang* does the job of 的, but the description comes after the noun."] }
+{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["Measure words work like 量词: *tiga orang pelajar* = 三个学生. *Se-* is 一.", "*Yang* does the job of 的, but the description comes after the noun."] },
+{ "type": "table", "zh": true, "caption": "Compounds that are Chinese in reverse: the main word comes first", "head": ["Malay", "Literally", "Chinese", "English"], "rows": [
+["*kereta api*", "vehicle + fire", "火车", "train"],
+["*kapal selam*", "ship + dive", "潜艇", "submarine"],
+["*cermin mata*", "mirror + eye", "眼镜", "glasses"],
+["*sarung tangan*", "cover + hand", "手套", "gloves"],
+["*tali pinggang*", "strap + waist", "腰带", "belt"],
+["*berus gigi*", "brush + tooth", "牙刷", "toothbrush"],
+["*doktor gigi*", "doctor + tooth", "牙医", "dentist"],
+["*kerusi roda*", "chair + wheel", "轮椅", "wheelchair"],
+["*tukang kayu*", "craftsman + wood", "木匠", "carpenter"],
+["*gunung berapi*", "mountain + with fire", "火山", "volcano"]
+] }
 ] },
 
 { "id": "pronouns", "ref": "M1-pro", "title": "Pronouns: register and kita / kami", "blocks": [

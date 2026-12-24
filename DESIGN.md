@@ -65,6 +65,7 @@ Example sentence:
 - There is no `baku_marked` or `tokens` field. `taling.json` marks é everywhere at once, so a word cannot be marked in one place and missed in another. For pairs that differ only in this vowel, type the `é` directly in the data.
 - Sentences taken unchanged from Tatoeba carry `"source": "id/contributor"` for `baku` and `"source_colloquial"` for `colloquial`. The page shows the credit that CC BY 2.0 FR requires. Never put a source on a reworded sentence. Prefer contributors who list Malay as their native language.
 - `roots.json` follows the original schema, plus `gloss_zh` on derived words.
+- `"zh": true` on a table or callout hides it when the ZH switch is off.
 - Words link to MyDict as `https://mydict.mrwengkb.com/#word`. Set `"dict": false` on any word MyDict lacks.
 
 ## 6. Content rules
