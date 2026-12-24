@@ -11,7 +11,13 @@
 ["[ber-]", "normally", "*berjalan* · *berwarna*"],
 ["[be-]", "before r, or when the first syllable ends in -er", "*berenang* swim (*renang*) · *bekerja* work (*kerja*)"],
 ["[bel-]", "with *ajar*", "*belajar* study"]
-] } ] },
+] },
+{ "caption": "Why *bermain*, when *main* is already a verb?", "head": ["Root", "What [ber-] does", "Standard", "Spoken"], "rows": [
+["a thing: *jalan* road, *kerja* work, *cakap* talk", "makes the verb", "*berjalan* · *bekerja* · *bercakap*", "*jalan* · *kerja* · *cakap*"],
+["already an action: *main* play, *lari* run", "adds no meaning; it is the fuller, standard form", "*bermain* · *berlari*", "*main* · *lari*"],
+["an action that stays bare: *pergi* go, *makan* eat, *tidur* sleep", "not used", "*pergi* · *makan* · *tidur*", "same"]
+] } ],
+"notes": ["Which action roots take [ber-] is partly convention, so learn those verbs one by one."] },
 "ter": { "label": "ter-", "name": "The result counts, not the doer.", "tables": [
 { "head": ["Use", "Examples"], "rows": [
 ["state after an action", "*terbuka* open · *tertulis* written · *terkenal* famous"],
@@ -126,6 +132,8 @@
 { "word": "berwarna", "root": "warna", "breakdown": ["ber-", "warna"], "gloss_en": "to have a colour", "gloss_zh": "有颜色", "module_ref": "M2-ber" },
 { "word": "beranak", "root": "anak", "breakdown": ["ber-", "anak"], "gloss_en": "to have children, give birth", "gloss_zh": "有孩子; 生孩子", "module_ref": "M2-ber" },
 { "word": "berbaju", "root": "baju", "breakdown": ["ber-", "baju"], "gloss_en": "to wear a shirt", "gloss_zh": "穿着衣服", "module_ref": "M2-ber" },
+{ "word": "berlari", "root": "lari", "breakdown": ["ber-", "lari"], "gloss_en": "to run", "gloss_zh": "跑", "module_ref": "M2-ber" },
+{ "word": "bercakap", "root": "cakap", "breakdown": ["ber-", "cakap"], "gloss_en": "to speak, talk", "gloss_zh": "说话", "module_ref": "M2-ber" },
 { "word": "berbasikal", "root": "basikal", "breakdown": ["ber-", "basikal"], "gloss_en": "to cycle", "gloss_zh": "骑脚车", "module_ref": "M2-ber" },
 { "word": "berjumpa", "root": "jumpa", "breakdown": ["ber-", "jumpa"], "gloss_en": "to meet", "gloss_zh": "见面", "module_ref": "M2-ber" },
 { "word": "berenang", "root": "renang", "breakdown": ["be-", "renang"], "gloss_en": "to swim", "gloss_zh": "游泳", "module_ref": "M2-ber" },
