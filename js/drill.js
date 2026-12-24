@@ -9,7 +9,7 @@ export function men(root, forced) {
   const plain = /^(?:[bfv])/.test(root) ? ['mem', 'bfv'] : /^(?:[dcjz]|sy)/.test(root) ? ['men', 'dcj'] : /^(?:kh|[gh])/.test(root) || VOWEL.test(root) ? ['meng', 'vgh'] : /^[lmnrwy]/.test(root) ? ['me', 'liquid'] : null;
   if (plain) return out(...plain);
   const [nasal, rule] = { p: ['mem', 'p'], t: ['men', 't'], k: ['meng', 'k'], s: ['meny', 's'] }[root[0]];
-  if (forced === 'cluster') return out(root[0] === 's' ? 'men' : nasal, 'cluster');
+  if (forced === 'cluster' || forced === 'keep') return out(root[0] === 's' ? 'men' : nasal, forced);
   return out(nasal, rule, 1);
 }
 
@@ -20,8 +20,9 @@ export function diagnose(root, typed, forced) {
   if (typed === root || typed === 'me' + root) return right.nasal === 'me' ? '' : 'A nasal is missing between [me-] and the root.';
   const kept = typed.endsWith(root), dropped = !kept && typed.endsWith(root.slice(1));
   if (['p', 't', 'k', 's'].includes(right.rule) && kept) return `The nasal replaces the ${start}, so the ${start} has to go.`;
-  if (!['p', 't', 'k', 's', 'cluster'].includes(right.rule) && dropped) return `The ${start} stays. Only p, t, k and s drop.`;
+  if (!['p', 't', 'k', 's', 'cluster', 'keep'].includes(right.rule) && dropped) return `The ${start} stays. Only p, t, k and s drop.`;
   if (right.rule === 'cluster' && dropped) return `The ${start} stays, because this loanword starts with a consonant cluster.`;
+  if (right.rule === 'keep' && dropped) return `The ${start} stays. This root is an exception.`;
   if (right.rule === 'mono') return 'This root has one syllable, so it needs the longer prefix [menge-].';
   if (kept || dropped) return `The nasal is wrong. Here the prefix is [${right.nasal}-].`;
   return 'Check the spelling of the root.';

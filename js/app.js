@@ -20,6 +20,7 @@ function page(path) {
     if (!b) return [R.rootsPage(), 'Roots'];
   }
   if (a === 'loanwords') return [R.loanPage(), 'Loanwords'];
+  if (a === 'credits') return [R.creditsPage(), 'Sources and credits'];
   if (a === 'drill' && (!b || b === 'syntax')) { const kind = b || 'men'; return [drillPage(kind), 'Drill', focus => mountDrill(kind, focus)]; }
   const m = db.curriculum.modules.find(x => x.id === a), c = m?.chapters.find(x => x.id === b);
   if (c) return [R.chapterPage(m, c), c.title];

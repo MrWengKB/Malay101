@@ -46,11 +46,15 @@
 ["*orang*", "people", "*tiga orang pelajar* three students"],
 ["*ekor*", "animals", "*dua ekor kucing* two cats"],
 ["*buah*", "large or bulky things, also books", "*sebuah kereta* one car"],
-["*biji*", "small round things", "*lima biji telur* five eggs"]
+["*biji*", "small round things", "*lima biji telur* five eggs"],
+["*helai*", "thin flat things, clothes", "*sehelai kertas* one sheet of paper"]
 ] },
 { "type": "examples", "items": [
 { "id": "ord-5", "baku": "Dia ada tiga orang anak.", "gloss_literal": "3SG have three CLF child", "gloss_en": "He or she has three children.", "gloss_zh": "他有三个孩子。" },
-{ "id": "ord-6", "baku": "Saya membeli dua buah buku.", "gloss_literal": "1SG meN.buy two CLF book", "colloquial": "Saya beli dua buah buku.", "colloquial_literal": "1SG buy two CLF book", "gloss_en": "I bought two books.", "gloss_zh": "我买了两本书。" }
+{ "id": "ord-6", "baku": "Saya membeli dua buah buku.", "gloss_literal": "1SG meN.buy two CLF book", "colloquial": "Saya beli dua buah buku.", "colloquial_literal": "1SG buy two CLF book", "gloss_en": "I bought two books.", "gloss_zh": "我买了两本书。" },
+{ "id": "ord-7", "baku": "Isteri saya berasal dari Kedah.", "gloss_literal": "wife 1SG ber.origin from Kedah", "colloquial": "Isteri saya orang Kedah.", "colloquial_literal": "wife 1SG person Kedah", "gloss_en": "My wife is from Kedah.", "gloss_zh": "我太太是吉打人。", "source": "2391755/Adou_Fr" },
+{ "id": "ord-8", "baku": "Beliau tinggal di rumah kuning itu.", "gloss_literal": "3SG.HON live at house yellow that", "colloquial": "Dia tinggal kat rumah kuning tu.", "colloquial_literal": "3SG live at house yellow that", "gloss_en": "He or she lives in that yellow house.", "gloss_zh": "他住在那座黄色的房子里。", "source": "10657698/imperiex" },
+{ "id": "ord-9", "baku": "Tolong berikan saya sehelai kertas.", "gloss_literal": "help give.KAN 1SG one.CLF paper", "colloquial": "Tolong bagi saya sehelai kertas.", "colloquial_literal": "help give 1SG one.CLF paper", "gloss_en": "Please hand me a sheet of paper.", "gloss_zh": "请给我一张纸。", "source": "10655125/imperiex" }
 ] },
 { "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["Measure words work like 量词: *tiga orang pelajar* = 三个学生. *Se-* is 一.", "*Yang* does the job of 的, but the description comes after the noun."] }
 ] },
@@ -71,7 +75,9 @@
 { "id": "pro-1", "baku": "Kita pergi makan.", "gloss_literal": "1PL.INCL go eat", "colloquial": "Jom kita pergi makan.", "colloquial_literal": "let's 1PL.INCL go eat", "gloss_en": "Let's go and eat. (you too)", "gloss_zh": "咱们去吃饭吧。" },
 { "id": "pro-2", "baku": "Kami pergi dahulu.", "gloss_literal": "1PL.EXCL go first", "colloquial": "Kitorang pergi dulu.", "colloquial_literal": "1PL.EXCL go first", "gloss_en": "We are leaving now. (you are not)", "gloss_zh": "我们先走了。" },
 { "id": "pro-3", "baku": "Anda boleh membayar di sini.", "gloss_literal": "2SG can meN.pay at here", "colloquial": "Awak boleh bayar kat sini.", "colloquial_literal": "2SG can pay at here", "gloss_en": "You can pay here.", "gloss_zh": "您可以在这里付款。" },
-{ "id": "pro-4", "baku": "Mereka tinggal di Pulau Pinang.", "gloss_literal": "3PL live at island Pinang", "colloquial": "Diorang tinggal kat Penang.", "colloquial_literal": "3PL live at Penang", "gloss_en": "They live in Penang.", "gloss_zh": "他们住在槟城。" }
+{ "id": "pro-4", "baku": "Mereka tinggal di Pulau Pinang.", "gloss_literal": "3PL live at island Pinang", "colloquial": "Diorang tinggal kat Penang.", "colloquial_literal": "3PL live at Penang", "gloss_en": "They live in Penang.", "gloss_zh": "他们住在槟城。" },
+{ "id": "pro-5", "baku": "Kami berdua suka bermain golf.", "gloss_literal": "1PL.EXCL ber.two like ber.play golf", "colloquial": "Kitorang berdua suka main golf.", "colloquial_literal": "1PL.EXCL ber.two like play golf", "gloss_en": "We both like playing golf.", "gloss_zh": "我们俩都喜欢打高尔夫。", "source": "9700645/imperiex" },
+{ "id": "pro-6", "baku": "Sudah lama kita tidak berjumpa.", "gloss_literal": "already long 1PL.INCL not ber.meet", "colloquial": "Lama dah kita tak jumpa.", "colloquial_literal": "long already 1PL.INCL not meet", "gloss_en": "It's been ages since we last met.", "gloss_zh": "咱们好久没见了。", "source": "10656052/imperiex" }
 ] },
 { "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["*Kita* is northern Mandarin 咱们. *Kami* is 我们 when it leaves the listener out."] },
 { "type": "callout", "lang": "JP", "title": "Compared with Japanese and Korean", "items": ["Using a title instead of “you” is the same habit as 先生 or 선생님."] }
@@ -88,7 +94,11 @@
 { "id": "neg-1", "baku": "Saya belum makan lagi.", "gloss_literal": "1SG not.yet eat more", "colloquial": "Belum makan lagi.", "colloquial_literal": "not.yet eat more", "gloss_en": "I haven't eaten yet.", "gloss_zh": "我还没吃。" },
 { "id": "neg-2", "baku": "Saya tidak minum kopi.", "gloss_literal": "1SG not drink coffee", "colloquial": "Saya tak minum kopi.", "colloquial_literal": "1SG not drink coffee", "gloss_en": "I don't drink coffee.", "gloss_zh": "我不喝咖啡。" },
 { "id": "neg-3", "baku": "Dia bukan guru.", "gloss_literal": "3SG not teacher", "colloquial": "Dia bukan cikgu.", "colloquial_literal": "3SG not teacher", "gloss_en": "He or she is not a teacher.", "gloss_zh": "他不是老师。" },
-{ "id": "neg-4", "baku": "Makanan ini tidak pedas.", "gloss_literal": "eat.AN this not spicy", "colloquial": "Makanan ni tak pedas.", "colloquial_literal": "eat.AN this not spicy", "gloss_en": "This food isn't spicy.", "gloss_zh": "这食物不辣。" }
+{ "id": "neg-4", "baku": "Makanan ini tidak pedas.", "gloss_literal": "eat.AN this not spicy", "colloquial": "Makanan ni tak pedas.", "colloquial_literal": "eat.AN this not spicy", "gloss_en": "This food isn't spicy.", "gloss_zh": "这食物不辣。" },
+{ "id": "neg-5", "baku": "Semua ini bukan salah saya.", "gloss_literal": "all this not fault 1SG", "colloquial": "Semua ni bukan salah saya.", "colloquial_literal": "all this not fault 1SG", "gloss_en": "None of this is my fault.", "gloss_zh": "这些都不是我的错。", "source": "9724669/imperiex" },
+{ "id": "neg-6", "baku": "Ini tidak adil!", "gloss_literal": "this not fair", "colloquial": "Tak adil!", "colloquial_literal": "not fair", "gloss_en": "That's not fair!", "gloss_zh": "这不公平！", "source": "10156348/Kazuki278" },
+{ "id": "neg-7", "baku": "Saya belum bersedia untuk melakukannya.", "gloss_literal": "1SG not.yet ber.ready for meN.do.KAN.3SG", "colloquial": "Saya belum sedia nak buat.", "colloquial_literal": "1SG not.yet ready want do", "gloss_en": "I'm not ready to do it yet.", "gloss_zh": "我还没准备好做这件事。", "source": "10656041/imperiex" },
+{ "id": "neg-8", "baku": "Jangan ganggu saya. Saya sedang sibuk.", "gloss_literal": "don't disturb 1SG 1SG PROG busy", "colloquial": "Jangan kacau saya. Saya tengah sibuk.", "colloquial_literal": "don't disturb 1SG 1SG PROG busy", "gloss_en": "Don't bother me. I'm busy.", "gloss_zh": "别打扰我，我在忙。", "source": "10652980/imperiex" }
 ] },
 { "type": "callout", "lang": "KR", "title": "Compared with Korean, Japanese and German", "items": ["*Tidak* and *bukan* split like Korean 안 and 아니다, or Japanese ～ない and ～じゃない.", "German _nicht_ and _kein_ split too, but along a different line."] }
 ] },
@@ -109,7 +119,11 @@
 { "id": "asp-2", "baku": "Saya sedang bekerja.", "gloss_literal": "1SG PROG ber.work", "colloquial": "Saya tengah kerja.", "colloquial_literal": "1SG PROG work", "gloss_en": "I am working.", "gloss_zh": "我在工作。" },
 { "id": "asp-3", "baku": "Kami akan berpindah bulan depan.", "gloss_literal": "1PL.EXCL will ber.move month front", "colloquial": "Kitorang akan pindah bulan depan.", "colloquial_literal": "1PL.EXCL will move month front", "gloss_en": "We are moving next month.", "gloss_zh": "我们下个月搬家。" },
 { "id": "asp-4", "baku": "Saya pernah tinggal di Jepun.", "gloss_literal": "1SG ever live at Japan", "colloquial": "Saya pernah tinggal kat Jepun.", "colloquial_literal": "1SG ever live at Japan", "gloss_en": "I have lived in Japan.", "gloss_zh": "我在日本住过。" },
-{ "id": "asp-5", "baku": "Kereta api itu baru sampai.", "gloss_literal": "car fire that just arrive", "colloquial": "Kereta api tu baru sampai.", "colloquial_literal": "car fire that just arrive", "gloss_en": "The train has just arrived.", "gloss_zh": "火车刚到。" }
+{ "id": "asp-5", "baku": "Kereta api itu baru sampai.", "gloss_literal": "car fire that just arrive", "colloquial": "Kereta api tu baru sampai.", "colloquial_literal": "car fire that just arrive", "gloss_en": "The train has just arrived.", "gloss_zh": "火车刚到。" },
+{ "id": "asp-6", "baku": "Kami sedang menukar baju.", "gloss_literal": "1PL.EXCL PROG meN.change shirt", "colloquial": "Kami tengah menukar baju.", "colloquial_literal": "1PL.EXCL PROG meN.change shirt", "gloss_en": "We are changing our clothes.", "gloss_zh": "我们在换衣服。", "source": "8663863/Kazuki278", "source_colloquial": "8663865/Kazuki278" },
+{ "id": "asp-7", "baku": "Saya baru balik dari Kuala Lumpur.", "gloss_literal": "1SG just go.back from Kuala Lumpur", "colloquial": "Saya baru balik dari KL.", "colloquial_literal": "1SG just go.back from KL", "gloss_en": "I just came back from Kuala Lumpur.", "gloss_zh": "我刚从吉隆坡回来。", "source": "5900189/Adou_Fr" },
+{ "id": "asp-8", "baku": "Saya akan berkahwin pada bulan Oktober.", "gloss_literal": "1SG will ber.marry on month October", "colloquial": "Saya nak kahwin bulan Oktober.", "colloquial_literal": "1SG going.to marry month October", "gloss_en": "I'm getting married in October.", "gloss_zh": "我十月要结婚了。", "source": "10653680/imperiex" },
+{ "id": "asp-9", "baku": "Saya pernah mendengarnya sebelum ini.", "gloss_literal": "1SG ever meN.hear.3SG before this", "colloquial": "Saya pernah dengar sebelum ni.", "colloquial_literal": "1SG ever hear before this", "gloss_en": "I have heard of it before.", "gloss_zh": "我以前听说过。", "source": "9683010/imperiex" }
 ] }
 ] }
 ] },
@@ -122,7 +136,10 @@
 { "id": "ber-1", "baku": "Dia belajar bahasa Melayu.", "gloss_literal": "3SG ber.study language Malay", "gloss_en": "He or she is learning Malay.", "gloss_zh": "他在学马来语。" },
 { "id": "ber-2", "baku": "Saya bekerja di Kuala Lumpur.", "gloss_literal": "1SG ber.work at Kuala Lumpur", "colloquial": "Saya kerja kat KL.", "colloquial_literal": "1SG work at KL", "gloss_en": "I work in Kuala Lumpur.", "gloss_zh": "我在吉隆坡工作。" },
 { "id": "ber-3", "baku": "Kanak-kanak itu bermain di taman.", "gloss_literal": "child that ber.play at park", "colloquial": "Budak-budak tu main kat taman.", "colloquial_literal": "child~PL that play at park", "gloss_en": "The children are playing in the park.", "gloss_zh": "孩子们在公园玩。" },
-{ "id": "ber-4", "baku": "Rumah itu berwarna putih.", "gloss_literal": "house that ber.colour white", "colloquial": "Rumah tu warna putih.", "colloquial_literal": "house that colour white", "gloss_en": "That house is white.", "gloss_zh": "那座房子是白色的。" }
+{ "id": "ber-4", "baku": "Rumah itu berwarna putih.", "gloss_literal": "house that ber.colour white", "colloquial": "Rumah tu warna putih.", "colloquial_literal": "house that colour white", "gloss_en": "That house is white.", "gloss_zh": "那座房子是白色的。" },
+{ "id": "ber-5", "baku": "Pisang berwarna kuning.", "gloss_literal": "banana ber.colour yellow", "colloquial": "Pisang warna kuning.", "colloquial_literal": "banana colour yellow", "gloss_en": "Bananas are yellow.", "gloss_zh": "香蕉是黄色的。", "source": "10512580/Kazuki278" },
+{ "id": "ber-6", "baku": "Saya suka berbasikal ke sekolah.", "gloss_literal": "1SG like ber.bicycle to school", "colloquial": "Saya suka naik basikal ke sekolah.", "colloquial_literal": "1SG like ride bicycle to school", "gloss_en": "I like cycling to school.", "gloss_zh": "我喜欢骑脚车去学校。", "source": "10152699/Kazuki278" },
+{ "id": "ber-7", "baku": "Mereka berbual sambil meminum kopi.", "gloss_literal": "3PL ber.chat while meN.drink coffee", "colloquial": "Diorang berborak sambil minum kopi.", "colloquial_literal": "3PL ber.chat while drink coffee", "gloss_en": "They chatted over a cup of coffee.", "gloss_zh": "他们一边喝咖啡一边聊天。", "source": "10657691/imperiex" }
 ] },
 { "type": "roots", "items": ["ajar", "kerja", "jalan", "main"] }
 ] },
@@ -133,7 +150,9 @@
 { "id": "ter-1", "baku": "Pintu itu terbuka.", "gloss_literal": "door that ter.open", "colloquial": "Pintu tu terbuka.", "colloquial_literal": "door that ter.open", "gloss_en": "The door is open.", "gloss_zh": "那扇门开着。" },
 { "id": "ter-2", "baku": "Saya tertidur di dalam bas.", "gloss_literal": "1SG ter.sleep at inside bus", "colloquial": "Saya tertidur dalam bas.", "colloquial_literal": "1SG ter.sleep inside bus", "gloss_en": "I fell asleep on the bus.", "gloss_zh": "我在巴士上睡着了。" },
 { "id": "ter-3", "baku": "Ini bangunan tertinggi di Malaysia.", "gloss_literal": "this building ter.tall at Malaysia", "colloquial": "Ni bangunan paling tinggi kat Malaysia.", "colloquial_literal": "this building most tall at Malaysia", "gloss_en": "This is the tallest building in Malaysia.", "gloss_zh": "这是马来西亚最高的建筑。" },
-{ "id": "ter-4", "baku": "Beg ini tidak terangkat.", "gloss_literal": "bag this not ter.lift", "colloquial": "Beg ni tak terangkat.", "colloquial_literal": "bag this not ter.lift", "gloss_en": "This bag is too heavy to lift.", "gloss_zh": "这个包提不动。" }
+{ "id": "ter-4", "baku": "Beg ini tidak terangkat.", "gloss_literal": "bag this not ter.lift", "colloquial": "Beg ni tak terangkat.", "colloquial_literal": "bag this not ter.lift", "gloss_en": "This bag is too heavy to lift.", "gloss_zh": "这个包提不动。" },
+{ "id": "ter-5", "baku": "Saya terlupa membawa dompet.", "gloss_literal": "1SG ter.forget meN.bring wallet", "colloquial": "Alamak, saya terlupa bawa dompet!", "colloquial_literal": "oh.no 1SG ter.forget bring wallet", "gloss_en": "Oh no, I forgot to bring my wallet!", "gloss_zh": "糟糕，我忘了带钱包！", "source_colloquial": "5200283/Adou_Fr" },
+{ "id": "ter-6", "baku": "Dia selalu terlupa duitnya.", "gloss_literal": "3SG always ter.forget money.3SG", "colloquial": "Dia selalu terlupa duit dia.", "colloquial_literal": "3SG always ter.forget money 3SG", "gloss_en": "He or she always forgets their money.", "gloss_zh": "他老是忘了带钱。", "source": "10167102/Kazuki278" }
 ] },
 { "type": "callout", "lang": "JP", "title": "Compared with Japanese and Chinese", "items": ["*Terbuka* against *membuka* is the pair 開く and 開ける.", "Accidental [ter-] covers much of ～てしまう.", "*Tidak ter-* for “cannot manage to” matches Chinese 提不动, 吃不完."] },
 { "type": "roots", "items": ["kenal", "tulis", "dengar", "besar"] }
@@ -145,7 +164,11 @@
 { "id": "men-1", "baku": "Dia menulis surat.", "gloss_literal": "3SG meN.write letter", "colloquial": "Dia tulis surat.", "colloquial_literal": "3SG write letter", "gloss_en": "He or she is writing a letter.", "gloss_zh": "他在写信。" },
 { "id": "men-2", "baku": "Ibu memasak nasi.", "gloss_literal": "mother meN.cook rice", "colloquial": "Mak masak nasi.", "colloquial_literal": "mum cook rice", "gloss_en": "Mother is cooking rice.", "gloss_zh": "妈妈在煮饭。" },
 { "id": "men-3", "baku": "Kami mencari hotel.", "gloss_literal": "1PL.EXCL meN.search hotel", "colloquial": "Kitorang cari hotel.", "colloquial_literal": "1PL.EXCL search hotel", "gloss_en": "We are looking for a hotel.", "gloss_zh": "我们在找酒店。" },
-{ "id": "men-4", "baku": "Dia menyapu lantai.", "gloss_literal": "3SG meN.sweep floor", "colloquial": "Dia sapu lantai.", "colloquial_literal": "3SG sweep floor", "gloss_en": "He or she is sweeping the floor.", "gloss_zh": "他在扫地。" }
+{ "id": "men-4", "baku": "Dia menyapu lantai.", "gloss_literal": "3SG meN.sweep floor", "colloquial": "Dia sapu lantai.", "colloquial_literal": "3SG sweep floor", "gloss_en": "He or she is sweeping the floor.", "gloss_zh": "他在扫地。" },
+{ "id": "men-5", "baku": "Kucing itu sedang cuba memanjat pokok.", "gloss_literal": "cat that PROG try meN.climb tree", "colloquial": "Kucing tu tengah cuba panjat pokok.", "colloquial_literal": "cat that PROG try climb tree", "gloss_en": "The cat is trying to climb the tree.", "gloss_zh": "那只猫正想爬树。", "source": "5900261/Adou_Fr" },
+{ "id": "men-6", "baku": "Dia menyewa sebuah kereta.", "gloss_literal": "3SG meN.rent one.CLF car", "colloquial": "Dia sewa kereta.", "colloquial_literal": "3SG rent car", "gloss_en": "He or she rented a car.", "gloss_zh": "他租了一辆车。", "source": "9700648/imperiex" },
+{ "id": "men-7", "baku": "Laila telah mengunci pintu.", "gloss_literal": "Laila already meN.lock door", "colloquial": "Laila dah kunci pintu.", "colloquial_literal": "Laila already lock door", "gloss_en": "Laila has locked the door.", "gloss_zh": "莱拉把门锁了。", "source": "10183641/Kazuki278" },
+{ "id": "men-8", "baku": "Emak menggoreng ikan untuk makan malam.", "gloss_literal": "mum meN.fry fish for eat night", "colloquial": "Mak goreng ikan untuk makan malam.", "colloquial_literal": "mum fry fish for eat night", "gloss_en": "Mum's frying some fish for dinner.", "gloss_zh": "妈妈在煎鱼当晚餐。", "source": "5200262/Adou_Fr" }
 ] },
 { "type": "link", "href": "#/drill", "t": "Practise the nasal rule in the meN- builder" },
 { "type": "roots", "items": ["tulis", "baca", "guna", "kenal"] }
@@ -167,7 +190,8 @@
 { "id": "pas-1", "baku": "Buku itu saya baca.", "gloss_literal": "book that 1SG read", "colloquial": "Buku tu saya baca.", "colloquial_literal": "book that 1SG read", "gloss_en": "I read that book.", "gloss_zh": "那本书我读了。" },
 { "id": "pas-2", "baku": "Surat itu belum saya tulis.", "gloss_literal": "letter that not.yet 1SG write", "colloquial": "Surat tu belum saya tulis.", "colloquial_literal": "letter that not.yet 1SG write", "gloss_en": "I haven't written that letter yet.", "gloss_zh": "那封信我还没写。" },
 { "id": "pas-3", "baku": "Kasut ini dibuat di Itali.", "gloss_literal": "shoe this di.make at Italy", "colloquial": "Kasut ni dibuat kat Itali.", "colloquial_literal": "shoe this di.make at Italy", "gloss_en": "These shoes are made in Italy.", "gloss_zh": "这双鞋是意大利制造的。" },
-{ "id": "pas-4", "baku": "Bilik itu dibersihkan oleh mereka.", "gloss_literal": "room that di.clean.KAN by 3PL", "colloquial": "Bilik tu diorang bersihkan.", "colloquial_literal": "room that 3PL clean.KAN", "gloss_en": "The room was cleaned by them.", "gloss_zh": "那个房间是他们打扫的。" }
+{ "id": "pas-4", "baku": "Bilik itu dibersihkan oleh mereka.", "gloss_literal": "room that di.clean.KAN by 3PL", "colloquial": "Bilik tu diorang bersihkan.", "colloquial_literal": "room that 3PL clean.KAN", "gloss_en": "The room was cleaned by them.", "gloss_zh": "那个房间是他们打扫的。" },
+{ "id": "pas-5", "baku": "Dia mesti dibawa ke hospital.", "gloss_literal": "3SG must di.bring to hospital", "colloquial": "Kena bawa dia ke hospital.", "colloquial_literal": "must bring 3SG to hospital", "gloss_en": "He or she had to be taken to hospital.", "gloss_zh": "必须把他送去医院。", "source": "10506531/Kazuki278" }
 ] },
 { "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["*Buku itu saya baca* has exactly the order of 那本书我读了. No 被 is needed, and none is felt."] }
 ] },
@@ -178,7 +202,9 @@
 { "id": "val-1", "baku": "Dia menidurkan anaknya.", "gloss_literal": "3SG meN.sleep.KAN child.3SG", "colloquial": "Dia tidurkan anak dia.", "colloquial_literal": "3SG sleep.KAN child 3SG", "gloss_en": "He or she is putting the child to sleep.", "gloss_zh": "他在哄孩子睡觉。" },
 { "id": "val-2", "baku": "Saya membelikan adik buku.", "gloss_literal": "1SG meN.buy.KAN younger.sibling book", "colloquial": "Saya belikan adik buku.", "colloquial_literal": "1SG buy.KAN younger.sibling book", "gloss_en": "I bought my little brother or sister a book.", "gloss_zh": "我给弟弟买了本书。" },
 { "id": "val-3", "baku": "Dia menaiki bas ke sekolah.", "gloss_literal": "3SG meN.ride.I bus to school", "colloquial": "Dia naik bas ke sekolah.", "colloquial_literal": "3SG ride bus to school", "gloss_en": "He or she takes the bus to school.", "gloss_zh": "他搭巴士去学校。" },
-{ "id": "val-4", "baku": "Kami akan menghadiri mesyuarat itu.", "gloss_literal": "1PL.EXCL will meN.present.I meeting that", "colloquial": "Kitorang akan pergi mesyuarat tu.", "colloquial_literal": "1PL.EXCL will go meeting that", "gloss_en": "We will attend the meeting.", "gloss_zh": "我们会出席那个会议。" }
+{ "id": "val-4", "baku": "Kami akan menghadiri mesyuarat itu.", "gloss_literal": "1PL.EXCL will meN.present.I meeting that", "colloquial": "Kitorang akan pergi mesyuarat tu.", "colloquial_literal": "1PL.EXCL will go meeting that", "gloss_en": "We will attend the meeting.", "gloss_zh": "我们会出席那个会议。" },
+{ "id": "val-5", "baku": "Tolong kuatkan radio itu.", "gloss_literal": "help strong.KAN radio that", "colloquial": "Tolong kuatkan radio tu.", "colloquial_literal": "help strong.KAN radio that", "gloss_en": "Please turn up the radio.", "gloss_zh": "请把收音机开大声一点。", "source": "2391793/Adou_Fr" },
+{ "id": "val-6", "baku": "Semua benda hidup memerlukan oksigen.", "gloss_literal": "all thing live meN.need.KAN oxygen", "colloquial": "Semua benda hidup perlukan oksigen.", "colloquial_literal": "all thing live need.KAN oxygen", "gloss_en": "All living things need oxygen.", "gloss_zh": "所有生物都需要氧气。", "source": "5900258/Adou_Fr" }
 ] },
 { "type": "callout", "lang": "DE", "title": "Compared with German and Japanese", "items": ["[-i] works like German [be-]: _steigen_ and _besteigen_, *naik* and *menaiki*. The place becomes the direct object.", "Causative [-kan] turns 自動詞 into 他動詞: 寝る and 寝かせる, *tidur* and *menidurkan*."] },
 { "type": "roots", "items": ["jalan", "kenal", "dengar", "baca"] }
@@ -191,7 +217,9 @@
 { "type": "examples", "items": [
 { "id": "nom-1", "baku": "Penulis buku ini orang Melaka.", "gloss_literal": "peN.write book this person Malacca", "colloquial": "Penulis buku ni orang Melaka.", "colloquial_literal": "peN.write book this person Malacca", "gloss_en": "The author of this book is from Malacca.", "gloss_zh": "这本书的作者是马六甲人。" },
 { "id": "nom-2", "baku": "Kebersihan penting untuk kesihatan.", "gloss_literal": "ke.clean.AN important for ke.healthy.AN", "gloss_en": "Cleanliness is important for health.", "gloss_zh": "清洁对健康很重要。" },
-{ "id": "nom-3", "baku": "Perjalanan ke Ipoh mengambil masa dua jam.", "gloss_literal": "per.walk.AN to Ipoh meN.take time two hour", "colloquial": "Pergi Ipoh ambil masa dua jam.", "colloquial_literal": "go Ipoh take time two hour", "gloss_en": "The trip to Ipoh takes two hours.", "gloss_zh": "去怡保要两个小时。" }
+{ "id": "nom-3", "baku": "Perjalanan ke Ipoh mengambil masa dua jam.", "gloss_literal": "per.walk.AN to Ipoh meN.take time two hour", "colloquial": "Pergi Ipoh ambil masa dua jam.", "colloquial_literal": "go Ipoh take time two hour", "gloss_en": "The trip to Ipoh takes two hours.", "gloss_zh": "去怡保要两个小时。" },
+{ "id": "nom-4", "baku": "Saya ada masalah kewangan.", "gloss_literal": "1SG have problem ke.money.AN", "colloquial": "Saya ada masalah duit.", "colloquial_literal": "1SG have problem money", "gloss_en": "I have money problems.", "gloss_zh": "我有财务问题。", "source": "7594599/feudalism" },
+{ "id": "nom-5", "baku": "Saya bersetuju dengan pendapat ini.", "gloss_literal": "1SG ber.agree with peN.get this", "colloquial": "Saya setuju dengan pendapat ni.", "colloquial_literal": "1SG agree with peN.get this", "gloss_en": "I agree with this opinion.", "gloss_zh": "我同意这个看法。", "source": "2391686/Adou_Fr" }
 ] },
 { "type": "roots", "items": ["ajar", "guna", "makan", "kerja"] }
 ] },
@@ -208,7 +236,10 @@
 { "id": "part-1", "baku": "Cubalah durian ini.", "gloss_literal": "try.LAH durian this", "colloquial": "Cubalah durian ni.", "colloquial_literal": "try.LAH durian this", "gloss_en": "Do try this durian.", "gloss_zh": "尝尝这个榴莲吧。" },
 { "id": "part-2", "baku": "Benarkah dia sudah berkahwin?", "gloss_literal": "true.KAH 3SG already ber.marry", "colloquial": "Betul ke dia dah kahwin?", "colloquial_literal": "true Q 3SG already marry", "gloss_en": "Is it true that he or she is married?", "gloss_zh": "他真的结婚了吗？" },
 { "id": "part-3", "baku": "Siapa pun boleh datang.", "gloss_literal": "who PUN can come", "colloquial": "Siapa-siapa pun boleh datang.", "colloquial_literal": "who~any PUN can come", "gloss_en": "Anyone can come.", "gloss_zh": "谁都可以来。" },
-{ "id": "part-4", "baku": "Saya ada sepuluh ringgit sahaja.", "gloss_literal": "1SG have ten ringgit only", "colloquial": "Saya ada sepuluh ringgit je.", "colloquial_literal": "1SG have ten ringgit only", "gloss_en": "I only have ten ringgit.", "gloss_zh": "我只有十令吉。" }
+{ "id": "part-4", "baku": "Saya ada sepuluh ringgit sahaja.", "gloss_literal": "1SG have ten ringgit only", "colloquial": "Saya ada sepuluh ringgit je.", "colloquial_literal": "1SG have ten ringgit only", "gloss_en": "I only have ten ringgit.", "gloss_zh": "我只有十令吉。" },
+{ "id": "part-5", "baku": "Bilakah awak akan pulang?", "gloss_literal": "when.KAH 2SG will go.home", "colloquial": "Bila awak nak balik?", "colloquial_literal": "when 2SG going.to go.back", "gloss_en": "When will you go home?", "gloss_zh": "你什么时候回家？", "source": "5239315/feudalism" },
+{ "id": "part-6", "baku": "Mudah sahaja membaca buku ini.", "gloss_literal": "easy only meN.read book this", "colloquial": "Senang je baca buku ni.", "colloquial_literal": "easy only read book this", "gloss_en": "This book is easy to read.", "gloss_zh": "这本书很容易读。", "source": "9714162/imperiex" },
+{ "id": "part-7", "baku": "Saya pun suka kugiran itu juga.", "gloss_literal": "1SG PUN like band that also", "colloquial": "Saya pun suka band tu.", "colloquial_literal": "1SG PUN like band that", "gloss_en": "I love that band too.", "gloss_zh": "我也喜欢那个乐队。", "source": "9682975/imperiex" }
 ] },
 { "type": "callout", "lang": "JP", "title": "Compared with Japanese and Korean", "items": ["*Pun* is close to も and 도: *saya pun* = 私も = 나도, and *siapa pun* = 誰でも = 누구도.", "[-kah] is か, but it follows the word in question, and that word moves to the front."] }
 ] },
@@ -226,7 +257,9 @@
 { "type": "examples", "items": [
 { "id": "red-1", "baku": "Buku-buku itu mahal.", "gloss_literal": "book~PL that expensive", "colloquial": "Buku-buku tu mahal.", "colloquial_literal": "book~PL that expensive", "gloss_en": "Those books are expensive.", "gloss_zh": "那些书很贵。" },
 { "id": "red-2", "baku": "Kami berjalan-jalan di tepi pantai.", "gloss_literal": "1PL.EXCL ber.walk~about at edge beach", "colloquial": "Kitorang jalan-jalan kat tepi pantai.", "colloquial_literal": "1PL.EXCL walk~about at edge beach", "gloss_en": "We strolled along the beach.", "gloss_zh": "我们在海边散步。" },
-{ "id": "red-3", "baku": "Langit petang itu kemerah-merahan.", "gloss_literal": "sky evening that ke.red~red.AN", "colloquial": "Langit petang tu kemerah-merahan.", "colloquial_literal": "sky evening that ke.red~red.AN", "gloss_en": "The sky that evening was reddish.", "gloss_zh": "那天傍晚的天空红红的。" }
+{ "id": "red-3", "baku": "Langit petang itu kemerah-merahan.", "gloss_literal": "sky evening that ke.red~red.AN", "colloquial": "Langit petang tu kemerah-merahan.", "colloquial_literal": "sky evening that ke.red~red.AN", "gloss_en": "The sky that evening was reddish.", "gloss_zh": "那天傍晚的天空红红的。" },
+{ "id": "red-4", "baku": "Hati-hati! Lantai basah.", "gloss_literal": "careful floor wet", "colloquial": "Jaga-jaga! Lantai basah.", "colloquial_literal": "careful floor wet", "gloss_en": "Be careful! The floor is wet.", "gloss_zh": "小心！地板是湿的。", "source": "10180840/Kazuki278" },
+{ "id": "red-5", "baku": "Kita tidak perlu tergesa-gesa.", "gloss_literal": "1PL.INCL not need in.a.hurry", "colloquial": "Tak payah tergesa-gesa.", "colloquial_literal": "no need in.a.hurry", "gloss_en": "We don't have to hurry.", "gloss_zh": "咱们不用着急。", "source": "10653399/imperiex" }
 ] },
 { "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["Casual doubling matches 走走, 看看.", "Thorough doubling matches 好好: *jaga baik-baik* = 好好照顾."] }
 ] }
@@ -239,6 +272,14 @@
 ["Exams, letters, news, speeches", "Baku, full affixes"],
 ["Shops, offices, strangers", "*saya* + *awak* or a title, short words, few affixes"],
 ["Friends, chat messages", "*aku* + *kau*, full contraction"]
+] },
+{ "type": "text", "t": "In each pair below, the same contributor to Tatoeba wrote both versions of one English sentence. Flip the switch and compare." },
+{ "type": "examples", "items": [
+{ "id": "reg-1", "baku": "Saya sedang cuba mempelajari bahasa Inggeris.", "gloss_literal": "1SG PROG try meN.study.I language English", "colloquial": "Saya cuba nak belajar bahasa Inggeris.", "colloquial_literal": "1SG try want ber.study language English", "gloss_en": "I'm trying to learn English.", "gloss_zh": "我在努力学英语。", "source": "7593049/feudalism", "source_colloquial": "3677888/feudalism" },
+{ "id": "reg-2", "baku": "Adakah awak hendak secawan kopi?", "gloss_literal": "Q 2SG want one.cup coffee", "colloquial": "Kamu mahu secawan kopi?", "colloquial_literal": "2SG want one.cup coffee", "gloss_en": "Do you want a cup of coffee?", "gloss_zh": "你要一杯咖啡吗？", "source": "5239318/feudalism", "source_colloquial": "7593059/feudalism" },
+{ "id": "reg-3", "baku": "Tiada apa yang perlu ditakuti.", "gloss_literal": "there.is.no what REL need di.fear.I", "colloquial": "Tak perlu takut.", "colloquial_literal": "not need afraid", "gloss_en": "There's no reason to be afraid.", "gloss_zh": "没什么好怕的。", "source": "4642335/feudalism", "source_colloquial": "7593058/feudalism" },
+{ "id": "reg-4", "baku": "Boleh tolong tambahkan kopi?", "gloss_literal": "can help add.KAN coffee", "colloquial": "Nak kopi lagi, boleh?", "colloquial_literal": "want coffee more can", "gloss_en": "Could I have some more coffee?", "gloss_zh": "可以再来点咖啡吗？", "source": "4636624/feudalism", "source_colloquial": "7593060/feudalism" },
+{ "id": "reg-5", "baku": "Pernahkah kamu ke Paris?", "gloss_literal": "ever.KAH 2SG to Paris", "colloquial": "Kamu pernah pergi ke Paris?", "colloquial_literal": "2SG ever go to Paris", "gloss_en": "Have you ever been to Paris?", "gloss_zh": "你去过巴黎吗？", "source": "7593056/feudalism", "source_colloquial": "4635643/feudalism" }
 ] },
 { "type": "callout", "lang": "DE", "title": "Compared with German and Japanese", "items": ["The gap is like _Schriftsprache_ and _Umgangssprache_, or 書き言葉 and 話し言葉. Unlike Japanese, the verb endings carry no politeness. Pronouns and titles do."] }
 ] },
@@ -255,7 +296,9 @@
 ] },
 { "type": "examples", "items": [
 { "id": "drop-1", "baku": "Dia sudah membeli kereta baharu.", "gloss_literal": "3SG already meN.buy car new", "colloquial": "Dia dah beli kereta baru.", "colloquial_literal": "3SG already buy car new", "gloss_en": "He or she has bought a new car.", "gloss_zh": "他买了新车。" },
-{ "id": "drop-2", "baku": "Dia dimarahi oleh bapanya.", "gloss_literal": "3SG di.angry.I by father.3SG", "colloquial": "Dia kena marah dengan ayah dia.", "colloquial_literal": "3SG KENA angry with father 3SG", "gloss_en": "He or she got scolded by their father.", "gloss_zh": "他被爸爸骂了。" }
+{ "id": "drop-2", "baku": "Dia dimarahi oleh bapanya.", "gloss_literal": "3SG di.angry.I by father.3SG", "colloquial": "Dia kena marah dengan ayah dia.", "colloquial_literal": "3SG KENA angry with father 3SG", "gloss_en": "He or she got scolded by their father.", "gloss_zh": "他被爸爸骂了。" },
+{ "id": "drop-3", "baku": "Saya perlu membuang sampah.", "gloss_literal": "1SG need meN.throw rubbish", "colloquial": "Saya kena buang sampah.", "colloquial_literal": "1SG must throw rubbish", "gloss_en": "I have to take out the rubbish.", "gloss_zh": "我得去倒垃圾。", "source": "10152705/Kazuki278" },
+{ "id": "drop-4", "baku": "Tom telah dibuang sekolah.", "gloss_literal": "Tom already di.throw school", "colloquial": "Tom kena buang sekolah.", "colloquial_literal": "Tom KENA throw school", "gloss_en": "Tom got expelled from school.", "gloss_zh": "汤姆被学校开除了。", "source": "10656045/imperiex" }
 ] },
 { "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["*Kena* is 挨 or 被: *kena marah* = 挨骂. Before a plain verb it can also mean “have to”: *kena pergi* = 得去."] }
 ] },
@@ -278,7 +321,10 @@
 { "type": "examples", "items": [
 { "id": "con-1", "baku": "Awak hendak pergi ke mana?", "gloss_literal": "2SG want go to where", "colloquial": "Awak nak pergi mana?", "colloquial_literal": "2SG want go where", "gloss_en": "Where are you going?", "gloss_zh": "你要去哪里？" },
 { "id": "con-2", "baku": "Saya hendak minum air sahaja.", "gloss_literal": "1SG want drink water only", "colloquial": "Saya nak minum air je.", "colloquial_literal": "1SG want drink water only", "gloss_en": "I just want some water.", "gloss_zh": "我只想喝水。" },
-{ "id": "con-3", "baku": "Mengapa anda tidak datang?", "gloss_literal": "why 2SG not come", "colloquial": "Kenapa awak tak datang?", "colloquial_literal": "why 2SG not come", "gloss_en": "Why didn't you come?", "gloss_zh": "你为什么没来？" }
+{ "id": "con-3", "baku": "Mengapa anda tidak datang?", "gloss_literal": "why 2SG not come", "colloquial": "Kenapa awak tak datang?", "colloquial_literal": "why 2SG not come", "gloss_en": "Why didn't you come?", "gloss_zh": "你为什么没来？" },
+{ "id": "con-4", "baku": "Saya tidak memerlukan apa-apa.", "gloss_literal": "1SG not meN.need.KAN anything", "colloquial": "Saya tak perlukan apa-apa.", "colloquial_literal": "1SG not need.KAN anything", "gloss_en": "I don't need anything.", "gloss_zh": "我什么都不需要。", "source_colloquial": "4635748/feudalism" },
+{ "id": "con-5", "baku": "Mengapa awak berhenti?", "gloss_literal": "why 2SG stop", "colloquial": "Kenapa awak berhenti?", "colloquial_literal": "why 2SG stop", "gloss_en": "Why did you stop?", "gloss_zh": "你为什么停下来？", "source": "10657665/imperiex" },
+{ "id": "con-6", "baku": "Terima kasih kerana menolong saya!", "gloss_literal": "receive love because meN.help 1SG", "colloquial": "Terima kasih sebab tolong aku!", "colloquial_literal": "receive love because help 1SG", "gloss_en": "Thanks for helping me!", "gloss_zh": "谢谢你帮我！", "source_colloquial": "4977084/feudalism" }
 ] }
 ] }
 ] }

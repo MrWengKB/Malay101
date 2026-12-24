@@ -89,6 +89,7 @@ details.call { margin: .8rem 0; border: 1px solid var(--line); border-radius: 8p
 .tree > li { position: relative; padding: .55rem 0 .55rem .3rem; border-bottom: 1px solid var(--line); }
 .tree > li::before { content: ""; position: absolute; left: -1rem; top: 1.25rem; width: .9rem; border-top: 2px solid var(--accent); }
 .tree .word { font-size: 1.1rem; }
+.src { font-size: .78rem; color: var(--muted); margin-left: .4rem; white-space: nowrap; }
 .meta { font-size: .88rem; color: var(--muted); }
 
 #pop { position: absolute; z-index: 4; width: max-content; max-width: min(22rem, calc(100vw - 1.5rem)); background: var(--panel); border: 1px solid var(--accent); border-radius: 8px; padding: .7rem .9rem; box-shadow: 0 4px 14px rgb(30 30 30 / .1); font-size: .95rem; }

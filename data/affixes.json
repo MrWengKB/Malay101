@@ -31,8 +31,16 @@
 ["s", "[meny-]", "**s drops**", "*sapu* → *menyapu* sweep"],
 ["l, m, n, ng, ny, r, w, y", "[me-]", "stays", "*lihat* → *melihat* see · *masak* → *memasak* cook"],
 ["one-syllable root", "[menge-]", "stays", "*cat* → *mengecat* paint"]
+] },
+{ "caption": "When p, t, k or s does not behave", "head": ["Case", "What happens", "Examples"], "rows": [
+["consonant cluster in a loanword", "stays", "*proses* → *memproses* process · *stabil* → *menstabilkan* stabilise · *klasifikasi* → *mengklasifikasikan* classify"],
+["kh and sy", "stay: each is one sound, not k or s", "*khianat* → *mengkhianati* betray · *syarat* → *mensyaratkan* stipulate"],
+["root that opens like a prefix, [pe-] or [ter-]", "stays", "*pengaruh* → *mempengaruhi* influence · *percaya* → *mempercayai* trust · *terjemah* → *menterjemahkan* translate · *tertawa* → *mentertawakan* laugh at"],
+["a few roots in t, learned one by one", "stays", "*tadbir* → *mentadbir* administer · *tafsir* → *mentafsir* interpret · *ternak* → *menternak* breed animals"],
+["[ke-] or [se-] already on the root", "k and s drop as usual", "*ke tepi* → *mengetepikan* set aside · *ke muka* → *mengemukakan* put forward · *seluruh* → *menyeluruh* thorough"],
+["one syllable, any first letter", "[menge-], nothing drops", "*bom* → *mengebom* bomb · *lap* → *mengelap* wipe · *had* → *mengehadkan* limit · *syak* → *mengesyaki* suspect"]
 ] } ],
-"notes": ["Memory aid: **p t k s** are the voiceless starters that vanish. [c] is voiceless too, but it stays.", "Loanwords with a consonant cluster keep their first letter: *proses* → *memproses*, *kritik* → *mengkritik*.", "A prefix after [meN-] is not a root, so its p stays: *memperkenalkan* introduce. *Mempunyai* own is a fixed exception.", "*Fikir* think was once spelled *pikir* and still drops its first letter: *memikirkan* think about.", "*Kaji* has two verbs: *mengkaji* study, research, and *mengaji* recite the Quran."],
+"notes": ["Memory aid: **p t k s** are the voiceless starters that vanish. [c] is voiceless too, but it stays.", "A prefix after [meN-] is not a root, so its p stays: *memperkenalkan* introduce. *Mempunyai* own is a fixed exception.", "*Fikir* think was once spelled *pikir* and still drops its first letter: *memikirkan* think about.", "*Kaji* has two verbs: *mengkaji* study, research, and *mengaji* recite the Quran."],
 "callout": { "lang": "KR", "title": "Compared with Korean and Italian", "items": ["The nasal shifts to where the next consonant is made, as in Italian _impossibile, indiretto_.", "Korean does the reverse and nasalises the stop itself: 국물 [궁물]."] } },
 "di": { "label": "di-", "name": "Object-first verb for he, she, they and named people. No sound changes at all.", "tables": [
 { "head": ["Active", "With di-", "Meaning"], "rows": [
@@ -41,7 +49,7 @@
 ["*menyapu*", "*disapu*", "be swept: the s comes back"],
 ["*menggunakan*", "*digunakan*", "be used: [-kan] stays"]
 ] } ],
-"notes": ["The prefix [di-] is written together: *dibuat* made. The preposition *di* is written apart: *di rumah* at home."] },
+"notes": ["[Di-] is also a quick test for the root: *ditadbir* has the same t as *mentadbir*, but *ditulis* brings back the t that *menulis* lost.", "The prefix [di-] is written together: *dibuat* made. The preposition *di* is written apart: *di rumah* at home."] },
 "kan-i": { "label": "-kan / -i", "name": "Both add an object. -kan moves something or makes it happen. -i aims at a place or person that stays put.", "tables": [
 { "head": ["Suffix", "Use", "Examples"], "rows": [
 ["[-kan]", "make it happen", "*tidur* → *menidurkan* put to sleep · *besar* → *membesarkan* enlarge, bring up"],
@@ -53,7 +61,18 @@
 ["*Dia menghadiahkan buku kepada saya.* The **book** is the object.", "*Dia menghadiahi saya buku.* The **person** is the object."],
 ["*menjalankan* run, carry out (a business, a plan)", "*menjalani* go through (treatment, training)"],
 ["*memperkenalkan* introduce (someone to others)", "*mengenali* recognise (someone)"]
-] } ] },
+] },
+{ "caption": "Spelling at the join", "head": ["Root", "Rule", "Examples"], "rows": [
+["ends in k, plus [-kan]", "write kk", "*naik* → *menaikkan* raise · *masuk* → *memasukkan* put in · *tunjuk* → *menunjukkan* show"],
+["ends in a, plus [-an]", "keep both a", "*raja* → *kerajaan* government · *ada* → *keadaan* condition"],
+["ends in i", "no second [-i]", "*beri* → *memberi*, *memberikan* give"]
+] },
+{ "caption": "With memper-", "head": ["Frame", "Use", "Examples"], "rows": [
+["[memper-]", "make more so, with qualities", "*besar* → *memperbesar* enlarge · *cepat* → *mempercepat* speed up"],
+["[memper-]…[-kan]", "cause to be", "*kenal* → *memperkenalkan* introduce · *lihat* → *memperlihatkan* show"],
+["[memper-]…[-i]", "make better or complete", "*baik* → *memperbaiki* improve, repair"]
+] } ],
+"notes": ["The p of [memper-] never drops, because it belongs to a prefix."] },
 "nom": { "label": "peN-, -an, per-…-an, ke-…-an", "name": "Four frames cover most nouns made from roots.", "tables": [
 { "head": ["Frame", "Result", "Examples", "English"], "rows": [
 ["[peN-]", "person or tool that does it", "*penulis* writer · *pembaca* reader · *penyapu* broom", "-er"],
@@ -61,6 +80,12 @@
 ["[peN-]…[-an]", "the process, from [meN-] verbs", "*penulisan* (act of) writing · *penggunaan* usage", "-tion, -ing"],
 ["[per-]…[-an]", "the activity, from [ber-] verbs", "*perjalanan* journey · *permainan* game", "-tion, -ment"],
 ["[ke-]…[-an]", "abstract quality or state", "*kebersihan* cleanliness · *kesihatan* health", "-ness, -ity"]
+] },
+{ "caption": "peN- edge cases", "head": ["Case", "Examples"], "rows": [
+["Whatever the verb keeps, the noun keeps", "*mentadbir* → *pentadbir* administrator · *menterjemahkan* → *penterjemah* translator · *menternak* → *penternak* breeder"],
+["One syllable: [penge-]", "*mengebom* → *pengebom* bomber"],
+["No nasal before l, m, n, ng, ny, r, w, y", "*melawat* → *pelawat* visitor · *menyanyi* → *penyanyi* singer"],
+["[pe-] without a nasal is a different prefix", "*pesakit* patient, but *penyakit* disease · *pesuruh* errand person, but *penyuruh* the one who gives the order · *petani* farmer (*bertani* to farm)"]
 ] } ],
 "notes": ["[peN-] follows the same nasal rule as [meN-]: *menulis* and *penulis*, *menyapu* and *penyapu*.", "Verbs in [be-] and [bel-] give [pe-] and [pel-]: *bekerja*, *pekerja*, *pekerjaan*; *belajar*, *pelajar*, *pelajaran*.", "That is why *pelajar* is a learner but *pengajar* is a teacher."] }
 },
@@ -74,7 +99,8 @@
 "s": "Before s the nasal is ny, and the s drops.",
 "liquid": "Before l, m, n, ng, ny, r, w and y there is no nasal, only me-.",
 "mono": "A one-syllable root takes menge-, and nothing drops.",
-"cluster": "A loanword starting with a consonant cluster keeps its first letter."
+"cluster": "A loanword starting with a consonant cluster keeps its first letter.",
+"keep": "The nasal is regular, but this root is an exception and keeps its first letter."
 },
 "men_drill": [
 { "root": "sapu", "en": "sweep", "zh": "扫" }, { "root": "pukul", "en": "hit", "zh": "打" }, { "root": "tulis", "en": "write", "zh": "写" }, { "root": "cari", "en": "look for", "zh": "找" },
@@ -83,10 +109,16 @@
 { "root": "tunggu", "en": "wait for", "zh": "等" }, { "root": "potong", "en": "cut", "zh": "切" }, { "root": "simpan", "en": "keep, store", "zh": "收" }, { "root": "kejar", "en": "chase", "zh": "追" },
 { "root": "ambil", "en": "take", "zh": "拿" }, { "root": "hantar", "en": "send", "zh": "送" }, { "root": "goreng", "en": "fry", "zh": "炒" }, { "root": "rasa", "en": "feel", "zh": "感觉" },
 { "root": "cat", "en": "paint", "zh": "油漆", "rule": "mono" }, { "root": "proses", "en": "process", "zh": "处理", "rule": "cluster" }, { "root": "kritik", "en": "criticise", "zh": "批评", "rule": "cluster" }, { "root": "tolong", "en": "help", "zh": "帮" },
-{ "root": "pakai", "en": "wear, use", "zh": "穿, 用" }, { "root": "sewa", "en": "rent", "zh": "租" }, { "root": "undang", "en": "invite", "zh": "邀请" }, { "root": "nyanyi", "en": "sing", "zh": "唱" }
+{ "root": "pakai", "en": "wear, use", "zh": "穿, 用" }, { "root": "sewa", "en": "rent", "zh": "租" }, { "root": "undang", "en": "invite", "zh": "邀请" }, { "root": "nyanyi", "en": "sing", "zh": "唱" },
+{ "root": "pilih", "en": "choose", "zh": "选" }, { "root": "terima", "en": "receive", "zh": "收" }, { "root": "sokong", "en": "support", "zh": "支持" }, { "root": "susun", "en": "arrange", "zh": "排列" },
+{ "root": "kawal", "en": "control", "zh": "控制" }, { "root": "kutip", "en": "pick up, collect", "zh": "捡, 收" }, { "root": "ubah", "en": "change", "zh": "改变" }, { "root": "ikut", "en": "follow", "zh": "跟" }, { "root": "urus", "en": "manage", "zh": "处理" },
+{ "root": "hias", "en": "decorate", "zh": "装饰" }, { "root": "ganggu", "en": "disturb", "zh": "打扰" }, { "root": "cuci", "en": "wash", "zh": "洗" }, { "root": "jemput", "en": "invite, pick up", "zh": "邀请, 接" }, { "root": "jaga", "en": "look after", "zh": "照顾" },
+{ "root": "fitnah", "en": "slander", "zh": "诽谤" }, { "root": "veto", "en": "veto", "zh": "否决" }, { "root": "lukis", "en": "draw", "zh": "画" }, { "root": "lawat", "en": "visit", "zh": "参观" }, { "root": "rawat", "en": "treat (medically)", "zh": "治疗" }, { "root": "nilai", "en": "evaluate", "zh": "评价" },
+{ "root": "tukar", "en": "change, swap", "zh": "换" }, { "root": "tendang", "en": "kick", "zh": "踢" }, { "root": "sentuh", "en": "touch", "zh": "碰" }, { "root": "pinjam", "en": "borrow", "zh": "借" }, { "root": "panggil", "en": "call", "zh": "叫" },
+{ "root": "bom", "en": "bomb", "zh": "轰炸", "rule": "mono" }, { "root": "lap", "en": "wipe", "zh": "擦", "rule": "mono" }, { "root": "pam", "en": "pump", "zh": "打气", "rule": "mono" },
+{ "root": "tadbir", "en": "administer", "zh": "管理", "rule": "keep" }, { "root": "tafsir", "en": "interpret", "zh": "诠释", "rule": "keep" }, { "root": "ternak", "en": "breed (animals)", "zh": "饲养", "rule": "keep" }
 ],
 "words": [
-{ "word": "memikirkan", "root": "fikir", "breakdown": ["mem-", "fikir", "-kan"], "gloss_en": "to think about", "gloss_zh": "考虑", "module_ref": "M2-men" },
 { "word": "membeli", "root": "beli", "breakdown": ["mem-", "beli"], "gloss_en": "to buy", "gloss_zh": "买", "module_ref": "M2-men" },
 { "word": "membelikan", "root": "beli", "breakdown": ["mem-", "beli", "-kan"], "gloss_en": "to buy for someone", "gloss_zh": "给…买", "module_ref": "M2-val" },
 { "word": "membayar", "root": "bayar", "breakdown": ["mem-", "bayar"], "gloss_en": "to pay", "gloss_zh": "付款", "module_ref": "M2-men" },
@@ -98,18 +130,14 @@
 { "word": "berjumpa", "root": "jumpa", "breakdown": ["ber-", "jumpa"], "gloss_en": "to meet", "gloss_zh": "见面", "module_ref": "M2-ber" },
 { "word": "berenang", "root": "renang", "breakdown": ["be-", "renang"], "gloss_en": "to swim", "gloss_zh": "游泳", "module_ref": "M2-ber" },
 { "word": "berkahwin", "root": "kahwin", "breakdown": ["ber-", "kahwin"], "gloss_en": "to get married", "gloss_zh": "结婚", "module_ref": "M2-ber" },
-{ "word": "terbuka", "root": "buka", "breakdown": ["ter-", "buka"], "gloss_en": "open", "gloss_zh": "开着", "module_ref": "M2-ter" },
-{ "word": "membuka", "root": "buka", "breakdown": ["mem-", "buka"], "gloss_en": "to open something", "gloss_zh": "打开", "module_ref": "M2-men" },
 { "word": "tertidur", "root": "tidur", "breakdown": ["ter-", "tidur"], "gloss_en": "to fall asleep", "gloss_zh": "睡着", "module_ref": "M2-ter" },
 { "word": "menidurkan", "root": "tidur", "breakdown": ["men-", "tidur", "-kan"], "gloss_en": "to put to sleep", "gloss_zh": "哄睡", "module_ref": "M2-val" },
 { "word": "tertinggi", "root": "tinggi", "breakdown": ["ter-", "tinggi"], "gloss_en": "tallest, highest", "gloss_zh": "最高", "module_ref": "M2-ter" },
 { "word": "terangkat", "root": "angkat", "breakdown": ["ter-", "angkat"], "gloss_en": "lifted; able to be lifted", "gloss_zh": "提得动", "module_ref": "M2-ter" },
-{ "word": "terasa", "root": "rasa", "breakdown": ["te-", "rasa"], "gloss_en": "to be felt", "gloss_zh": "感觉到", "module_ref": "M2-ter" },
 { "word": "bangunan", "root": "bangun", "breakdown": ["bangun", "-an"], "gloss_en": "building", "gloss_zh": "建筑物", "module_ref": "M3-nom" },
 { "word": "memasak", "root": "masak", "breakdown": ["me-", "masak"], "gloss_en": "to cook", "gloss_zh": "煮", "module_ref": "M2-men" },
 { "word": "mencari", "root": "cari", "breakdown": ["men-", "cari"], "gloss_en": "to look for", "gloss_zh": "找", "module_ref": "M2-men" },
 { "word": "menjual", "root": "jual", "breakdown": ["men-", "jual"], "gloss_en": "to sell", "gloss_zh": "卖", "module_ref": "M2-men" },
-{ "word": "melihat", "root": "lihat", "breakdown": ["me-", "lihat"], "gloss_en": "to see", "gloss_zh": "看", "module_ref": "M2-men" },
 { "word": "mengira", "root": "kira", "breakdown": ["meng-", "kira"], "gloss_en": "to count", "gloss_zh": "算", "module_ref": "M2-men" },
 { "word": "mengecat", "root": "cat", "breakdown": ["menge-", "cat"], "gloss_en": "to paint", "gloss_zh": "油漆", "module_ref": "M2-men" },
 { "word": "memproses", "root": "proses", "breakdown": ["mem-", "proses"], "gloss_en": "to process", "gloss_zh": "处理", "module_ref": "M2-men" },
@@ -137,6 +165,77 @@
 { "word": "kemerah-merahan", "root": "merah", "breakdown": ["ke-", "merah × 2", "-an"], "gloss_en": "reddish", "gloss_zh": "带红色的", "module_ref": "M3-red" },
 { "word": "tolong-menolong", "root": "tolong", "breakdown": ["tolong", "men-", "tolong"], "gloss_en": "to help one another", "gloss_zh": "互相帮助", "module_ref": "M3-red" },
 { "word": "belikan", "root": "beli", "breakdown": ["beli", "-kan"], "gloss_en": "to buy for someone (spoken)", "gloss_zh": "给…买", "module_ref": "M4-drop" },
-{ "word": "tidurkan", "root": "tidur", "breakdown": ["tidur", "-kan"], "gloss_en": "to put to sleep (spoken)", "gloss_zh": "哄睡", "module_ref": "M4-drop" }
+{ "word": "tidurkan", "root": "tidur", "breakdown": ["tidur", "-kan"], "gloss_en": "to put to sleep (spoken)", "gloss_zh": "哄睡", "module_ref": "M4-drop" },
+{ "word": "mentadbir", "root": "tadbir", "breakdown": ["men-", "tadbir"], "gloss_en": "to administer", "gloss_zh": "管理", "module_ref": "M2-men" },
+{ "word": "mentafsir", "root": "tafsir", "breakdown": ["men-", "tafsir"], "gloss_en": "to interpret", "gloss_zh": "诠释", "module_ref": "M2-men", "dict": false },
+{ "word": "menternak", "root": "ternak", "breakdown": ["men-", "ternak"], "gloss_en": "to breed, rear (animals)", "gloss_zh": "饲养", "module_ref": "M2-men", "dict": false },
+{ "word": "menterjemahkan", "root": "terjemah", "breakdown": ["men-", "terjemah", "-kan"], "gloss_en": "to translate", "gloss_zh": "翻译", "module_ref": "M2-men" },
+{ "word": "mentertawakan", "root": "tertawa", "breakdown": ["men-", "tertawa", "-kan"], "gloss_en": "to laugh at", "gloss_zh": "嘲笑", "module_ref": "M2-men" },
+{ "word": "mempengaruhi", "root": "pengaruh", "breakdown": ["mem-", "pengaruh", "-i"], "gloss_en": "to influence", "gloss_zh": "影响", "module_ref": "M2-men" },
+{ "word": "mempercayai", "root": "percaya", "breakdown": ["mem-", "percaya", "-i"], "gloss_en": "to believe, trust", "gloss_zh": "相信", "module_ref": "M2-men" },
+{ "word": "mempelajari", "root": "ajar", "breakdown": ["mem-", "pel-", "ajar", "-i"], "gloss_en": "to study, learn (something)", "gloss_zh": "学习, 研究", "module_ref": "M2-val" },
+{ "word": "mensyaratkan", "root": "syarat", "breakdown": ["men-", "syarat", "-kan"], "gloss_en": "to stipulate", "gloss_zh": "规定", "module_ref": "M2-men" },
+{ "word": "menstabilkan", "root": "stabil", "breakdown": ["men-", "stabil", "-kan"], "gloss_en": "to stabilise", "gloss_zh": "使稳定", "module_ref": "M2-men" },
+{ "word": "mengklasifikasikan", "root": "klasifikasi", "breakdown": ["meng-", "klasifikasi", "-kan"], "gloss_en": "to classify", "gloss_zh": "分类", "module_ref": "M2-men" },
+{ "word": "mengkhianati", "root": "khianat", "breakdown": ["meng-", "khianat", "-i"], "gloss_en": "to betray", "gloss_zh": "背叛", "module_ref": "M2-men" },
+{ "word": "menyeluruh", "root": "luruh", "breakdown": ["meny-", "se-", "luruh"], "gloss_en": "thorough, overall", "gloss_zh": "全面", "module_ref": "M2-men" },
+{ "word": "mengetepikan", "root": "tepi", "breakdown": ["meng-", "ke-", "tepi", "-kan"], "gloss_en": "to set aside", "gloss_zh": "搁置", "module_ref": "M2-men" },
+{ "word": "mengemukakan", "root": "muka", "breakdown": ["meng-", "ke-", "muka", "-kan"], "gloss_en": "to put forward", "gloss_zh": "提出", "module_ref": "M2-men" },
+{ "word": "mengebom", "root": "bom", "breakdown": ["menge-", "bom"], "gloss_en": "to bomb", "gloss_zh": "轰炸", "module_ref": "M2-men" },
+{ "word": "mengelap", "root": "lap", "breakdown": ["menge-", "lap"], "gloss_en": "to wipe", "gloss_zh": "擦", "module_ref": "M2-men" },
+{ "word": "mengepam", "root": "pam", "breakdown": ["menge-", "pam"], "gloss_en": "to pump", "gloss_zh": "打气", "module_ref": "M2-men" },
+{ "word": "mengehadkan", "root": "had", "breakdown": ["menge-", "had", "-kan"], "gloss_en": "to limit", "gloss_zh": "限制", "module_ref": "M2-men" },
+{ "word": "mengesyaki", "root": "syak", "breakdown": ["menge-", "syak", "-i"], "gloss_en": "to suspect", "gloss_zh": "怀疑", "module_ref": "M2-men" },
+{ "word": "menghendaki", "root": "hendak", "breakdown": ["meng-", "hendak", "-i"], "gloss_en": "to want, require", "gloss_zh": "要, 要求", "module_ref": "M2-men" },
+{ "word": "menyanyi", "root": "nyanyi", "breakdown": ["me-", "nyanyi"], "gloss_en": "to sing", "gloss_zh": "唱歌", "module_ref": "M2-men" },
+{ "word": "menaikkan", "root": "naik", "breakdown": ["me-", "naik", "-kan"], "gloss_en": "to raise", "gloss_zh": "提高", "module_ref": "M2-val" },
+{ "word": "menunjukkan", "root": "tunjuk", "breakdown": ["men-", "tunjuk", "-kan"], "gloss_en": "to show, point out", "gloss_zh": "显示", "module_ref": "M2-val" },
+{ "word": "kerajaan", "root": "raja", "breakdown": ["ke-", "raja", "-an"], "gloss_en": "government", "gloss_zh": "政府", "module_ref": "M3-nom" },
+{ "word": "keadaan", "root": "ada", "breakdown": ["ke-", "ada", "-an"], "gloss_en": "condition, situation", "gloss_zh": "情况", "module_ref": "M3-nom" },
+{ "word": "petani", "root": "tani", "breakdown": ["pe-", "tani"], "gloss_en": "farmer", "gloss_zh": "农夫", "module_ref": "M3-nom" },
+{ "word": "pesuruh", "root": "suruh", "breakdown": ["pe-", "suruh"], "gloss_en": "errand person, office attendant", "gloss_zh": "杂役", "module_ref": "M3-nom" },
+{ "word": "penyuruh", "root": "suruh", "breakdown": ["peny-", "suruh"], "gloss_en": "person who gives the order", "gloss_zh": "指使者", "module_ref": "M3-nom", "dict": false },
+{ "word": "pentadbir", "root": "tadbir", "breakdown": ["pen-", "tadbir"], "gloss_en": "administrator", "gloss_zh": "行政人员", "module_ref": "M3-nom" },
+{ "word": "pentadbiran", "root": "tadbir", "breakdown": ["pen-", "tadbir", "-an"], "gloss_en": "administration", "gloss_zh": "行政", "module_ref": "M3-nom" },
+{ "word": "penterjemah", "root": "terjemah", "breakdown": ["pen-", "terjemah"], "gloss_en": "translator", "gloss_zh": "翻译员", "module_ref": "M3-nom" },
+{ "word": "penternak", "root": "ternak", "breakdown": ["pen-", "ternak"], "gloss_en": "breeder", "gloss_zh": "饲养者", "module_ref": "M3-nom" },
+{ "word": "penyanyi", "root": "nyanyi", "breakdown": ["pe-", "nyanyi"], "gloss_en": "singer", "gloss_zh": "歌手", "module_ref": "M3-nom" },
+{ "word": "pengebom", "root": "bom", "breakdown": ["penge-", "bom"], "gloss_en": "bomber", "gloss_zh": "轰炸机", "module_ref": "M3-nom" },
+{ "word": "pelawat", "root": "lawat", "breakdown": ["pe-", "lawat"], "gloss_en": "visitor", "gloss_zh": "访客", "module_ref": "M3-nom" },
+{ "word": "memperbesar", "root": "besar", "breakdown": ["memper-", "besar"], "gloss_en": "to enlarge", "gloss_zh": "扩大", "module_ref": "M2-val" },
+{ "word": "mempercepat", "root": "cepat", "breakdown": ["memper-", "cepat"], "gloss_en": "to speed up", "gloss_zh": "加快", "module_ref": "M2-val" },
+{ "word": "memperbaiki", "root": "baik", "breakdown": ["memper-", "baik", "-i"], "gloss_en": "to improve, repair", "gloss_zh": "改善; 修理", "module_ref": "M2-val" },
+{ "word": "berborak", "root": "borak", "breakdown": ["ber-", "borak"], "gloss_en": "to chat (spoken)", "gloss_zh": "聊天", "module_ref": "M2-ber", "dict": false },
+{ "word": "berbual", "root": "bual", "breakdown": ["ber-", "bual"], "gloss_en": "to chat", "gloss_zh": "聊天", "module_ref": "M2-ber" },
+{ "word": "berasal", "root": "asal", "breakdown": ["ber-", "asal"], "gloss_en": "to come from", "gloss_zh": "来自", "module_ref": "M2-ber" },
+{ "word": "berdua", "root": "dua", "breakdown": ["ber-", "dua"], "gloss_en": "the two of (us, them)", "gloss_zh": "两个人", "module_ref": "M2-ber" },
+{ "word": "bersedia", "root": "sedia", "breakdown": ["ber-", "sedia"], "gloss_en": "ready", "gloss_zh": "准备好", "module_ref": "M2-ber" },
+{ "word": "berkeluarga", "root": "keluarga", "breakdown": ["ber-", "keluarga"], "gloss_en": "to have a family", "gloss_zh": "有家庭", "module_ref": "M2-ber" },
+{ "word": "bertani", "root": "tani", "breakdown": ["ber-", "tani"], "gloss_en": "to farm", "gloss_zh": "务农", "module_ref": "M2-ber" },
+{ "word": "bersetuju", "root": "setuju", "breakdown": ["ber-", "setuju"], "gloss_en": "to agree", "gloss_zh": "同意", "module_ref": "M2-ber" },
+{ "word": "terlupa", "root": "lupa", "breakdown": ["ter-", "lupa"], "gloss_en": "to forget by accident", "gloss_zh": "忘了", "module_ref": "M2-ter" },
+{ "word": "membawa", "root": "bawa", "breakdown": ["mem-", "bawa"], "gloss_en": "to bring, carry", "gloss_zh": "带", "module_ref": "M2-men" },
+{ "word": "dibawa", "root": "bawa", "breakdown": ["di-", "bawa"], "gloss_en": "to be taken, brought", "gloss_zh": "被带", "module_ref": "M2-pass" },
+{ "word": "menukar", "root": "tukar", "breakdown": ["men-", "tukar"], "gloss_en": "to change, swap", "gloss_zh": "换", "module_ref": "M2-men" },
+{ "word": "memanjat", "root": "panjat", "breakdown": ["mem-", "panjat"], "gloss_en": "to climb", "gloss_zh": "爬", "module_ref": "M2-men" },
+{ "word": "menyewa", "root": "sewa", "breakdown": ["meny-", "sewa"], "gloss_en": "to rent", "gloss_zh": "租", "module_ref": "M2-men" },
+{ "word": "mengunci", "root": "kunci", "breakdown": ["meng-", "kunci"], "gloss_en": "to lock", "gloss_zh": "锁", "module_ref": "M2-men" },
+{ "word": "menggoreng", "root": "goreng", "breakdown": ["meng-", "goreng"], "gloss_en": "to fry", "gloss_zh": "煎, 炒", "module_ref": "M2-men" },
+{ "word": "melawat", "root": "lawat", "breakdown": ["me-", "lawat"], "gloss_en": "to visit", "gloss_zh": "参观", "module_ref": "M2-men" },
+{ "word": "meminum", "root": "minum", "breakdown": ["me-", "minum"], "gloss_en": "to drink", "gloss_zh": "喝", "module_ref": "M2-men" },
+{ "word": "membuang", "root": "buang", "breakdown": ["mem-", "buang"], "gloss_en": "to throw away", "gloss_zh": "丢掉", "module_ref": "M2-men" },
+{ "word": "dibuang", "root": "buang", "breakdown": ["di-", "buang"], "gloss_en": "to be thrown away; expelled", "gloss_zh": "被丢掉; 被开除", "module_ref": "M2-pass", "dict": false },
+{ "word": "menolong", "root": "tolong", "breakdown": ["men-", "tolong"], "gloss_en": "to help", "gloss_zh": "帮助", "module_ref": "M2-men" },
+{ "word": "ditakuti", "root": "takut", "breakdown": ["di-", "takut", "-i"], "gloss_en": "to be feared", "gloss_zh": "被害怕", "module_ref": "M2-pass" },
+{ "word": "melakukan", "root": "laku", "breakdown": ["me-", "laku", "-kan"], "gloss_en": "to do, carry out", "gloss_zh": "做", "module_ref": "M2-val" },
+{ "word": "kuatkan", "root": "kuat", "breakdown": ["kuat", "-kan"], "gloss_en": "to turn up, strengthen", "gloss_zh": "调大, 加强", "module_ref": "M2-val", "dict": false },
+{ "word": "tambahkan", "root": "tambah", "breakdown": ["tambah", "-kan"], "gloss_en": "to add", "gloss_zh": "加", "module_ref": "M2-val", "dict": false },
+{ "word": "perlukan", "root": "perlu", "breakdown": ["perlu", "-kan"], "gloss_en": "to need (spoken)", "gloss_zh": "需要", "module_ref": "M4-drop", "dict": false },
+{ "word": "berikan", "root": "beri", "breakdown": ["beri", "-kan"], "gloss_en": "to give", "gloss_zh": "给", "module_ref": "M2-val" },
+{ "word": "kewangan", "root": "wang", "breakdown": ["ke-", "wang", "-an"], "gloss_en": "finance, financial", "gloss_zh": "财务", "module_ref": "M3-nom" },
+{ "word": "pendapat", "root": "dapat", "breakdown": ["pen-", "dapat"], "gloss_en": "opinion", "gloss_zh": "看法", "module_ref": "M3-nom" },
+{ "word": "ditadbir", "root": "tadbir", "breakdown": ["di-", "tadbir"], "gloss_en": "to be administered", "gloss_zh": "被管理", "module_ref": "M2-pass" },
+{ "word": "melakukannya", "root": "laku", "breakdown": ["me-", "laku", "-kan", "-nya"], "gloss_en": "to do it", "gloss_zh": "做这件事", "module_ref": "M2-val", "dict": false },
+{ "word": "mendengarnya", "root": "dengar", "breakdown": ["men-", "dengar", "-nya"], "gloss_en": "to hear it", "gloss_zh": "听到它", "module_ref": "M2-men", "dict": false }
 ]
 }

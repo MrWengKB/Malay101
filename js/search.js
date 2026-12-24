@@ -14,6 +14,7 @@ function build() {
     put({ type: 'Word', word: d.word, en: d.gloss_en, zh: d.gloss_zh, parts: d.breakdown, href: d.family ? `#/roots/${d.root}` : db.refs.get(d.module_ref).href });
   }
   for (const g of db.loanwords) for (const w of g.words) if (!seen.has(w.word)) put({ type: 'Loanword', word: w.word, en: w.gloss_en, zh: w.gloss_zh, more: w.source, href: '#/loanwords' });
+  for (const g of db.loanwords) g.patterns?.rows.forEach(r => put({ type: 'Rule', title: r.join(' · '), from: 'Loanwords', href: '#/loanwords' }));
   for (const m of db.curriculum.modules) for (const c of m.chapters) {
     const href = `#/${m.id}/${c.id}`;
     put({ type: 'Chapter', title: c.title, en: m.title, href });

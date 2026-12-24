@@ -95,5 +95,168 @@
   {"word":"permainan","breakdown":["per-","main","-an"],"pos":"n","gloss_en":"game","gloss_zh":"游戏","register":"neutral","module_ref":"M3-nom"},
   {"word":"pemain","breakdown":["pe-","main"],"pos":"n","gloss_en":"player","gloss_zh":"球员","register":"neutral","module_ref":"M3-nom"},
   {"word":"main-main","breakdown":["main × 2"],"pos":"v.intrans","gloss_en":"to fool around","gloss_zh":"闹着玩","register":"neutral","module_ref":"M3-red"}
+ ]},
+ {"root":"tahu","gloss_en":"know (a fact)","gloss_zh":"知道","etymology":"Austronesian","derivatives":[
+  {"word":"mengetahui","breakdown":["menge-","tahu","-i"],"pos":"v.trans","gloss_en":"to know, find out","gloss_zh":"知道, 得知","register":"formal","module_ref":"M2-val"},
+  {"word":"diketahui","breakdown":["di-","ke-","tahu","-i"],"pos":"v.pass","gloss_en":"to be known","gloss_zh":"为人所知","register":"neutral","module_ref":"M2-pass","dict":false},
+  {"word":"pengetahuan","breakdown":["penge-","tahu","-an"],"pos":"n","gloss_en":"knowledge","gloss_zh":"知识","register":"neutral","module_ref":"M3-nom"},
+  {"word":"memberitahu","breakdown":["mem-","beri","tahu"],"pos":"v.trans","gloss_en":"to tell, inform","gloss_zh":"告诉","register":"neutral","module_ref":"M2-men"},
+  {"word":"pemberitahuan","breakdown":["pem-","beri","tahu","-an"],"pos":"n","gloss_en":"notice, announcement","gloss_zh":"通知","register":"formal","module_ref":"M3-nom"}
+ ]},
+ {"root":"beri","gloss_en":"give","gloss_zh":"给","etymology":"Austronesian","derivatives":[
+  {"word":"memberi","breakdown":["mem-","beri"],"pos":"v.trans","gloss_en":"to give","gloss_zh":"给","register":"neutral","module_ref":"M2-men"},
+  {"word":"memberikan","breakdown":["mem-","beri","-kan"],"pos":"v.trans","gloss_en":"to give (something to someone)","gloss_zh":"给予","register":"neutral","module_ref":"M2-val"},
+  {"word":"diberi","breakdown":["di-","beri"],"pos":"v.pass","gloss_en":"to be given","gloss_zh":"被给","register":"neutral","module_ref":"M2-pass"},
+  {"word":"pemberi","breakdown":["pem-","beri"],"pos":"n","gloss_en":"giver","gloss_zh":"给予者","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pemberian","breakdown":["pem-","beri","-an"],"pos":"n","gloss_en":"gift; giving","gloss_zh":"赠品; 给予","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"kata","gloss_en":"word; say","gloss_zh":"话; 说","etymology":"Sanskrit kathā","derivatives":[
+  {"word":"berkata","breakdown":["ber-","kata"],"pos":"v.intrans","gloss_en":"to say","gloss_zh":"说","register":"neutral","module_ref":"M2-ber"},
+  {"word":"mengatakan","breakdown":["meng-","kata","-kan"],"pos":"v.trans","gloss_en":"to say, state that","gloss_zh":"说, 表示","register":"neutral","module_ref":"M2-val"},
+  {"word":"dikatakan","breakdown":["di-","kata","-kan"],"pos":"v.pass","gloss_en":"to be said, reportedly","gloss_zh":"据说","register":"neutral","module_ref":"M2-pass"},
+  {"word":"perkataan","breakdown":["per-","kata","-an"],"pos":"n","gloss_en":"word","gloss_zh":"词, 字","register":"neutral","module_ref":"M3-nom"},
+  {"word":"kata-kata","breakdown":["kata × 2"],"pos":"n","gloss_en":"words, remarks","gloss_zh":"话语","register":"neutral","module_ref":"M3-red","dict":false}
+ ]},
+ {"root":"lihat","gloss_en":"see","gloss_zh":"看","etymology":"Austronesian","derivatives":[
+  {"word":"melihat","breakdown":["me-","lihat"],"pos":"v.trans","gloss_en":"to see, look at","gloss_zh":"看","register":"neutral","module_ref":"M2-men"},
+  {"word":"dilihat","breakdown":["di-","lihat"],"pos":"v.pass","gloss_en":"to be seen","gloss_zh":"被看","register":"neutral","module_ref":"M2-pass"},
+  {"word":"kelihatan","breakdown":["ke-","lihat","-an"],"pos":"v.stat","gloss_en":"to be visible, look, seem","gloss_zh":"看起来","register":"neutral","module_ref":"M3-nom"},
+  {"word":"memperlihatkan","breakdown":["memper-","lihat","-kan"],"pos":"v.trans","gloss_en":"to show, display","gloss_zh":"展示","register":"formal","module_ref":"M2-val"},
+  {"word":"penglihatan","breakdown":["peng-","lihat","-an"],"pos":"n","gloss_en":"eyesight","gloss_zh":"视力","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"fikir","gloss_en":"think","gloss_zh":"想","etymology":"Arabic fikr","derivatives":[
+  {"word":"berfikir","breakdown":["ber-","fikir"],"pos":"v.intrans","gloss_en":"to think","gloss_zh":"思考","register":"neutral","module_ref":"M2-ber"},
+  {"word":"memikirkan","breakdown":["mem-","fikir","-kan"],"pos":"v.trans","gloss_en":"to think about","gloss_zh":"考虑","register":"neutral","module_ref":"M2-val"},
+  {"word":"terfikir","breakdown":["ter-","fikir"],"pos":"v.stat","gloss_en":"to occur to one","gloss_zh":"想到","register":"neutral","module_ref":"M2-ter"},
+  {"word":"fikiran","breakdown":["fikir","-an"],"pos":"n","gloss_en":"thought, mind","gloss_zh":"思想, 想法","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pemikiran","breakdown":["pem-","fikir","-an"],"pos":"n","gloss_en":"thinking, school of thought","gloss_zh":"思维","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pemikir","breakdown":["pem-","fikir"],"pos":"n","gloss_en":"thinker","gloss_zh":"思想家","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"perlu","gloss_en":"need; necessary","gloss_zh":"需要","etymology":"Arabic farḍ","derivatives":[
+  {"word":"memerlukan","breakdown":["me-","perlu","-kan"],"pos":"v.trans","gloss_en":"to need, require","gloss_zh":"需要","register":"neutral","module_ref":"M2-val"},
+  {"word":"diperlukan","breakdown":["di-","perlu","-kan"],"pos":"v.pass","gloss_en":"to be needed","gloss_zh":"被需要","register":"neutral","module_ref":"M2-pass","dict":false},
+  {"word":"keperluan","breakdown":["ke-","perlu","-an"],"pos":"n","gloss_en":"need, necessity","gloss_zh":"需求, 必需品","register":"neutral","module_ref":"M3-nom"},
+  {"word":"seperlunya","breakdown":["se-","perlu","-nya"],"pos":"adv","gloss_en":"as necessary","gloss_zh":"按需要","register":"neutral","module_ref":"M3-nom","dict":false}
+ ]},
+ {"root":"masuk","gloss_en":"enter","gloss_zh":"进","etymology":"Austronesian","derivatives":[
+  {"word":"memasuki","breakdown":["me-","masuk","-i"],"pos":"v.trans","gloss_en":"to enter (a place)","gloss_zh":"进入","register":"neutral","module_ref":"M2-val"},
+  {"word":"memasukkan","breakdown":["me-","masuk","-kan"],"pos":"v.trans","gloss_en":"to put in, insert","gloss_zh":"放进","register":"neutral","module_ref":"M2-val"},
+  {"word":"termasuk","breakdown":["ter-","masuk"],"pos":"v.stat","gloss_en":"included, including","gloss_zh":"包括","register":"neutral","module_ref":"M2-ter"},
+  {"word":"kemasukan","breakdown":["ke-","masuk","-an"],"pos":"n","gloss_en":"entry, admission","gloss_zh":"入学; 进入","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"keluar","gloss_en":"go out","gloss_zh":"出","etymology":"Austronesian","derivatives":[
+  {"word":"mengeluarkan","breakdown":["meng-","keluar","-kan"],"pos":"v.trans","gloss_en":"to take out, issue","gloss_zh":"拿出; 发出","register":"neutral","module_ref":"M2-val"},
+  {"word":"dikeluarkan","breakdown":["di-","keluar","-kan"],"pos":"v.pass","gloss_en":"to be issued, taken out","gloss_zh":"被发出","register":"neutral","module_ref":"M2-pass"},
+  {"word":"keluaran","breakdown":["keluar","-an"],"pos":"n","gloss_en":"output, product","gloss_zh":"产品; 出版","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pengeluar","breakdown":["peng-","keluar"],"pos":"n","gloss_en":"producer, manufacturer","gloss_zh":"生产商","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pengeluaran","breakdown":["peng-","keluar","-an"],"pos":"n","gloss_en":"production; withdrawal","gloss_zh":"生产; 提款","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"turun","gloss_en":"go down","gloss_zh":"下","etymology":"Austronesian","derivatives":[
+  {"word":"menurun","breakdown":["men-","turun"],"pos":"v.intrans","gloss_en":"to decline, drop","gloss_zh":"下降","register":"neutral","module_ref":"M2-men"},
+  {"word":"menurunkan","breakdown":["men-","turun","-kan"],"pos":"v.trans","gloss_en":"to lower, unload","gloss_zh":"降低; 卸下","register":"neutral","module_ref":"M2-val"},
+  {"word":"menuruni","breakdown":["men-","turun","-i"],"pos":"v.trans","gloss_en":"to go down (stairs, a hill)","gloss_zh":"走下","register":"neutral","module_ref":"M2-val"},
+  {"word":"keturunan","breakdown":["ke-","turun","-an"],"pos":"n","gloss_en":"descent, descendant","gloss_zh":"后代; 血统","register":"neutral","module_ref":"M3-nom"},
+  {"word":"penurunan","breakdown":["pen-","turun","-an"],"pos":"n","gloss_en":"decrease","gloss_zh":"下降","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"tinggal","gloss_en":"live, stay; remain","gloss_zh":"住; 剩","etymology":"Austronesian","derivatives":[
+  {"word":"meninggal","breakdown":["men-","tinggal"],"pos":"v.intrans","gloss_en":"to pass away","gloss_zh":"去世","register":"neutral","module_ref":"M2-men"},
+  {"word":"meninggalkan","breakdown":["men-","tinggal","-kan"],"pos":"v.trans","gloss_en":"to leave (behind)","gloss_zh":"离开, 留下","register":"neutral","module_ref":"M2-val"},
+  {"word":"ditinggalkan","breakdown":["di-","tinggal","-kan"],"pos":"v.pass","gloss_en":"to be left behind","gloss_zh":"被留下","register":"neutral","module_ref":"M2-pass"},
+  {"word":"tertinggal","breakdown":["ter-","tinggal"],"pos":"v.stat","gloss_en":"left behind by accident","gloss_zh":"落下","register":"neutral","module_ref":"M2-ter"},
+  {"word":"ketinggalan","breakdown":["ke-","tinggal","-an"],"pos":"v.stat","gloss_en":"left behind, outdated; miss (a bus)","gloss_zh":"落后; 错过","register":"neutral","module_ref":"M3-nom"},
+  {"word":"peninggalan","breakdown":["pen-","tinggal","-an"],"pos":"n","gloss_en":"relic, legacy","gloss_zh":"遗物, 遗产","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"duduk","gloss_en":"sit; live","gloss_zh":"坐; 住","etymology":"Austronesian","derivatives":[
+  {"word":"menduduki","breakdown":["men-","duduk","-i"],"pos":"v.trans","gloss_en":"to occupy; sit (an exam)","gloss_zh":"占据; 应考","register":"neutral","module_ref":"M2-val"},
+  {"word":"mendudukkan","breakdown":["men-","duduk","-kan"],"pos":"v.trans","gloss_en":"to seat (someone)","gloss_zh":"使坐下","register":"neutral","module_ref":"M2-val"},
+  {"word":"penduduk","breakdown":["pen-","duduk"],"pos":"n","gloss_en":"inhabitant","gloss_zh":"居民","register":"neutral","module_ref":"M3-nom"},
+  {"word":"kedudukan","breakdown":["ke-","duduk","-an"],"pos":"n","gloss_en":"position, status","gloss_zh":"地位, 位置","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"mula","gloss_en":"begin","gloss_zh":"开始","etymology":"Sanskrit mūla","derivatives":[
+  {"word":"bermula","breakdown":["ber-","mula"],"pos":"v.intrans","gloss_en":"to begin","gloss_zh":"开始","register":"neutral","module_ref":"M2-ber"},
+  {"word":"memulakan","breakdown":["me-","mula","-kan"],"pos":"v.trans","gloss_en":"to start (something)","gloss_zh":"开始 (某事)","register":"neutral","module_ref":"M2-val"},
+  {"word":"pemula","breakdown":["pe-","mula"],"pos":"n","gloss_en":"beginner; initiator","gloss_zh":"初学者; 发起者","register":"neutral","module_ref":"M3-nom"},
+  {"word":"permulaan","breakdown":["per-","mula","-an"],"pos":"n","gloss_en":"beginning","gloss_zh":"开端","register":"neutral","module_ref":"M3-nom"},
+  {"word":"mula-mula","breakdown":["mula × 2"],"pos":"adv","gloss_en":"at first","gloss_zh":"起初","register":"neutral","module_ref":"M3-red"}
+ ]},
+ {"root":"ubah","gloss_en":"change","gloss_zh":"改变","etymology":"Austronesian","derivatives":[
+  {"word":"berubah","breakdown":["ber-","ubah"],"pos":"v.intrans","gloss_en":"to change (by itself)","gloss_zh":"变","register":"neutral","module_ref":"M2-ber"},
+  {"word":"mengubah","breakdown":["meng-","ubah"],"pos":"v.trans","gloss_en":"to change (something)","gloss_zh":"改变","register":"neutral","module_ref":"M2-men"},
+  {"word":"diubah","breakdown":["di-","ubah"],"pos":"v.pass","gloss_en":"to be changed","gloss_zh":"被改变","register":"neutral","module_ref":"M2-pass","dict":false},
+  {"word":"perubahan","breakdown":["per-","ubah","-an"],"pos":"n","gloss_en":"change","gloss_zh":"变化","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pengubahan","breakdown":["peng-","ubah","-an"],"pos":"n","gloss_en":"alteration","gloss_zh":"更改","register":"formal","module_ref":"M3-nom"}
+ ]},
+ {"root":"satu","gloss_en":"one","gloss_zh":"一","etymology":"Austronesian","derivatives":[
+  {"word":"bersatu","breakdown":["ber-","satu"],"pos":"v.intrans","gloss_en":"to unite","gloss_zh":"团结","register":"neutral","module_ref":"M2-ber"},
+  {"word":"menyatukan","breakdown":["meny-","satu","-kan"],"pos":"v.trans","gloss_en":"to unite (things, people)","gloss_zh":"使统一","register":"neutral","module_ref":"M2-val"},
+  {"word":"persatuan","breakdown":["per-","satu","-an"],"pos":"n","gloss_en":"association","gloss_zh":"协会","register":"neutral","module_ref":"M3-nom"},
+  {"word":"kesatuan","breakdown":["ke-","satu","-an"],"pos":"n","gloss_en":"union","gloss_zh":"联盟, 工会","register":"neutral","module_ref":"M3-nom"},
+  {"word":"penyatuan","breakdown":["peny-","satu","-an"],"pos":"n","gloss_en":"unification","gloss_zh":"统一","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"bantu","gloss_en":"help","gloss_zh":"帮助","etymology":"Austronesian","derivatives":[
+  {"word":"membantu","breakdown":["mem-","bantu"],"pos":"v.trans","gloss_en":"to help","gloss_zh":"帮助","register":"neutral","module_ref":"M2-men"},
+  {"word":"dibantu","breakdown":["di-","bantu"],"pos":"v.pass","gloss_en":"to be helped","gloss_zh":"得到帮助","register":"neutral","module_ref":"M2-pass","dict":false},
+  {"word":"bantuan","breakdown":["bantu","-an"],"pos":"n","gloss_en":"help, aid","gloss_zh":"援助","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pembantu","breakdown":["pem-","bantu"],"pos":"n","gloss_en":"assistant, helper","gloss_zh":"助手","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"ingat","gloss_en":"remember","gloss_zh":"记得","etymology":"Austronesian","derivatives":[
+  {"word":"mengingat","breakdown":["meng-","ingat"],"pos":"v.trans","gloss_en":"to remember, recall","gloss_zh":"记住","register":"neutral","module_ref":"M2-men"},
+  {"word":"mengingati","breakdown":["meng-","ingat","-i"],"pos":"v.trans","gloss_en":"to remember, commemorate","gloss_zh":"记得; 纪念","register":"neutral","module_ref":"M2-val"},
+  {"word":"mengingatkan","breakdown":["meng-","ingat","-kan"],"pos":"v.trans","gloss_en":"to remind","gloss_zh":"提醒","register":"neutral","module_ref":"M2-val"},
+  {"word":"teringat","breakdown":["ter-","ingat"],"pos":"v.stat","gloss_en":"to suddenly remember","gloss_zh":"忽然想起","register":"neutral","module_ref":"M2-ter"},
+  {"word":"ingatan","breakdown":["ingat","-an"],"pos":"n","gloss_en":"memory","gloss_zh":"记忆","register":"neutral","module_ref":"M3-nom"},
+  {"word":"peringatan","breakdown":["per-","ingat","-an"],"pos":"n","gloss_en":"reminder, warning","gloss_zh":"提醒, 警告","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"faham","gloss_en":"understand","gloss_zh":"明白","etymology":"Arabic fahm","derivatives":[
+  {"word":"memahami","breakdown":["me-","faham","-i"],"pos":"v.trans","gloss_en":"to understand","gloss_zh":"理解","register":"neutral","module_ref":"M2-val"},
+  {"word":"difahami","breakdown":["di-","faham","-i"],"pos":"v.pass","gloss_en":"to be understood","gloss_zh":"被理解","register":"neutral","module_ref":"M2-pass"},
+  {"word":"fahaman","breakdown":["faham","-an"],"pos":"n","gloss_en":"belief, ideology","gloss_zh":"信仰, 主义","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pemahaman","breakdown":["pe-","faham","-an"],"pos":"n","gloss_en":"understanding","gloss_zh":"理解","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"rasa","gloss_en":"feel; taste","gloss_zh":"感觉; 味道","etymology":"Sanskrit rasa","derivatives":[
+  {"word":"berasa","breakdown":["be-","rasa"],"pos":"v.intrans","gloss_en":"to feel (tired, happy)","gloss_zh":"觉得","register":"neutral","module_ref":"M2-ber"},
+  {"word":"merasa","breakdown":["me-","rasa"],"pos":"v.trans","gloss_en":"to taste; to feel","gloss_zh":"尝; 感到","register":"neutral","module_ref":"M2-men","dict":false},
+  {"word":"merasakan","breakdown":["me-","rasa","-kan"],"pos":"v.trans","gloss_en":"to feel, sense (something)","gloss_zh":"感受到","register":"neutral","module_ref":"M2-val"},
+  {"word":"terasa","breakdown":["te-","rasa"],"pos":"v.stat","gloss_en":"to be felt","gloss_zh":"感觉到","register":"neutral","module_ref":"M2-ter"},
+  {"word":"perasaan","breakdown":["pe-","rasa","-an"],"pos":"n","gloss_en":"feeling","gloss_zh":"感情","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"terima","gloss_en":"receive, accept","gloss_zh":"接受","etymology":"Austronesian","derivatives":[
+  {"word":"menerima","breakdown":["men-","terima"],"pos":"v.trans","gloss_en":"to receive, accept","gloss_zh":"收到, 接受","register":"neutral","module_ref":"M2-men"},
+  {"word":"diterima","breakdown":["di-","terima"],"pos":"v.pass","gloss_en":"to be received, accepted","gloss_zh":"被接受","register":"neutral","module_ref":"M2-pass"},
+  {"word":"penerima","breakdown":["pen-","terima"],"pos":"n","gloss_en":"recipient","gloss_zh":"收件人","register":"neutral","module_ref":"M3-nom"},
+  {"word":"penerimaan","breakdown":["pen-","terima","-an"],"pos":"n","gloss_en":"receipt, acceptance","gloss_zh":"接收","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"temu","gloss_en":"meet, find","gloss_zh":"遇见","etymology":"Austronesian","derivatives":[
+  {"word":"bertemu","breakdown":["ber-","temu"],"pos":"v.intrans","gloss_en":"to meet","gloss_zh":"见面","register":"neutral","module_ref":"M2-ber"},
+  {"word":"menemui","breakdown":["men-","temu","-i"],"pos":"v.trans","gloss_en":"to meet (someone); find","gloss_zh":"会见; 找到","register":"neutral","module_ref":"M2-val"},
+  {"word":"menemukan","breakdown":["men-","temu","-kan"],"pos":"v.trans","gloss_en":"to find; bring together","gloss_zh":"发现; 使见面","register":"neutral","module_ref":"M2-val"},
+  {"word":"pertemuan","breakdown":["per-","temu","-an"],"pos":"n","gloss_en":"meeting","gloss_zh":"会面","register":"neutral","module_ref":"M3-nom"},
+  {"word":"penemuan","breakdown":["pen-","temu","-an"],"pos":"n","gloss_en":"discovery","gloss_zh":"发现","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"buka","gloss_en":"open","gloss_zh":"开","etymology":"Austronesian","derivatives":[
+  {"word":"membuka","breakdown":["mem-","buka"],"pos":"v.trans","gloss_en":"to open something","gloss_zh":"打开","register":"neutral","module_ref":"M2-men"},
+  {"word":"dibuka","breakdown":["di-","buka"],"pos":"v.pass","gloss_en":"to be opened","gloss_zh":"被打开","register":"neutral","module_ref":"M2-pass"},
+  {"word":"terbuka","breakdown":["ter-","buka"],"pos":"v.stat","gloss_en":"open","gloss_zh":"开着","register":"neutral","module_ref":"M2-ter"},
+  {"word":"pembukaan","breakdown":["pem-","buka","-an"],"pos":"n","gloss_en":"opening","gloss_zh":"开幕, 开张","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"pilih","gloss_en":"choose","gloss_zh":"选","etymology":"Austronesian","derivatives":[
+  {"word":"memilih","breakdown":["mem-","pilih"],"pos":"v.trans","gloss_en":"to choose","gloss_zh":"选择","register":"neutral","module_ref":"M2-men"},
+  {"word":"dipilih","breakdown":["di-","pilih"],"pos":"v.pass","gloss_en":"to be chosen","gloss_zh":"被选","register":"neutral","module_ref":"M2-pass"},
+  {"word":"terpilih","breakdown":["ter-","pilih"],"pos":"v.stat","gloss_en":"selected, elected","gloss_zh":"入选, 当选","register":"neutral","module_ref":"M2-ter"},
+  {"word":"pilihan","breakdown":["pilih","-an"],"pos":"n","gloss_en":"choice","gloss_zh":"选择","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pemilihan","breakdown":["pem-","pilih","-an"],"pos":"n","gloss_en":"selection","gloss_zh":"选拔","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"hidup","gloss_en":"live; alive","gloss_zh":"活","etymology":"Austronesian","derivatives":[
+  {"word":"menghidupkan","breakdown":["meng-","hidup","-kan"],"pos":"v.trans","gloss_en":"to bring to life, switch on","gloss_zh":"使复活; 开动","register":"neutral","module_ref":"M2-val"},
+  {"word":"kehidupan","breakdown":["ke-","hidup","-an"],"pos":"n","gloss_en":"life, way of living","gloss_zh":"生活","register":"neutral","module_ref":"M3-nom"},
+  {"word":"penghidupan","breakdown":["peng-","hidup","-an"],"pos":"n","gloss_en":"livelihood","gloss_zh":"生计","register":"neutral","module_ref":"M3-nom"},
+  {"word":"hidupan","breakdown":["hidup","-an"],"pos":"n","gloss_en":"living things","gloss_zh":"生物","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"sakit","gloss_en":"ill; hurt","gloss_zh":"病; 痛","etymology":"Austronesian","derivatives":[
+  {"word":"menyakiti","breakdown":["meny-","sakit","-i"],"pos":"v.trans","gloss_en":"to hurt (someone)","gloss_zh":"伤害","register":"neutral","module_ref":"M2-val"},
+  {"word":"menyakitkan","breakdown":["meny-","sakit","-kan"],"pos":"v.trans","gloss_en":"to cause pain; painful","gloss_zh":"使疼痛","register":"neutral","module_ref":"M2-val"},
+  {"word":"kesakitan","breakdown":["ke-","sakit","-an"],"pos":"n","gloss_en":"pain; in pain","gloss_zh":"疼痛","register":"neutral","module_ref":"M3-nom"},
+  {"word":"penyakit","breakdown":["peny-","sakit"],"pos":"n","gloss_en":"disease","gloss_zh":"疾病","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pesakit","breakdown":["pe-","sakit"],"pos":"n","gloss_en":"patient","gloss_zh":"病人","register":"neutral","module_ref":"M3-nom"}
  ]}
 ]

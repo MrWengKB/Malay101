@@ -47,7 +47,7 @@ tools/check.mjs       consistency check: node tools/check.mjs
 | **M3 Nominalization & Discourse** | noun builders · particles · doubling |
 | **M4 Register Shift** | two registers · affixes that disappear · contractions |
 
-Routes: `#/m1`, `#/m2/men`, `#/roots/ajar`, `#/loanwords`, `#/drill`, `#/drill/syntax`.
+Routes: `#/credits`, `#/m1`, `#/m2/men`, `#/roots/ajar`, `#/loanwords`, `#/drill`, `#/drill/syntax`.
 
 ## 5. Data
 
@@ -63,12 +63,15 @@ Example sentence:
 
 - Each literal gloss has exactly one item per word, because the page stacks them. `colloquial` is left out when speech is the same.
 - There is no `baku_marked` or `tokens` field. `taling.json` marks é everywhere at once, so a word cannot be marked in one place and missed in another. For pairs that differ only in this vowel, type the `é` directly in the data.
+- Sentences taken unchanged from Tatoeba carry `"source": "id/contributor"` for `baku` and `"source_colloquial"` for `colloquial`. The page shows the credit that CC BY 2.0 FR requires. Never put a source on a reworded sentence. Prefer contributors who list Malay as their native language.
 - `roots.json` follows the original schema, plus `gloss_zh` on derived words.
-- Words link to MyDict as `https://mydict.mrwengkb.com/#word`. Set `"dict": false` on a loanword MyDict lacks.
+- Words link to MyDict as `https://mydict.mrwengkb.com/#word`. Set `"dict": false` on any word MyDict lacks.
 
 ## 6. Content rules
 
-- Before adding a word that contains `e`, look it up at prpm.dbp.gov.my. Kamus Dewan prints /e/ as é and leaves schwa unmarked. Add /e/ words to `taling.json`. Use the dictionary to check facts only, never to copy definitions.
+- Before adding a word that contains `e`, look it up at prpm.dbp.gov.my. Kamus Dewan prints /e/ as é and leaves schwa unmarked. Add /e/ words to `taling.json`. Use the dictionary to check facts only, never to copy definitions. Its robots.txt asks for 10 seconds between requests.
+- Use MIMOS (GFDL, GPL) and Kaikki / Wiktionary (CC BY-SA) to check forms and origins only. Copying their text would put their share-alike terms on this site. Do not use OpenJLPT-Malay as evidence of natural Malay: its Malay is AI-translated.
+- Downloads and working files live in `~/GitHub-repos/Malay101-raw`, never in this repo.
 - Prefer Malaysian standard words: *maklumat*, not *informasi*, in examples.
 
 ## 7. Look
