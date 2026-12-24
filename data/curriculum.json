@@ -41,13 +41,16 @@
 { "id": "ord-3", "baku": "Kawan saya membaca buku itu.", "gloss_literal": "friend 1SG meN.read book that", "colloquial": "Kawan saya baca buku tu.", "colloquial_literal": "friend 1SG read book that", "gloss_en": "My friend is reading that book.", "gloss_zh": "我的朋友在读那本书。" },
 { "id": "ord-4", "baku": "Orang yang tinggi itu guru saya.", "gloss_literal": "person REL tall that teacher 1SG", "colloquial": "Orang yang tinggi tu cikgu saya.", "colloquial_literal": "person REL tall that teacher 1SG", "gloss_en": "The tall person is my teacher.", "gloss_zh": "那个高个子的人是我的老师。" }
 ] },
-{ "type": "text", "t": "*Yang* links a noun to a clause or a singled-out quality. Counting uses a measure word between number and noun." },
+{ "type": "text", "t": "*Yang* links a noun to a clause or a singled-out quality. It can also stand in for the noun: *yang ini* this one, *yang itu* that one, *yang mana* which one. Counting uses a measure word between number and noun. For a plain “a”, you can leave out both: *Saya ada kereta* I have a car." },
 { "type": "table", "head": ["Measure word", "For", "Example"], "rows": [
 ["*orang*", "people", "*tiga orang pelajar* three students"],
 ["*ekor*", "animals", "*dua ekor kucing* two cats"],
 ["*buah*", "large or bulky things, also books", "*sebuah kereta* one car"],
 ["*biji*", "small round things", "*lima biji telur* five eggs"],
-["*helai*", "thin flat things, clothes", "*sehelai kertas* one sheet of paper"]
+["*helai*", "thin flat things, clothes", "*sehelai kertas* one sheet of paper"],
+["*batang*", "long things", "*dua batang pokok* two trees"],
+["*keping*", "flat pieces", "*sekeping roti* a slice of bread"],
+["*pasang*", "pairs", "*sepasang kasut* a pair of shoes"]
 ] },
 { "type": "examples", "items": [
 { "id": "ord-5", "baku": "Dia ada tiga orang anak.", "gloss_literal": "3SG have three CLF child", "gloss_en": "He/she has three children.", "gloss_zh": "他/她有三个孩子。" },
@@ -83,6 +86,10 @@
 ["they", "*mereka*", "*mereka*", "*diorang*"]
 ] },
 { "type": "text", "t": "With strangers and elders, Malaysians avoid “you” and use a title instead: *encik*, *puan*, *cikgu*, *abang*, *kakak*. Short forms attach to the noun: *bukuku* my book, *bukumu* your book, *bukunya* his/her book." },
+{"type": "text", "t": "*Dia* does not show sex, and neither does *adik* or *anak*. Add *lelaki* (male) or *perempuan* (female) when it matters: *adik lelaki* younger brother, *adik perempuan* younger sister."},
+{"type": "text", "t": "In news and other writing, *ia* also means he/she, and often “it”. It is used as the subject; after a verb or a preposition, use *dia*."},
+{"type": "text", "t": "*Aku* and *engkau* can also attach to the front of a bare verb, often in songs and messages: *Surat itu sudah kubaca* I have read that letter. *Sudah kaubaca?* Have you read it?"},
+{"type": "text", "t": "Polite speech often leaves out both “I” and “you”. A shop assistant asks *Boleh dibantu?* “Can I help you?”, literally “can be helped?”"},
 { "type": "examples", "items": [
 { "id": "pro-1", "baku": "Kita pergi makan.", "gloss_literal": "1PL.INCL go eat", "colloquial": "Jom kita pergi makan.", "colloquial_literal": "let's 1PL.INCL go eat", "gloss_en": "Let's go and eat. (you too)", "gloss_zh": "咱们去吃饭吧。" },
 { "id": "pro-2", "baku": "Kami pergi dahulu.", "gloss_literal": "1PL.EXCL go first", "colloquial": "Kitorang pergi dulu.", "colloquial_literal": "1PL.EXCL go first", "gloss_en": "We are leaving now. (you are not)", "gloss_zh": "我们先走了。" },
@@ -166,6 +173,7 @@
 { "id": "ter-5", "baku": "Alamak, saya terlupa membawa dompet!", "gloss_literal": "oh.no 1SG ter.forget meN.bring wallet", "colloquial": "Alamak, saya terlupa bawa dompet!", "colloquial_literal": "oh.no 1SG ter.forget bring wallet", "gloss_en": "Oh no, I forgot to bring my wallet!", "gloss_zh": "糟糕，我忘了带钱包！", "source_colloquial": "5200283/Adou_Fr" },
 { "id": "ter-6", "baku": "Dia selalu terlupa duitnya.", "gloss_literal": "3SG always ter.forget money.3SG", "colloquial": "Dia selalu terlupa duit dia.", "colloquial_literal": "3SG always ter.forget money 3SG", "gloss_en": "He/she always forgets his/her money.", "gloss_zh": "他/她老是把钱忘了。", "source": "10167102/Kazuki278" }
 ] },
+{"type": "text", "t": "[ke-]…[-an] can also make a verb for something that happens to you, usually unwelcome: *kehujanan* be caught in the rain, *kecurian* have something stolen."},
 { "type": "callout", "lang": "JP", "title": "Compared with Japanese and Chinese", "items": ["*Terbuka* against *membuka* is the pair 開く and 開ける.", "Accidental [ter-] covers much of ～てしまう.", "*Tidak ter-* for “cannot manage to” matches Chinese 提不起来, 吃不完."] },
 { "type": "roots", "items": ["kenal", "tulis", "dengar", "besar"] }
 ] },
@@ -253,6 +261,7 @@
 { "id": "part-6", "baku": "Mudah sahaja membaca buku ini.", "gloss_literal": "easy only meN.read book this", "colloquial": "Senang je baca buku ni.", "colloquial_literal": "easy only read book this", "gloss_en": "This book is easy to read.", "gloss_zh": "这本书很容易读。", "source": "9714162/imperiex" },
 { "id": "part-7", "baku": "Saya pun suka kugiran itu juga.", "gloss_literal": "1SG PUN like band that also", "colloquial": "Saya pun suka band tu.", "colloquial_literal": "1SG PUN like band that", "gloss_en": "I love that band too.", "gloss_zh": "我也喜欢那个乐队。", "source": "9682975/imperiex" }
 ] },
+{"type": "text", "t": "Moving words to the front stresses them too. *Saya pergi ke pasar semalam* (I went to the market yesterday) is neutral. *Semalam saya pergi ke pasar* stresses yesterday, and *Ke pasar saya pergi* stresses the market."},
 { "type": "callout", "lang": "JP", "title": "Compared with Japanese and Korean", "items": ["*Pun* is close to も and 도: *saya pun* = 私も = 나도, and *siapa pun* = 誰でも = 누구도.", "[-kah] is か, but it follows the word in question, and that word moves to the front."] }
 ] },
 { "id": "doubling", "ref": "M3-red", "title": "Doubling (kata ganda)", "blocks": [
@@ -264,6 +273,8 @@
 ["quality × 2", "each one, or thoroughly", "*besar-besar* all of them big · *baik-baik* carefully"],
 ["[ke-] × 2 [-an]", "somewhat, -ish", "*kemerah-merahan* reddish"],
 ["verb + [meN-] verb", "each other", "*tolong-menolong* help one another"],
+["sound change", "all sorts of, this way and that", "*sayur-mayur* all sorts of vegetables · *gerak-geri* movements, behaviour"],
+["noun × 2 [-an]", "toy or imitation", "*orang-orangan* scarecrow · *rumah-rumahan* toy house"],
 ["fixed words", "learn them whole", "*kadang-kadang* sometimes · *kura-kura* tortoise"]
 ] },
 { "type": "examples", "items": [

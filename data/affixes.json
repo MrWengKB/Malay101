@@ -5,7 +5,9 @@
 ["do", "[ber-] + action", "*berjalan* walk · *bermain* play · *belajar* study"],
 ["have", "[ber-] + thing", "*berwarna* have a colour · *beranak* have children, give birth"],
 ["wear, ride", "[ber-] + thing", "*berbaju* wear a shirt · *berbasikal* ride a bicycle"],
-["each other", "[ber-] (+ [-an])", "*berkenalan* get acquainted · *berjumpa* meet"]
+["each other", "[ber-] (+ [-an])", "*berkenalan* get acquainted · *berjumpa* meet"],
+["in pairs, one after another", "[ber-]…[-an]", "*berpasangan* in pairs · *berdatangan* arrive one after another"],
+["take as a base", "[ber-] + thing + [-kan]", "*berdasarkan* based on (*dasar* base)"]
 ] },
 { "caption": "Three shapes", "head": ["Shape", "When", "Examples"], "rows": [
 ["[ber-]", "normally", "*berjalan* · *berwarna*"],
@@ -93,7 +95,8 @@
 ["No nasal before l, m, n, ng, ny, r, w, y", "*melawat* → *pelawat* visitor · *menyanyi* → *penyanyi* singer"],
 ["[pe-] without a nasal is a different prefix", "*pesakit* patient, but *penyakit* disease · *pesuruh* errand person, but *penyuruh* the one who gives the order · *petani* farmer (*bertani* to farm)"]
 ] } ],
-"notes": ["[peN-] follows the same nasal rule as [meN-]: *menulis* and *penulis*, *menyapu* and *penyapu*.", "Verbs in [be-] and [bel-] give [pe-] and [pel-]: *bekerja*, *pekerja*, *pekerjaan*; *belajar*, *pelajar*, *pelajaran*.", "That is why *pelajar* is a learner but *pengajar* is a teacher."] }
+"notes": ["[peN-] follows the same nasal rule as [meN-]: *menulis* and *penulis*, *menyapu* and *penyapu*.", "Verbs in [be-] and [bel-] give [pe-] and [pel-]: *bekerja*, *pekerja*, *pekerjaan*; *belajar*, *pelajar*, *pelajaran*.", "That is why *pelajar* is a learner but *pengajar* is a teacher.",
+"[juru-] in front of a word names a skilled job: *jurutera* engineer, *jururawat* nurse, *juruterbang* pilot, *jurugambar* photographer."] }
 },
 "rules": {
 "p": "Before p the nasal is m, and the p drops.",
@@ -125,6 +128,14 @@
 { "root": "tadbir", "en": "administer", "zh": "管理", "rule": "keep" }, { "root": "tafsir", "en": "interpret", "zh": "诠释", "rule": "keep" }, { "root": "ternak", "en": "breed (animals)", "zh": "饲养", "rule": "keep" }
 ],
 "words": [
+{ "word": "berpasangan", "root": "pasang", "breakdown": ["ber-", "pasang", "-an"], "gloss_en": "in pairs", "gloss_zh": "成对", "module_ref": "M2-ber" },
+{ "word": "berdatangan", "root": "datang", "breakdown": ["ber-", "datang", "-an"], "gloss_en": "to arrive one after another", "gloss_zh": "纷纷到来", "module_ref": "M2-ber", "dict": false },
+{ "word": "berdasarkan", "root": "dasar", "breakdown": ["ber-", "dasar", "-kan"], "gloss_en": "based on", "gloss_zh": "根据", "module_ref": "M2-ber" },
+{ "word": "kehujanan", "root": "hujan", "breakdown": ["ke-", "hujan", "-an"], "gloss_en": "to be caught in the rain", "gloss_zh": "淋到雨", "module_ref": "M2-ter", "dict": false },
+{ "word": "kecurian", "root": "curi", "breakdown": ["ke-", "curi", "-an"], "gloss_en": "to have something stolen", "gloss_zh": "失窃", "module_ref": "M2-ter" },
+{ "word": "jururawat", "root": "rawat", "breakdown": ["juru-", "rawat"], "gloss_en": "nurse", "gloss_zh": "护士", "module_ref": "M3-nom" },
+{ "word": "juruterbang", "root": "terbang", "breakdown": ["juru-", "terbang"], "gloss_en": "pilot", "gloss_zh": "飞行员", "module_ref": "M3-nom" },
+{ "word": "jurugambar", "root": "gambar", "breakdown": ["juru-", "gambar"], "gloss_en": "photographer", "gloss_zh": "摄影师", "module_ref": "M3-nom" },
 { "word": "menangis", "root": "tangis", "breakdown": ["men-", "tangis"], "gloss_en": "to cry", "gloss_zh": "哭", "module_ref": "M2-men" },
 { "word": "menari", "root": "tari", "breakdown": ["men-", "tari"], "gloss_en": "to dance", "gloss_zh": "跳舞", "module_ref": "M2-men" },
 { "word": "membeli", "root": "beli", "breakdown": ["mem-", "beli"], "gloss_en": "to buy", "gloss_zh": "买", "module_ref": "M2-men" },
