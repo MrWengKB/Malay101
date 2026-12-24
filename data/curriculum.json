@@ -1,0 +1,302 @@
+{
+"modules": [
+{ "id": "m1", "code": "M1", "title": "Syntax Skeleton", "lead": "Sounds, word order, pronouns, negation and aspect. After this module you can build a correct plain sentence.", "chapters": [
+
+{ "id": "sounds", "ref": "M1-sounds", "title": "Spelling and sound", "blocks": [
+{ "type": "text", "t": "Malay spelling is almost fully regular. Only one letter hides two sounds: *e*. Switch on the **é Helper** in the header to see which is which." },
+{ "type": "table", "head": ["Letter", "Sound", "Examples", "Watch out"], "rows": [
+["[c]", "/tʃ/, unaspirated", "*cari* search · *cawan* cup · *cuci* wash", "Never /k/ or /s/"],
+["[e]", "schwa /ə/ (*e pepet*), the default", "*kelas* class · *sebelum* before · *besar* big", "Not written differently in normal text"],
+["[é]", "/e/ (*e taling*), the minority", "*meja* table · *teh* tea · *kereta* car", "Shown as é only by the helper"],
+["[p t k]", "unaspirated", "*pukul* hit · *tulis* write · *kawan* friend", "No puff of air"],
+["[-k]", "glottal stop at the end of a word", "*tidak* not · *masak* cook", "Cut the vowel short, as in _uh-oh_"],
+["[ng]", "/ŋ/, also at the start of a word", "*dengar* hear · *orang* person", "[ngg] is /ŋg/: *tinggal* live"],
+["[ny]", "/ɲ/", "*nyanyi* sing · *banyak* many", "One sound, not n + y"],
+["[sy]", "/ʃ/", "*syukur* gratitude · *syarikat* company", "Mostly Arabic and English loans"],
+["[-a]", "final open a is usually /ə/ on the west coast and in the south", "*saya* I · *apa* what", "Said as a clear /a/ in formal *sebutan baku*"]
+] },
+{ "type": "callout", "lang": "ZH", "title": "Hanyu Pinyin shortcuts", "zh": true, "items": ["[c] is close to Pinyin **j** in 家 jiā, with the tongue a little further back.", "Schwa [e] is Pinyin **e** in 了 le and 的 de.", "[p t k] are Pinyin **b d g**, not p t k. Malay [b d g] are truly voiced, which Mandarin lacks."] },
+{ "type": "callout", "lang": "IT", "title": "Italian shortcuts", "items": ["[c] is the consonant of _ciao_, before every vowel: *cari* sounds like “ciari”.", "[p t k] are the stops of _pane, tavolo, casa_.", "Each syllable gets similar time. Do not swallow vowels the way English does."] },
+{ "type": "text", "t": "A few pairs differ only in this vowel:" },
+{ "type": "table", "head": ["Schwa /ə/", "", "Taling /e/", ""], "rows": [
+["*perang*", "war", "*pérang*", "reddish brown (hair)"],
+["*bela*", "care for, raise", "*béla*", "defend; avenge"],
+["*semak*", "undergrowth", "*sémak*", "check, revise"]
+] }
+] },
+
+{ "id": "order", "ref": "M1-order", "title": "Word order", "blocks": [
+{ "type": "text", "t": "Sentences run subject, verb, object. Inside a noun phrase the main word comes first and everything that describes it follows. There is no word for _is_ between a thing and its description." },
+{ "type": "table", "head": ["Malay", "Literally", "Italian", "English"], "rows": [
+["*rumah besar*", "house big", "casa grande", "big house"],
+["*baju saya*", "shirt I", "la mia maglia", "my shirt"],
+["*buku ini*", "book this", "questo libro", "this book"],
+["*baju merah saya itu*", "shirt red I that", "quella mia maglia rossa", "that red shirt of mine"],
+["*guru bahasa*", "teacher language", "insegnante di lingua", "language teacher"]
+] },
+{ "type": "text", "t": "*Ini* and *itu* close the phrase. Move them to the front and you get a full sentence: *rumah besar itu* is “that big house”, *itu rumah besar* is “that is a big house”." },
+{ "type": "examples", "items": [
+{ "id": "ord-1", "baku": "Rumah itu besar.", "gloss_literal": "house that big", "colloquial": "Rumah tu besar.", "colloquial_literal": "house that big", "gloss_en": "That house is big.", "gloss_zh": "那座房子很大。" },
+{ "id": "ord-2", "baku": "Itu rumah besar.", "gloss_literal": "that house big", "colloquial": "Tu rumah besar.", "colloquial_literal": "that house big", "gloss_en": "That is a big house.", "gloss_zh": "那是一座大房子。" },
+{ "id": "ord-3", "baku": "Kawan saya membaca buku itu.", "gloss_literal": "friend 1SG meN.read book that", "colloquial": "Kawan saya baca buku tu.", "colloquial_literal": "friend 1SG read book that", "gloss_en": "My friend is reading that book.", "gloss_zh": "我的朋友在读那本书。" },
+{ "id": "ord-4", "baku": "Orang yang tinggi itu guru saya.", "gloss_literal": "person REL tall that teacher 1SG", "colloquial": "Orang yang tinggi tu cikgu saya.", "colloquial_literal": "person REL tall that teacher 1SG", "gloss_en": "The tall person is my teacher.", "gloss_zh": "那个高个子的人是我的老师。" }
+] },
+{ "type": "text", "t": "*Yang* links a noun to a clause or a singled-out quality. Counting uses a measure word between number and noun." },
+{ "type": "table", "head": ["Measure word", "For", "Example"], "rows": [
+["*orang*", "people", "*tiga orang pelajar* three students"],
+["*ekor*", "animals", "*dua ekor kucing* two cats"],
+["*buah*", "large or bulky things, also books", "*sebuah kereta* one car"],
+["*biji*", "small round things", "*lima biji telur* five eggs"]
+] },
+{ "type": "examples", "items": [
+{ "id": "ord-5", "baku": "Dia ada tiga orang anak.", "gloss_literal": "3SG have three CLF child", "gloss_en": "He or she has three children.", "gloss_zh": "他有三个孩子。" },
+{ "id": "ord-6", "baku": "Saya membeli dua buah buku.", "gloss_literal": "1SG meN.buy two CLF book", "colloquial": "Saya beli dua buah buku.", "colloquial_literal": "1SG buy two CLF book", "gloss_en": "I bought two books.", "gloss_zh": "我买了两本书。" }
+] },
+{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["Measure words work like 量词: *tiga orang pelajar* = 三个学生. *Se-* is 一.", "*Yang* does the job of 的, but the description comes after the noun."] }
+] },
+
+{ "id": "pronouns", "ref": "M1-pro", "title": "Pronouns: register and kita / kami", "blocks": [
+{ "type": "text", "t": "Pronouns never change form. Choose by politeness and, for “we”, by whether the listener is included." },
+{ "type": "table", "head": ["Person", "Neutral, polite", "Close friends", "Spoken forms"], "rows": [
+["I", "*saya*", "*aku*", "*aku*"],
+["you", "*anda* (ads, forms) · *awak*", "*kamu* · *engkau*", "*kau* · *awak*"],
+["he, she", "*dia* · *beliau* (respected people)", "*dia*", "*dia*"],
+["we, **including** you", "*kita*", "*kita*", "*kita*"],
+["we, **not** you", "*kami*", "*kami*", "*kitorang*"],
+["you all", "*anda semua*", "*kamu semua*", "*korang*"],
+["they", "*mereka*", "*mereka*", "*diorang*"]
+] },
+{ "type": "text", "t": "With strangers and elders, Malaysians avoid “you” and use a title instead: *encik*, *puan*, *cikgu*, *abang*, *kakak*. Short forms attach to the noun: *bukuku* my book, *bukumu* your book, *bukunya* his or her book." },
+{ "type": "examples", "items": [
+{ "id": "pro-1", "baku": "Kita pergi makan.", "gloss_literal": "1PL.INCL go eat", "colloquial": "Jom kita pergi makan.", "colloquial_literal": "let's 1PL.INCL go eat", "gloss_en": "Let's go and eat. (you too)", "gloss_zh": "咱们去吃饭吧。" },
+{ "id": "pro-2", "baku": "Kami pergi dahulu.", "gloss_literal": "1PL.EXCL go first", "colloquial": "Kitorang pergi dulu.", "colloquial_literal": "1PL.EXCL go first", "gloss_en": "We are leaving now. (you are not)", "gloss_zh": "我们先走了。" },
+{ "id": "pro-3", "baku": "Anda boleh membayar di sini.", "gloss_literal": "2SG can meN.pay at here", "colloquial": "Awak boleh bayar kat sini.", "colloquial_literal": "2SG can pay at here", "gloss_en": "You can pay here.", "gloss_zh": "您可以在这里付款。" },
+{ "id": "pro-4", "baku": "Mereka tinggal di Pulau Pinang.", "gloss_literal": "3PL live at island Pinang", "colloquial": "Diorang tinggal kat Penang.", "colloquial_literal": "3PL live at Penang", "gloss_en": "They live in Penang.", "gloss_zh": "他们住在槟城。" }
+] },
+{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["*Kita* is northern Mandarin 咱们. *Kami* is 我们 when it leaves the listener out."] },
+{ "type": "callout", "lang": "JP", "title": "Compared with Japanese and Korean", "items": ["Using a title instead of “you” is the same habit as 先生 or 선생님."] }
+] },
+
+{ "id": "negation", "ref": "M1-neg", "title": "Negation: tidak, bukan, belum, jangan", "blocks": [
+{ "type": "table", "head": ["Word", "Use before", "Example", "Chinese"], "zhCol": 3, "rows": [
+["*tidak*", "actions and qualities", "*tidak makan* · *tidak mahal*", "不"],
+["*bukan*", "things and people, or to reject a whole claim", "*bukan guru* · *bukan saya*", "不是"],
+["*belum*", "something still expected", "*belum makan* not eaten yet", "还没"],
+["*jangan*", "commands", "*jangan lupa* don't forget", "别"]
+] },
+{ "type": "examples", "items": [
+{ "id": "neg-1", "baku": "Saya belum makan lagi.", "gloss_literal": "1SG not.yet eat more", "colloquial": "Belum makan lagi.", "colloquial_literal": "not.yet eat more", "gloss_en": "I haven't eaten yet.", "gloss_zh": "我还没吃。" },
+{ "id": "neg-2", "baku": "Saya tidak minum kopi.", "gloss_literal": "1SG not drink coffee", "colloquial": "Saya tak minum kopi.", "colloquial_literal": "1SG not drink coffee", "gloss_en": "I don't drink coffee.", "gloss_zh": "我不喝咖啡。" },
+{ "id": "neg-3", "baku": "Dia bukan guru.", "gloss_literal": "3SG not teacher", "colloquial": "Dia bukan cikgu.", "colloquial_literal": "3SG not teacher", "gloss_en": "He or she is not a teacher.", "gloss_zh": "他不是老师。" },
+{ "id": "neg-4", "baku": "Makanan ini tidak pedas.", "gloss_literal": "eat.AN this not spicy", "colloquial": "Makanan ni tak pedas.", "colloquial_literal": "eat.AN this not spicy", "gloss_en": "This food isn't spicy.", "gloss_zh": "这食物不辣。" }
+] },
+{ "type": "callout", "lang": "KR", "title": "Compared with Korean, Japanese and German", "items": ["*Tidak* and *bukan* split like Korean 안 and 아니다, or Japanese ～ない and ～じゃない.", "German _nicht_ and _kein_ split too, but along a different line."] }
+] },
+
+{ "id": "aspect", "ref": "M1-asp", "title": "Aspect markers", "blocks": [
+{ "type": "text", "t": "Verbs have no tense. A marker before the verb says where you are in the action, and time words such as *semalam* (yesterday) and *esok* (tomorrow) do the rest. Leave the marker out when the time is already clear." },
+{ "type": "table", "head": ["Marker", "Meaning", "Example", "Chinese"], "zhCol": 3, "rows": [
+["*sudah* · *telah* (written)", "done, already", "*sudah makan* has eaten", "了 / 已经"],
+["*belum*", "not yet", "*belum makan* hasn't eaten yet", "还没"],
+["*sedang*", "in progress", "*sedang makan* is eating", "在"],
+["*masih*", "still", "*masih makan* is still eating", "还在"],
+["*akan*", "will", "*akan makan* will eat", "将 / 会"],
+["*pernah*", "has ever", "*pernah makan* has eaten before", "过"],
+["*baru*", "just now", "*baru makan* has just eaten", "刚"]
+] },
+{ "type": "examples", "items": [
+{ "id": "asp-1", "baku": "Dia sudah pulang.", "gloss_literal": "3SG already go.home", "colloquial": "Dia dah balik.", "colloquial_literal": "3SG already go.back", "gloss_en": "He or she has gone home.", "gloss_zh": "他已经回家了。" },
+{ "id": "asp-2", "baku": "Saya sedang bekerja.", "gloss_literal": "1SG PROG ber.work", "colloquial": "Saya tengah kerja.", "colloquial_literal": "1SG PROG work", "gloss_en": "I am working.", "gloss_zh": "我在工作。" },
+{ "id": "asp-3", "baku": "Kami akan berpindah bulan depan.", "gloss_literal": "1PL.EXCL will ber.move month front", "colloquial": "Kitorang akan pindah bulan depan.", "colloquial_literal": "1PL.EXCL will move month front", "gloss_en": "We are moving next month.", "gloss_zh": "我们下个月搬家。" },
+{ "id": "asp-4", "baku": "Saya pernah tinggal di Jepun.", "gloss_literal": "1SG ever live at Japan", "colloquial": "Saya pernah tinggal kat Jepun.", "colloquial_literal": "1SG ever live at Japan", "gloss_en": "I have lived in Japan.", "gloss_zh": "我在日本住过。" },
+{ "id": "asp-5", "baku": "Kereta api itu baru sampai.", "gloss_literal": "car fire that just arrive", "colloquial": "Kereta api tu baru sampai.", "colloquial_literal": "car fire that just arrive", "gloss_en": "The train has just arrived.", "gloss_zh": "火车刚到。" }
+] }
+] }
+] },
+
+{ "id": "m2", "code": "M2", "title": "The Affix Engine", "lead": "One root, many verbs. The affixes tell you who acts, on what, and whether it was deliberate.", "chapters": [
+
+{ "id": "ber", "ref": "M2-ber", "title": "ber-: doing, having, being", "blocks": [
+{ "type": "affix", "id": "ber" },
+{ "type": "examples", "items": [
+{ "id": "ber-1", "baku": "Dia belajar bahasa Melayu.", "gloss_literal": "3SG ber.study language Malay", "gloss_en": "He or she is learning Malay.", "gloss_zh": "他在学马来语。" },
+{ "id": "ber-2", "baku": "Saya bekerja di Kuala Lumpur.", "gloss_literal": "1SG ber.work at Kuala Lumpur", "colloquial": "Saya kerja kat KL.", "colloquial_literal": "1SG work at KL", "gloss_en": "I work in Kuala Lumpur.", "gloss_zh": "我在吉隆坡工作。" },
+{ "id": "ber-3", "baku": "Kanak-kanak itu bermain di taman.", "gloss_literal": "child that ber.play at park", "colloquial": "Budak-budak tu main kat taman.", "colloquial_literal": "child~PL that play at park", "gloss_en": "The children are playing in the park.", "gloss_zh": "孩子们在公园玩。" },
+{ "id": "ber-4", "baku": "Rumah itu berwarna putih.", "gloss_literal": "house that ber.colour white", "colloquial": "Rumah tu warna putih.", "colloquial_literal": "house that colour white", "gloss_en": "That house is white.", "gloss_zh": "那座房子是白色的。" }
+] },
+{ "type": "roots", "items": ["ajar", "kerja", "jalan", "main"] }
+] },
+
+{ "id": "ter", "ref": "M2-ter", "title": "ter-: states, accidents, superlatives", "blocks": [
+{ "type": "affix", "id": "ter" },
+{ "type": "examples", "items": [
+{ "id": "ter-1", "baku": "Pintu itu terbuka.", "gloss_literal": "door that ter.open", "colloquial": "Pintu tu terbuka.", "colloquial_literal": "door that ter.open", "gloss_en": "The door is open.", "gloss_zh": "那扇门开着。" },
+{ "id": "ter-2", "baku": "Saya tertidur di dalam bas.", "gloss_literal": "1SG ter.sleep at inside bus", "colloquial": "Saya tertidur dalam bas.", "colloquial_literal": "1SG ter.sleep inside bus", "gloss_en": "I fell asleep on the bus.", "gloss_zh": "我在巴士上睡着了。" },
+{ "id": "ter-3", "baku": "Ini bangunan tertinggi di Malaysia.", "gloss_literal": "this building ter.tall at Malaysia", "colloquial": "Ni bangunan paling tinggi kat Malaysia.", "colloquial_literal": "this building most tall at Malaysia", "gloss_en": "This is the tallest building in Malaysia.", "gloss_zh": "这是马来西亚最高的建筑。" },
+{ "id": "ter-4", "baku": "Beg ini tidak terangkat.", "gloss_literal": "bag this not ter.lift", "colloquial": "Beg ni tak terangkat.", "colloquial_literal": "bag this not ter.lift", "gloss_en": "This bag is too heavy to lift.", "gloss_zh": "这个包提不动。" }
+] },
+{ "type": "callout", "lang": "JP", "title": "Compared with Japanese and Chinese", "items": ["*Terbuka* against *membuka* is the pair 開く and 開ける.", "Accidental [ter-] covers much of ～てしまう.", "*Tidak ter-* for “cannot manage to” matches Chinese 提不动, 吃不完."] },
+{ "type": "roots", "items": ["kenal", "tulis", "dengar", "besar"] }
+] },
+
+{ "id": "men", "ref": "M2-men", "title": "meN-: active verbs and the nasal rule", "blocks": [
+{ "type": "affix", "id": "men" },
+{ "type": "examples", "items": [
+{ "id": "men-1", "baku": "Dia menulis surat.", "gloss_literal": "3SG meN.write letter", "colloquial": "Dia tulis surat.", "colloquial_literal": "3SG write letter", "gloss_en": "He or she is writing a letter.", "gloss_zh": "他在写信。" },
+{ "id": "men-2", "baku": "Ibu memasak nasi.", "gloss_literal": "mother meN.cook rice", "colloquial": "Mak masak nasi.", "colloquial_literal": "mum cook rice", "gloss_en": "Mother is cooking rice.", "gloss_zh": "妈妈在煮饭。" },
+{ "id": "men-3", "baku": "Kami mencari hotel.", "gloss_literal": "1PL.EXCL meN.search hotel", "colloquial": "Kitorang cari hotel.", "colloquial_literal": "1PL.EXCL search hotel", "gloss_en": "We are looking for a hotel.", "gloss_zh": "我们在找酒店。" },
+{ "id": "men-4", "baku": "Dia menyapu lantai.", "gloss_literal": "3SG meN.sweep floor", "colloquial": "Dia sapu lantai.", "colloquial_literal": "3SG sweep floor", "gloss_en": "He or she is sweeping the floor.", "gloss_zh": "他在扫地。" }
+] },
+{ "type": "link", "href": "#/drill", "t": "Practise the nasal rule in the meN- builder" },
+{ "type": "roots", "items": ["tulis", "baca", "guna", "kenal"] }
+] },
+
+{ "id": "passive", "ref": "M2-pass", "title": "di- and the zero passive", "blocks": [
+{ "type": "text", "t": "Malay puts the known thing first far more often than English. The verb form then depends on **who** acts. With _I, we, you_ the verb is bare and the actor sits right before it. With everyone else the verb takes [di-]." },
+{ "type": "table", "head": ["Actor", "Actor first", "Object first"], "rows": [
+["I", "*Saya membaca buku itu.*", "*Buku itu saya baca.*"],
+["you", "*Anda membaca buku itu.*", "*Buku itu anda baca.*"],
+["we", "*Kami membaca buku itu.*", "*Buku itu kami baca.*"],
+["he, she", "*Dia membaca buku itu.*", "*Buku itu dibacanya.*"],
+["a named person", "*Ali membaca buku itu.*", "*Buku itu dibaca oleh Ali.*"],
+["nobody named", "", "*Buku itu dibaca.*"]
+] },
+{ "type": "text", "t": "Nothing may stand between actor and bare verb, so *sudah, belum, akan, tidak* go in front of the actor: *Buku itu belum saya baca.* The form *dibaca oleh saya* is heard but counts as an error in standard Malay." },
+{ "type": "affix", "id": "di" },
+{ "type": "examples", "items": [
+{ "id": "pas-1", "baku": "Buku itu saya baca.", "gloss_literal": "book that 1SG read", "colloquial": "Buku tu saya baca.", "colloquial_literal": "book that 1SG read", "gloss_en": "I read that book.", "gloss_zh": "那本书我读了。" },
+{ "id": "pas-2", "baku": "Surat itu belum saya tulis.", "gloss_literal": "letter that not.yet 1SG write", "colloquial": "Surat tu belum saya tulis.", "colloquial_literal": "letter that not.yet 1SG write", "gloss_en": "I haven't written that letter yet.", "gloss_zh": "那封信我还没写。" },
+{ "id": "pas-3", "baku": "Kasut ini dibuat di Itali.", "gloss_literal": "shoe this di.make at Italy", "colloquial": "Kasut ni dibuat kat Itali.", "colloquial_literal": "shoe this di.make at Italy", "gloss_en": "These shoes are made in Italy.", "gloss_zh": "这双鞋是意大利制造的。" },
+{ "id": "pas-4", "baku": "Bilik itu dibersihkan oleh mereka.", "gloss_literal": "room that di.clean.KAN by 3PL", "colloquial": "Bilik tu diorang bersihkan.", "colloquial_literal": "room that 3PL clean.KAN", "gloss_en": "The room was cleaned by them.", "gloss_zh": "那个房间是他们打扫的。" }
+] },
+{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["*Buku itu saya baca* has exactly the order of 那本书我读了. No 被 is needed, and none is felt."] }
+] },
+
+{ "id": "kan-i", "ref": "M2-val", "title": "-kan and -i: what lands on the object", "blocks": [
+{ "type": "affix", "id": "kan-i" },
+{ "type": "examples", "items": [
+{ "id": "val-1", "baku": "Dia menidurkan anaknya.", "gloss_literal": "3SG meN.sleep.KAN child.3SG", "colloquial": "Dia tidurkan anak dia.", "colloquial_literal": "3SG sleep.KAN child 3SG", "gloss_en": "He or she is putting the child to sleep.", "gloss_zh": "他在哄孩子睡觉。" },
+{ "id": "val-2", "baku": "Saya membelikan adik buku.", "gloss_literal": "1SG meN.buy.KAN younger.sibling book", "colloquial": "Saya belikan adik buku.", "colloquial_literal": "1SG buy.KAN younger.sibling book", "gloss_en": "I bought my little brother or sister a book.", "gloss_zh": "我给弟弟买了本书。" },
+{ "id": "val-3", "baku": "Dia menaiki bas ke sekolah.", "gloss_literal": "3SG meN.ride.I bus to school", "colloquial": "Dia naik bas ke sekolah.", "colloquial_literal": "3SG ride bus to school", "gloss_en": "He or she takes the bus to school.", "gloss_zh": "他搭巴士去学校。" },
+{ "id": "val-4", "baku": "Kami akan menghadiri mesyuarat itu.", "gloss_literal": "1PL.EXCL will meN.present.I meeting that", "colloquial": "Kitorang akan pergi mesyuarat tu.", "colloquial_literal": "1PL.EXCL will go meeting that", "gloss_en": "We will attend the meeting.", "gloss_zh": "我们会出席那个会议。" }
+] },
+{ "type": "callout", "lang": "DE", "title": "Compared with German and Japanese", "items": ["[-i] works like German [be-]: _steigen_ and _besteigen_, *naik* and *menaiki*. The place becomes the direct object.", "Causative [-kan] turns 自動詞 into 他動詞: 寝る and 寝かせる, *tidur* and *menidurkan*."] },
+{ "type": "roots", "items": ["jalan", "kenal", "dengar", "baca"] }
+] }
+] },
+
+{ "id": "m3", "code": "M3", "title": "Nominalization & Discourse", "lead": "Turn verbs and qualities into nouns, then steer the conversation with particles and doubling.", "chapters": [
+{ "id": "nouns", "ref": "M3-nom", "title": "Noun builders", "blocks": [
+{ "type": "affix", "id": "nom" },
+{ "type": "examples", "items": [
+{ "id": "nom-1", "baku": "Penulis buku ini orang Melaka.", "gloss_literal": "peN.write book this person Malacca", "colloquial": "Penulis buku ni orang Melaka.", "colloquial_literal": "peN.write book this person Malacca", "gloss_en": "The author of this book is from Malacca.", "gloss_zh": "这本书的作者是马六甲人。" },
+{ "id": "nom-2", "baku": "Kebersihan penting untuk kesihatan.", "gloss_literal": "ke.clean.AN important for ke.healthy.AN", "gloss_en": "Cleanliness is important for health.", "gloss_zh": "清洁对健康很重要。" },
+{ "id": "nom-3", "baku": "Perjalanan ke Ipoh mengambil masa dua jam.", "gloss_literal": "per.walk.AN to Ipoh meN.take time two hour", "colloquial": "Pergi Ipoh ambil masa dua jam.", "colloquial_literal": "go Ipoh take time two hour", "gloss_en": "The trip to Ipoh takes two hours.", "gloss_zh": "去怡保要两个小时。" }
+] },
+{ "type": "roots", "items": ["ajar", "guna", "makan", "kerja"] }
+] },
+{ "id": "particles", "ref": "M3-part", "title": "Particles: -lah, -kah, pun, juga, sahaja", "blocks": [
+{ "type": "table", "head": ["Particle", "Job", "Example", "Chinese"], "zhCol": 3, "rows": [
+["[-lah]", "softens a command, or stresses the word it sits on", "*Duduklah.* Do sit down.", "吧"],
+["[-kah]", "marks the word being asked about (written)", "*Benarkah?* Is it true?", "吗"],
+["*pun*", "also; with a question word, any- or no matter", "*Saya pun suka.* I like it too.", "也 / 都"],
+["*juga*", "also; still, rather", "*Dia juga guru.* He is a teacher too.", "也"],
+["*sahaja*", "only", "*satu sahaja* only one", "只 / 而已"]
+] },
+{ "type": "text", "t": "[-lah] and [-kah] are written attached to the word. *Pun* is written apart, except in fixed words such as *walaupun* (although) and *ataupun* (or)." },
+{ "type": "examples", "items": [
+{ "id": "part-1", "baku": "Cubalah durian ini.", "gloss_literal": "try.LAH durian this", "colloquial": "Cubalah durian ni.", "colloquial_literal": "try.LAH durian this", "gloss_en": "Do try this durian.", "gloss_zh": "尝尝这个榴莲吧。" },
+{ "id": "part-2", "baku": "Benarkah dia sudah berkahwin?", "gloss_literal": "true.KAH 3SG already ber.marry", "colloquial": "Betul ke dia dah kahwin?", "colloquial_literal": "true Q 3SG already marry", "gloss_en": "Is it true that he or she is married?", "gloss_zh": "他真的结婚了吗？" },
+{ "id": "part-3", "baku": "Siapa pun boleh datang.", "gloss_literal": "who PUN can come", "colloquial": "Siapa-siapa pun boleh datang.", "colloquial_literal": "who~any PUN can come", "gloss_en": "Anyone can come.", "gloss_zh": "谁都可以来。" },
+{ "id": "part-4", "baku": "Saya ada sepuluh ringgit sahaja.", "gloss_literal": "1SG have ten ringgit only", "colloquial": "Saya ada sepuluh ringgit je.", "colloquial_literal": "1SG have ten ringgit only", "gloss_en": "I only have ten ringgit.", "gloss_zh": "我只有十令吉。" }
+] },
+{ "type": "callout", "lang": "JP", "title": "Compared with Japanese and Korean", "items": ["*Pun* is close to も and 도: *saya pun* = 私も = 나도, and *siapa pun* = 誰でも = 누구도.", "[-kah] is か, but it follows the word in question, and that word moves to the front."] }
+] },
+{ "id": "doubling", "ref": "M3-red", "title": "Doubling (kata ganda)", "blocks": [
+{ "type": "text", "t": "Doubling does not simply mean plural. A bare noun can already be plural, and after a number you never double: *tiga buah buku*, not *tiga buku-buku*." },
+{ "type": "table", "head": ["Pattern", "Meaning", "Examples"], "rows": [
+["noun × 2", "various, all sorts of", "*buku-buku* books · *anak-anak* children"],
+["verb × 2", "casually, without a goal", "*jalan-jalan* stroll · *main-main* fool around"],
+["[ber-] + verb × 2", "over and over, at leisure", "*berjalan-jalan* walk about"],
+["quality × 2", "each one, or thoroughly", "*besar-besar* all of them big · *baik-baik* carefully"],
+["[ke-] × 2 [-an]", "somewhat, -ish", "*kemerah-merahan* reddish"],
+["verb + [meN-] verb", "each other", "*tolong-menolong* help one another"],
+["fixed words", "learn them whole", "*kadang-kadang* sometimes · *kura-kura* tortoise"]
+] },
+{ "type": "examples", "items": [
+{ "id": "red-1", "baku": "Buku-buku itu mahal.", "gloss_literal": "book~PL that expensive", "colloquial": "Buku-buku tu mahal.", "colloquial_literal": "book~PL that expensive", "gloss_en": "Those books are expensive.", "gloss_zh": "那些书很贵。" },
+{ "id": "red-2", "baku": "Kami berjalan-jalan di tepi pantai.", "gloss_literal": "1PL.EXCL ber.walk~about at edge beach", "colloquial": "Kitorang jalan-jalan kat tepi pantai.", "colloquial_literal": "1PL.EXCL walk~about at edge beach", "gloss_en": "We strolled along the beach.", "gloss_zh": "我们在海边散步。" },
+{ "id": "red-3", "baku": "Langit petang itu kemerah-merahan.", "gloss_literal": "sky evening that ke.red~red.AN", "colloquial": "Langit petang tu kemerah-merahan.", "colloquial_literal": "sky evening that ke.red~red.AN", "gloss_en": "The sky that evening was reddish.", "gloss_zh": "那天傍晚的天空红红的。" }
+] },
+{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["Casual doubling matches 走走, 看看.", "Thorough doubling matches 好好: *jaga baik-baik* = 好好照顾."] }
+] }
+] },
+
+{ "id": "m4", "code": "M4", "title": "Register Shift", "lead": "From the standard language to what people say. Flip the Baku / Colloquial switch in the header and compare.", "chapters": [
+{ "id": "registers", "ref": "M4-reg", "title": "Two registers", "blocks": [
+{ "type": "text", "t": "*Bahasa baku* is the language of news, school and official letters. Everyday speech drops affixes and shortens the small words. It is often loosely called *bahasa pasar*, a name that strictly belongs to the old trade pidgin. The skeleton from Module 1 stays the same." },
+{ "type": "table", "head": ["Situation", "Use"], "rows": [
+["Exams, letters, news, speeches", "Baku, full affixes"],
+["Shops, offices, strangers", "*saya* + *awak* or a title, short words, few affixes"],
+["Friends, chat messages", "*aku* + *kau*, full contraction"]
+] },
+{ "type": "callout", "lang": "DE", "title": "Compared with German and Japanese", "items": ["The gap is like _Schriftsprache_ and _Umgangssprache_, or 書き言葉 and 話し言葉. Unlike Japanese, the verb endings carry no politeness. Pronouns and titles do."] }
+] },
+{ "id": "drops", "ref": "M4-drop", "title": "Affixes that disappear", "blocks": [
+{ "type": "table", "head": ["Baku", "Spoken", "What happens"], "rows": [
+["*membeli*", "*beli*", "[meN-] goes"],
+["*bekerja*", "*kerja*", "[ber-] goes with common verbs"],
+["*berjalan*", "*jalan*", "same"],
+["*belajar*", "*belajar*", "stays: *ajar* alone means “teach”"],
+["*membelikan*", "*belikan*", "[-kan] stays, because it changes who gets what"],
+["*tertinggi*", "*paling tinggi*", "[ter-] “most” becomes *paling*"],
+["*dimarahi*", "*kena marah*", "unpleasant passives use *kena*"],
+["*bukunya*", "*buku dia*", "[-nya] becomes *dia*"]
+] },
+{ "type": "examples", "items": [
+{ "id": "drop-1", "baku": "Dia sudah membeli kereta baharu.", "gloss_literal": "3SG already meN.buy car new", "colloquial": "Dia dah beli kereta baru.", "colloquial_literal": "3SG already buy car new", "gloss_en": "He or she has bought a new car.", "gloss_zh": "他买了新车。" },
+{ "id": "drop-2", "baku": "Dia dimarahi oleh bapanya.", "gloss_literal": "3SG di.angry.I by father.3SG", "colloquial": "Dia kena marah dengan ayah dia.", "colloquial_literal": "3SG KENA angry with father 3SG", "gloss_en": "He or she got scolded by their father.", "gloss_zh": "他被爸爸骂了。" }
+] },
+{ "type": "callout", "lang": "ZH", "title": "Compared with Chinese", "zh": true, "items": ["*Kena* is 挨 or 被: *kena marah* = 挨骂. Before a plain verb it can also mean “have to”: *kena pergi* = 得去."] }
+] },
+{ "id": "contractions", "ref": "M4-con", "title": "Contractions and swaps", "blocks": [
+{ "type": "table", "head": ["Baku", "Spoken", "Meaning"], "rows": [
+["*tidak*", "*tak*", "not"],
+["*sudah*", "*dah*", "already"],
+["*hendak*", "*nak*", "want, going to"],
+["*sahaja*", "*je* · *saja*", "only"],
+["*ini* · *itu*", "*ni* · *tu*", "this · that"],
+["*di*", "*kat*", "at, in"],
+["*dahulu*", "*dulu*", "first, before"],
+["*sedang*", "*tengah*", "in the middle of"],
+["*mengapa*", "*kenapa*", "why"],
+["*bagaimana*", "*macam mana*", "how"],
+["*seperti*", "*macam*", "like"],
+["[-kah]", "*ke*", "question marker, after the word"],
+["*sangat mahal*", "*mahal sangat* · *mahal gila*", "very expensive"]
+] },
+{ "type": "examples", "items": [
+{ "id": "con-1", "baku": "Awak hendak pergi ke mana?", "gloss_literal": "2SG want go to where", "colloquial": "Awak nak pergi mana?", "colloquial_literal": "2SG want go where", "gloss_en": "Where are you going?", "gloss_zh": "你要去哪里？" },
+{ "id": "con-2", "baku": "Saya hendak minum air sahaja.", "gloss_literal": "1SG want drink water only", "colloquial": "Saya nak minum air je.", "colloquial_literal": "1SG want drink water only", "gloss_en": "I just want some water.", "gloss_zh": "我只想喝水。" },
+{ "id": "con-3", "baku": "Mengapa anda tidak datang?", "gloss_literal": "why 2SG not come", "colloquial": "Kenapa awak tak datang?", "colloquial_literal": "why 2SG not come", "gloss_en": "Why didn't you come?", "gloss_zh": "你为什么没来？" }
+] }
+] }
+] }
+],
+"syntax_drill": [
+{ "q": "Dia ___ guru.", "en": "He is not a teacher.", "options": ["tidak", "bukan", "belum"], "answer": "bukan", "why": "*Guru* is a person, not an action or quality, so use *bukan*.", "ref": "#/m1/negation" },
+{ "q": "Kopi ini ___ panas.", "en": "This coffee is not hot.", "options": ["tidak", "bukan", "jangan"], "answer": "tidak", "why": "*Panas* is a quality, so use *tidak*.", "ref": "#/m1/negation" },
+{ "q": "Saya ___ makan, jadi saya lapar.", "en": "I haven't eaten yet, so I'm hungry.", "options": ["bukan", "belum", "jangan"], "answer": "belum", "why": "“Not yet” is *belum*.", "ref": "#/m1/negation" },
+{ "q": "___ lupa!", "en": "Don't forget!", "options": ["Tidak", "Bukan", "Jangan"], "answer": "Jangan", "why": "Negative commands use *jangan*.", "ref": "#/m1/negation" },
+{ "q": "Jom ___ pergi makan!", "en": "Let's go and eat (you and me)!", "options": ["kita", "kami", "mereka"], "answer": "kita", "why": "The listener is coming along, so use inclusive *kita*.", "ref": "#/m1/pronouns" },
+{ "q": "Maaf, ___ sudah tutup.", "en": "Sorry, we are closed. (shop to customer)", "options": ["kita", "kami", "anda"], "answer": "kami", "why": "The customer is not part of “we”, so use *kami*.", "ref": "#/m1/pronouns" },
+{ "q": "“that big house”", "en": "Choose the noun phrase.", "options": ["itu besar rumah", "besar rumah itu", "rumah besar itu"], "answer": "rumah besar itu", "why": "Main word first, then the quality, with *itu* closing the phrase.", "ref": "#/m1/order" },
+{ "q": "“my red shirt”", "en": "Choose the noun phrase.", "options": ["saya baju merah", "baju merah saya", "merah baju saya"], "answer": "baju merah saya", "why": "Quality first, then owner, both after the noun.", "ref": "#/m1/order" },
+{ "q": "Saya ___ tinggal di Jepun.", "en": "I have lived in Japan (at some point).", "options": ["sedang", "pernah", "akan"], "answer": "pernah", "why": "Experience at any time in the past is *pernah*.", "ref": "#/m1/aspect" },
+{ "q": "Dia ___ mandi. Tunggu sekejap.", "en": "She is showering. Wait a moment.", "options": ["sedang", "sudah", "pernah"], "answer": "sedang", "why": "An action in progress takes *sedang*.", "ref": "#/m1/aspect" },
+{ "q": "Buku itu ___.", "en": "I read that book. (object first)", "options": ["dibaca saya", "saya membaca", "saya baca"], "answer": "saya baca", "why": "With *saya* as the actor the verb is bare and follows the actor directly.", "ref": "#/m2/passive" },
+{ "q": "Buku itu ___ Ali.", "en": "That book was read by Ali.", "options": ["dibaca oleh", "membaca oleh", "baca oleh"], "answer": "dibaca oleh", "why": "A named third person takes [di-] with *oleh*.", "ref": "#/m2/passive" },
+{ "q": "Surat itu ___.", "en": "I haven't written that letter yet.", "options": ["saya belum tulis", "belum saya tulis", "belum ditulis saya"], "answer": "belum saya tulis", "why": "Nothing may separate the actor from the bare verb, so *belum* goes before *saya*.", "ref": "#/m2/passive" },
+{ "q": "Dia ___ anaknya.", "en": "He is putting his child to sleep.", "options": ["tertidur", "menidurkan", "tidur"], "answer": "menidurkan", "why": "Causing something to happen takes [-kan].", "ref": "#/m2/kan-i" }
+]
+}

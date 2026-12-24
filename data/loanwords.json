@@ -1,0 +1,54 @@
+[
+ {"id":"english","title":"English and Latin","note":"Spelling follows sound, so a few swaps unlock hundreds of words: -ty becomes [-iti], x becomes [ks], c becomes [k] or [s].","words":[
+  {"word":"universiti","gloss_en":"university","gloss_zh":"大学","source":"English university"},
+  {"word":"aktiviti","gloss_en":"activity","gloss_zh":"活动","source":"English activity"},
+  {"word":"sistem","gloss_en":"system","gloss_zh":"系统","source":"English system"},
+  {"word":"teksi","gloss_en":"taxi","gloss_zh":"德士","source":"English taxi"},
+  {"word":"bas","gloss_en":"bus","gloss_zh":"巴士","source":"English bus"},
+  {"word":"polis","gloss_en":"police","gloss_zh":"警察","source":"English police"},
+  {"word":"stesen","gloss_en":"station","gloss_zh":"车站","source":"English station"},
+  {"word":"televisyen","gloss_en":"television","gloss_zh":"电视","source":"English television"},
+  {"word":"informasi","gloss_en":"information","gloss_zh":"资讯","source":"Indonesian, from Dutch informatie","note":"The everyday word in Indonesia. Malaysian texts normally use *maklumat*, from Arabic."}
+ ]},
+ {"id":"sanskrit","title":"Sanskrit","note":"The oldest layer. These no longer feel foreign.","words":[
+  {"word":"bahasa","gloss_en":"language","gloss_zh":"语言","source":"Sanskrit bhāṣā"},
+  {"word":"agama","gloss_en":"religion","gloss_zh":"宗教","source":"Sanskrit āgama"},
+  {"word":"berita","gloss_en":"news","gloss_zh":"新闻","source":"Sanskrit vṛtta"},
+  {"word":"guru","gloss_en":"teacher","gloss_zh":"老师","source":"Sanskrit guru"},
+  {"word":"harga","gloss_en":"price","gloss_zh":"价钱","source":"Sanskrit argha"},
+  {"word":"manusia","gloss_en":"human being","gloss_zh":"人类","source":"Sanskrit manuṣya"},
+  {"word":"nama","gloss_en":"name","gloss_zh":"名字","source":"Sanskrit nāma"},
+  {"word":"kepala","gloss_en":"head","gloss_zh":"头","source":"Sanskrit kapāla"}
+ ]},
+ {"id":"arabic","title":"Arabic","note":"Came with Islam. Rich in time, thought, law and greetings.","words":[
+  {"word":"waktu","gloss_en":"time","gloss_zh":"时间","source":"Arabic waqt"},
+  {"word":"selamat","gloss_en":"safe; in greetings","gloss_zh":"平安","source":"Arabic salāma"},
+  {"word":"syukur","gloss_en":"gratitude","gloss_zh":"感恩","source":"Arabic shukr"},
+  {"word":"dunia","gloss_en":"world","gloss_zh":"世界","source":"Arabic dunyā"},
+  {"word":"maklumat","gloss_en":"information","gloss_zh":"资讯","source":"Arabic maʿlūmāt"},
+  {"word":"hadiah","gloss_en":"present, prize","gloss_zh":"礼物","source":"Arabic hadiyya"},
+  {"word":"kertas","gloss_en":"paper","gloss_zh":"纸","source":"Arabic qirṭās"},
+  {"word":"fikir","gloss_en":"think","gloss_zh":"想","source":"Arabic fikr"},
+  {"word":"perlu","gloss_en":"need","gloss_zh":"需要","source":"Arabic farḍ"}
+ ]},
+ {"id":"chinese","title":"Chinese, mostly Hokkien","note":"Read the characters in Hokkien, not Mandarin.","words":[
+  {"word":"mi","gloss_en":"noodles","gloss_zh":"面","source":"Hokkien 麵 mī"},
+  {"word":"bihun","gloss_en":"rice vermicelli","gloss_zh":"米粉","source":"Hokkien 米粉 bí-hún"},
+  {"word":"tauhu","gloss_en":"tofu","gloss_zh":"豆腐","source":"Hokkien 豆腐 tāu-hū"},
+  {"word":"tauge","gloss_en":"bean sprouts","gloss_zh":"豆芽","source":"Hokkien 豆芽 tāu-gê"},
+  {"word":"teh","gloss_en":"tea","gloss_zh":"茶","source":"Hokkien 茶 tê"},
+  {"word":"cawan","gloss_en":"cup","gloss_zh":"茶杯","source":"Chinese 茶碗"},
+  {"word":"kuaci","dict":false,"gloss_en":"dried melon seeds","gloss_zh":"瓜子","source":"Hokkien 瓜子 koa-chí"},
+  {"word":"tauke","gloss_en":"boss, owner","gloss_zh":"老板","source":"Hokkien 頭家 thâu-ke"},
+  {"word":"sampan","gloss_en":"small boat","gloss_zh":"舢舨","source":"Hokkien 舢板 sam-pán","note":"Origin debated. An Old Malay source has also been proposed."}
+ ]},
+ {"id":"portuguese","title":"Portuguese","note":"From sixteenth-century Malacca. Italian speakers will recognise several.","words":[
+  {"word":"meja","gloss_en":"table","gloss_zh":"桌子","source":"Portuguese mesa"},
+  {"word":"bendera","gloss_en":"flag","gloss_zh":"旗","source":"Portuguese bandeira","note":"Italian bandiera"},
+  {"word":"keju","gloss_en":"cheese","gloss_zh":"芝士","source":"Portuguese queijo"},
+  {"word":"mentega","gloss_en":"butter","gloss_zh":"牛油","source":"Portuguese manteiga"},
+  {"word":"gereja","gloss_en":"church","gloss_zh":"教堂","source":"Portuguese igreja","note":"Italian chiesa has the same Greek source"},
+  {"word":"sekolah","gloss_en":"school","gloss_zh":"学校","source":"Portuguese escola","note":"Italian scuola"},
+  {"word":"almari","gloss_en":"cupboard","gloss_zh":"橱","source":"Portuguese armário","note":"Italian armadio"}
+ ]}
+]

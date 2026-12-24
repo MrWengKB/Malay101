@@ -1,0 +1,99 @@
+[
+ {"root":"ajar","gloss_en":"teach, instruct","gloss_zh":"教导","etymology":"Austronesian","derivatives":[
+  {"word":"belajar","breakdown":["bel-","ajar"],"pos":"v.intrans","gloss_en":"to study, learn","gloss_zh":"学习","register":"neutral","module_ref":"M2-ber"},
+  {"word":"mengajar","breakdown":["meng-","ajar"],"pos":"v.trans","gloss_en":"to teach","gloss_zh":"教","register":"neutral","module_ref":"M2-men"},
+  {"word":"ajaran","breakdown":["ajar","-an"],"pos":"n","gloss_en":"teachings, doctrine","gloss_zh":"教义","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pelajar","breakdown":["pel-","ajar"],"pos":"n","gloss_en":"student, learner","gloss_zh":"学生","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pelajaran","breakdown":["pel-","ajar","-an"],"pos":"n","gloss_en":"lesson, subject","gloss_zh":"课; 科目","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pengajar","breakdown":["peng-","ajar"],"pos":"n","gloss_en":"instructor","gloss_zh":"讲师","register":"formal","module_ref":"M3-nom"},
+  {"word":"pengajaran","breakdown":["peng-","ajar","-an"],"pos":"n","gloss_en":"teaching; a lesson learnt","gloss_zh":"教学; 教训","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"buat","gloss_en":"do, make","gloss_zh":"做","etymology":"Austronesian","derivatives":[
+  {"word":"berbuat","breakdown":["ber-","buat"],"pos":"v.intrans","gloss_en":"to do, act","gloss_zh":"做 (事)","register":"neutral","module_ref":"M2-ber"},
+  {"word":"membuat","breakdown":["mem-","buat"],"pos":"v.trans","gloss_en":"to make, do","gloss_zh":"做, 制作","register":"neutral","module_ref":"M2-men"},
+  {"word":"dibuat","breakdown":["di-","buat"],"pos":"v.pass","gloss_en":"to be made","gloss_zh":"被制作","register":"neutral","module_ref":"M2-pass"},
+  {"word":"buatan","breakdown":["buat","-an"],"pos":"n","gloss_en":"make, manufacture","gloss_zh":"…制造","register":"neutral","module_ref":"M3-nom"},
+  {"word":"perbuatan","breakdown":["per-","buat","-an"],"pos":"n","gloss_en":"deed, act","gloss_zh":"行为","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pembuat","breakdown":["pem-","buat"],"pos":"n","gloss_en":"maker","gloss_zh":"制造者","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pembuatan","breakdown":["pem-","buat","-an"],"pos":"n","gloss_en":"manufacturing","gloss_zh":"制造业","register":"formal","module_ref":"M3-nom"}
+ ]},
+ {"root":"jalan","gloss_en":"road; walk","gloss_zh":"路; 走","etymology":"Austronesian","derivatives":[
+  {"word":"berjalan","breakdown":["ber-","jalan"],"pos":"v.intrans","gloss_en":"to walk; to be under way","gloss_zh":"走路; 进行","register":"neutral","module_ref":"M2-ber"},
+  {"word":"menjalankan","breakdown":["men-","jalan","-kan"],"pos":"v.trans","gloss_en":"to run, carry out","gloss_zh":"经营, 执行","register":"neutral","module_ref":"M2-val"},
+  {"word":"menjalani","breakdown":["men-","jalan","-i"],"pos":"v.trans","gloss_en":"to undergo, go through","gloss_zh":"接受, 经历","register":"neutral","module_ref":"M2-val"},
+  {"word":"perjalanan","breakdown":["per-","jalan","-an"],"pos":"n","gloss_en":"journey","gloss_zh":"旅程","register":"neutral","module_ref":"M3-nom"},
+  {"word":"jalan-jalan","breakdown":["jalan × 2"],"pos":"v.intrans","gloss_en":"to stroll, go out for fun","gloss_zh":"逛逛","register":"colloquial","module_ref":"M3-red"},
+  {"word":"berjalan-jalan","breakdown":["ber-","jalan × 2"],"pos":"v.intrans","gloss_en":"to stroll, walk about","gloss_zh":"散步","register":"neutral","module_ref":"M3-red"}
+ ]},
+ {"root":"guna","gloss_en":"use","gloss_zh":"用","etymology":"Sanskrit guṇa","derivatives":[
+  {"word":"berguna","breakdown":["ber-","guna"],"pos":"adj","gloss_en":"useful","gloss_zh":"有用","register":"neutral","module_ref":"M2-ber"},
+  {"word":"menggunakan","breakdown":["meng-","guna","-kan"],"pos":"v.trans","gloss_en":"to use","gloss_zh":"使用","register":"neutral","module_ref":"M2-val"},
+  {"word":"digunakan","breakdown":["di-","guna","-kan"],"pos":"v.pass","gloss_en":"to be used","gloss_zh":"被使用","register":"neutral","module_ref":"M2-pass"},
+  {"word":"pengguna","breakdown":["peng-","guna"],"pos":"n","gloss_en":"user, consumer","gloss_zh":"用户; 消费者","register":"neutral","module_ref":"M3-nom"},
+  {"word":"penggunaan","breakdown":["peng-","guna","-an"],"pos":"n","gloss_en":"usage","gloss_zh":"使用","register":"neutral","module_ref":"M3-nom"},
+  {"word":"kegunaan","breakdown":["ke-","guna","-an"],"pos":"n","gloss_en":"purpose, usefulness","gloss_zh":"用途","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"tulis","gloss_en":"write","gloss_zh":"写","etymology":"Austronesian","derivatives":[
+  {"word":"menulis","breakdown":["men-","tulis"],"pos":"v.trans","gloss_en":"to write","gloss_zh":"写","register":"neutral","module_ref":"M2-men"},
+  {"word":"ditulis","breakdown":["di-","tulis"],"pos":"v.pass","gloss_en":"to be written","gloss_zh":"被写","register":"neutral","module_ref":"M2-pass"},
+  {"word":"tertulis","breakdown":["ter-","tulis"],"pos":"adj","gloss_en":"written","gloss_zh":"写着的","register":"neutral","module_ref":"M2-ter"},
+  {"word":"bertulis","breakdown":["ber-","tulis"],"pos":"adj","gloss_en":"in writing","gloss_zh":"书面的","register":"neutral","module_ref":"M2-ber"},
+  {"word":"tulisan","breakdown":["tulis","-an"],"pos":"n","gloss_en":"writing, script","gloss_zh":"文字; 文章","register":"neutral","module_ref":"M3-nom"},
+  {"word":"penulis","breakdown":["pen-","tulis"],"pos":"n","gloss_en":"writer","gloss_zh":"作者","register":"neutral","module_ref":"M3-nom"},
+  {"word":"penulisan","breakdown":["pen-","tulis","-an"],"pos":"n","gloss_en":"(act of) writing","gloss_zh":"写作","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"kenal","gloss_en":"know (a person)","gloss_zh":"认识","etymology":"Austronesian","derivatives":[
+  {"word":"mengenal","breakdown":["meng-","kenal"],"pos":"v.trans","gloss_en":"to know, recognise","gloss_zh":"认识","register":"neutral","module_ref":"M2-men"},
+  {"word":"mengenali","breakdown":["meng-","kenal","-i"],"pos":"v.trans","gloss_en":"to recognise, identify","gloss_zh":"认出","register":"neutral","module_ref":"M2-val"},
+  {"word":"berkenalan","breakdown":["ber-","kenal","-an"],"pos":"v.intrans","gloss_en":"to get acquainted","gloss_zh":"互相认识","register":"neutral","module_ref":"M2-ber"},
+  {"word":"terkenal","breakdown":["ter-","kenal"],"pos":"adj","gloss_en":"famous","gloss_zh":"有名","register":"neutral","module_ref":"M2-ter"},
+  {"word":"kenalan","breakdown":["kenal","-an"],"pos":"n","gloss_en":"acquaintance","gloss_zh":"熟人","register":"neutral","module_ref":"M3-nom"},
+  {"word":"memperkenalkan","breakdown":["memper-","kenal","-kan"],"pos":"v.trans","gloss_en":"to introduce","gloss_zh":"介绍","register":"neutral","module_ref":"M2-val"},
+  {"word":"pengenalan","breakdown":["peng-","kenal","-an"],"pos":"n","gloss_en":"introduction; identification","gloss_zh":"简介; 身份证明","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"baca","gloss_en":"read","gloss_zh":"读","etymology":"Sanskrit vācā","derivatives":[
+  {"word":"membaca","breakdown":["mem-","baca"],"pos":"v.trans","gloss_en":"to read","gloss_zh":"读","register":"neutral","module_ref":"M2-men"},
+  {"word":"membacakan","breakdown":["mem-","baca","-kan"],"pos":"v.trans","gloss_en":"to read aloud to someone","gloss_zh":"读给…听","register":"neutral","module_ref":"M2-val"},
+  {"word":"dibaca","breakdown":["di-","baca"],"pos":"v.pass","gloss_en":"to be read","gloss_zh":"被读","register":"neutral","module_ref":"M2-pass"},
+  {"word":"terbaca","breakdown":["ter-","baca"],"pos":"v.stat","gloss_en":"readable; read by chance","gloss_zh":"读得出; 无意中读到","register":"neutral","module_ref":"M2-ter"},
+  {"word":"bacaan","breakdown":["baca","-an"],"pos":"n","gloss_en":"reading (material)","gloss_zh":"读物","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pembaca","breakdown":["pem-","baca"],"pos":"n","gloss_en":"reader","gloss_zh":"读者","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pembacaan","breakdown":["pem-","baca","-an"],"pos":"n","gloss_en":"(act of) reading","gloss_zh":"朗读","register":"formal","module_ref":"M3-nom"}
+ ]},
+ {"root":"makan","gloss_en":"eat","gloss_zh":"吃","etymology":"Austronesian","derivatives":[
+  {"word":"memakan","breakdown":["me-","makan"],"pos":"v.trans","gloss_en":"to consume, take up (time, money)","gloss_zh":"耗费; 吃","register":"neutral","module_ref":"M2-men"},
+  {"word":"dimakan","breakdown":["di-","makan"],"pos":"v.pass","gloss_en":"to be eaten","gloss_zh":"被吃","register":"neutral","module_ref":"M2-pass"},
+  {"word":"termakan","breakdown":["ter-","makan"],"pos":"v.stat","gloss_en":"to eat by accident","gloss_zh":"误吃","register":"neutral","module_ref":"M2-ter"},
+  {"word":"makanan","breakdown":["makan","-an"],"pos":"n","gloss_en":"food","gloss_zh":"食物","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pemakanan","breakdown":["pe-","makan","-an"],"pos":"n","gloss_en":"nutrition, diet","gloss_zh":"饮食, 营养","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"kerja","gloss_en":"work","gloss_zh":"工作","etymology":"Sanskrit kārya","derivatives":[
+  {"word":"bekerja","breakdown":["be-","kerja"],"pos":"v.intrans","gloss_en":"to work","gloss_zh":"工作","register":"neutral","module_ref":"M2-ber"},
+  {"word":"mengerjakan","breakdown":["meng-","kerja","-kan"],"pos":"v.trans","gloss_en":"to carry out, work on","gloss_zh":"做, 从事","register":"neutral","module_ref":"M2-val"},
+  {"word":"pekerja","breakdown":["pe-","kerja"],"pos":"n","gloss_en":"worker","gloss_zh":"工人","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pekerjaan","breakdown":["pe-","kerja","-an"],"pos":"n","gloss_en":"job, occupation","gloss_zh":"职业","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"dengar","gloss_en":"hear","gloss_zh":"听","etymology":"Austronesian","derivatives":[
+  {"word":"mendengar","breakdown":["men-","dengar"],"pos":"v.trans","gloss_en":"to hear, listen to","gloss_zh":"听","register":"neutral","module_ref":"M2-men"},
+  {"word":"mendengarkan","breakdown":["men-","dengar","-kan"],"pos":"v.trans","gloss_en":"to listen attentively to","gloss_zh":"倾听","register":"neutral","module_ref":"M2-val"},
+  {"word":"terdengar","breakdown":["ter-","dengar"],"pos":"v.stat","gloss_en":"to overhear; be audible","gloss_zh":"无意中听到","register":"neutral","module_ref":"M2-ter"},
+  {"word":"kedengaran","breakdown":["ke-","dengar","-an"],"pos":"v.stat","gloss_en":"to be heard, sound","gloss_zh":"听起来","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pendengar","breakdown":["pen-","dengar"],"pos":"n","gloss_en":"listener","gloss_zh":"听众","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pendengaran","breakdown":["pen-","dengar","-an"],"pos":"n","gloss_en":"hearing","gloss_zh":"听觉","register":"neutral","module_ref":"M3-nom"}
+ ]},
+ {"root":"besar","gloss_en":"big","gloss_zh":"大","etymology":"Austronesian","derivatives":[
+  {"word":"membesar","breakdown":["mem-","besar"],"pos":"v.intrans","gloss_en":"to grow up, get bigger","gloss_zh":"长大","register":"neutral","module_ref":"M2-men"},
+  {"word":"membesarkan","breakdown":["mem-","besar","-kan"],"pos":"v.trans","gloss_en":"to enlarge; bring up (a child)","gloss_zh":"扩大; 抚养","register":"neutral","module_ref":"M2-val"},
+  {"word":"terbesar","breakdown":["ter-","besar"],"pos":"adj","gloss_en":"biggest","gloss_zh":"最大","register":"neutral","module_ref":"M2-ter"},
+  {"word":"pembesar","breakdown":["pem-","besar"],"pos":"n","gloss_en":"dignitary","gloss_zh":"显要","register":"formal","module_ref":"M3-nom"},
+  {"word":"kebesaran","breakdown":["ke-","besar","-an"],"pos":"n","gloss_en":"greatness","gloss_zh":"伟大","register":"formal","module_ref":"M3-nom"}
+ ]},
+ {"root":"main","gloss_en":"play","gloss_zh":"玩","etymology":"Austronesian","derivatives":[
+  {"word":"bermain","breakdown":["ber-","main"],"pos":"v.intrans","gloss_en":"to play","gloss_zh":"玩","register":"neutral","module_ref":"M2-ber"},
+  {"word":"memainkan","breakdown":["me-","main","-kan"],"pos":"v.trans","gloss_en":"to play (music, a role)","gloss_zh":"演奏; 扮演","register":"neutral","module_ref":"M2-val"},
+  {"word":"mainan","breakdown":["main","-an"],"pos":"n","gloss_en":"toy","gloss_zh":"玩具","register":"neutral","module_ref":"M3-nom"},
+  {"word":"permainan","breakdown":["per-","main","-an"],"pos":"n","gloss_en":"game","gloss_zh":"游戏","register":"neutral","module_ref":"M3-nom"},
+  {"word":"pemain","breakdown":["pe-","main"],"pos":"n","gloss_en":"player","gloss_zh":"球员","register":"neutral","module_ref":"M3-nom"},
+  {"word":"main-main","breakdown":["main × 2"],"pos":"v.intrans","gloss_en":"to fool around","gloss_zh":"闹着玩","register":"neutral","module_ref":"M3-red"}
+ ]}
+]

@@ -12,11 +12,36 @@
 </script>
 <!-- GA-END -->
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Malay101</title>
+  <meta name="description" content="Malay grammar for experienced language learners: syntax first, affixes second, vocabulary growing from both.">
+  <meta name="theme-color" content="#FAF9F6">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>Malay101</h1>
-  <p>Coming soon.</p>
+  <header>
+    <div class="bar">
+      <a class="brand" href="#/">Malay<span>101</span></a>
+      <nav id="nav" aria-label="Main">
+        <a href="#/m1">M1</a><a href="#/m2">M2</a><a href="#/m3">M3</a><a href="#/m4">M4</a>
+        <a href="#/roots">Roots</a><a href="#/loanwords">Loanwords</a><a href="#/drill">Drill</a>
+      </nav>
+      <input id="search" type="search" placeholder="Search words and rules" aria-label="Search words and rules" autocomplete="off" autocapitalize="off" spellcheck="false">
+    </div>
+    <div class="toggles" role="group" aria-label="Display">
+      <button type="button" data-toggle="colloquial" class="switch" aria-label="Show spoken Malay instead of standard Malay"><span>Baku</span><span>Colloquial</span></button>
+      <button type="button" data-toggle="e" class="chip">é Helper</button>
+      <button type="button" data-toggle="zh" class="chip">ZH</button>
+      <button type="button" data-toggle="literal" class="chip">Literal</button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"><p class="muted">Loading …</p></main>
+  <footer>Look up any word in <a href="https://mydict.mrwengkb.com/">MyDict</a>.</footer>
+  <div id="pop" role="dialog" aria-label="Word breakdown" hidden></div>
+  <noscript>Malay101 needs JavaScript.</noscript>
+  <script type="module" src="js/app.js"></script>
 </body>
 </html>
