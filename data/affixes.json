@@ -1,6 +1,6 @@
 {
 "affixes": {
-"ber": { "label": "ber-", "name": "The subject does it, has it or is in it. No object needed.", "tables": [
+"ber": { "label": "ber-", "name": "The subject does it, has it or is in it. No object needed.", "caveat": "A noun can still follow some of them: *belajar bahasa* study a language, *bermain bola* play ball. But [ber-] verbs have no [di-] form, so to put that noun first you need another verb: *mempelajari* gives *bahasa itu dipelajari*, that language is studied.", "tables": [
 { "head": ["Use", "Pattern", "Examples"], "rows": [
 ["do", "[ber-] + action", "*berjalan* walk · *bermain* play · *belajar* study"],
 ["have", "[ber-] + thing", "*berwarna* have a colour · *beranak* have children, give birth"],
@@ -136,6 +136,7 @@
 { "word": "berbaju", "root": "baju", "breakdown": ["ber-", "baju"], "gloss_en": "to wear a shirt", "gloss_zh": "穿着衣服", "module_ref": "M2-ber" },
 { "word": "berlari", "root": "lari", "breakdown": ["ber-", "lari"], "gloss_en": "to run", "gloss_zh": "跑", "module_ref": "M2-ber" },
 { "word": "bercakap", "root": "cakap", "breakdown": ["ber-", "cakap"], "gloss_en": "to speak, talk", "gloss_zh": "说话", "module_ref": "M2-ber" },
+{ "word": "dipelajari", "root": "ajar", "breakdown": ["di-", "pel-", "ajar", "-i"], "gloss_en": "to be studied, learned", "gloss_zh": "被学习", "module_ref": "M2-pass", "dict": false },
 { "word": "berbasikal", "root": "basikal", "breakdown": ["ber-", "basikal"], "gloss_en": "to cycle", "gloss_zh": "骑脚车", "module_ref": "M2-ber" },
 { "word": "berjumpa", "root": "jumpa", "breakdown": ["ber-", "jumpa"], "gloss_en": "to meet", "gloss_zh": "见面", "module_ref": "M2-ber" },
 { "word": "berenang", "root": "renang", "breakdown": ["be-", "renang"], "gloss_en": "to swim", "gloss_zh": "游泳", "module_ref": "M2-ber" },
