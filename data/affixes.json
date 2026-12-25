@@ -9,10 +9,10 @@
 ["in pairs, one after another", "[ber-]…[-an]", "*berpasangan* in pairs · *berdatangan* arrive one after another"],
 ["take as a base", "[ber-] + thing + [-kan]", "*berdasarkan* based on (*dasar* base)"]
 ] },
-{ "caption": "Three shapes", "head": ["Shape", "When", "Examples"], "rows": [
-["[ber-]", "normally", "*berjalan* · *berwarna*"],
-["[be-]", "before r, or when the first syllable ends in -er", "*berenang* swim (*renang*) · *bekerja* work (*kerja*)"],
-["[bel-]", "with *ajar*", "*belajar* study"]
+{ "caption": "Three shapes", "head": ["Shape", "When", "Examples", "Why"], "rows": [
+["[ber-]", "normally", "*berjalan* · *berwarna*", "the usual form"],
+["[be-]", "before r, or when the first syllable ends in -er", "*berenang* swim (*renang*) · *bekerja* work (*kerja*)", "avoids two r sounds close together"],
+["[bel-]", "with *ajar*", "*belajar* study", "*ajar* ends in r, so the other r becomes l; a one-off"]
 ] },
 { "caption": "Why *bermain*, when *main* is already a verb?", "head": ["Root", "What [ber-] does", "Standard", "Spoken"], "rows": [
 ["a thing: *jalan* road, *kerja* work, *cakap* talk", "makes the verb", "*berjalan* · *bekerja* · *bercakap*", "*jalan* · *kerja* · *cakap*"],
@@ -27,7 +27,7 @@
 ["able to, mostly with *tidak*", "*tidak terangkat* cannot be lifted · *tidak terbaca* illegible"],
 ["most, with qualities", "*terbesar* biggest · *tertinggi* tallest"]
 ] } ],
-"notes": ["Before r the prefix is [te-]: *terasa* be felt (*rasa*)."] },
+"notes": ["Before r the prefix is [te-], so two r sounds do not meet: *terasa* be felt (*rasa*). Unlike [ber-], it usually keeps its r when the first syllable has -er: *tercermin* be reflected."] },
 "men": { "label": "meN-", "name": "Active verb, usually with an object. The capital N stands for a nasal that adapts to the next sound.", "caveat": "A few common ones take no object: *menangis* cry, *menari* dance, *membesar* grow bigger. Add [-kan] or [-i] and an object is expected: *membesarkan anak* bring up a child.", "tables": [
 { "caption": "The nasal rule", "key": "nasal", "head": ["Root starts with", "Prefix", "First letter", "Examples"], "rows": [
 ["p", "[mem-]", "**p drops**", "*pukul* → *memukul* hit"],
@@ -40,6 +40,7 @@
 ["l, m, n, ng, ny, r, w, y", "[me-]", "stays", "*lihat* → *melihat* see · *masak* → *memasak* cook"],
 ["one-syllable root", "[menge-]", "stays", "*cat* → *mengecat* paint"]
 ] },
+{"caption": "Why the prefix changes", "head": ["Shape", "Reason"], "rows": [["[mem-]", "m is made with the lips, like p and b (f and v use a lip too)."], ["[men-]", "n is made with the front of the tongue, like t and d. Before c and j it is said like *ny*, though spelled n."], ["[meng-]", "ng is made at the back, like k and g. A vowel or h gives the mouth nothing to copy, so ng is used."], ["[meny-]", "s is a front sound, so you would expect n. Historical linguists think it was once made further back, near c, and kept the partner of that group."], ["[me-]", "l, r, w, y and the nasals are already voiced and flowing, so no nasal is added."], ["p, t, k, s drop", "They are voiceless. At this join the nasal takes their place instead of standing next to them. c is voiceless too, but stays."]]},
 { "caption": "When p, t, k or s does not behave", "head": ["Case", "What happens", "Examples"], "rows": [
 ["consonant cluster in a loanword", "stays", "*proses* → *memproses* process · *stabil* → *menstabilkan* stabilise · *klasifikasi* → *mengklasifikasikan* classify"],
 ["kh and sy", "stay: each is one sound, not k or s", "*khianat* → *mengkhianati* betray · *syarat* → *mensyaratkan* stipulate"],
@@ -49,7 +50,7 @@
 ["one syllable, any first letter", "[menge-], nothing drops", "*bom* → *mengebom* bomb · *lap* → *mengelap* wipe · *had* → *mengehadkan* limit · *syak* → *mengesyaki* suspect"]
 ] } ],
 "notes": ["Memory aid: **p t k s** are the voiceless starters that vanish. [c] is voiceless too, but it stays.", "A prefix after [meN-] is not a root, so its p stays: *memperkenalkan* introduce. *Mempunyai* own is a fixed exception.", "*Fikir* think was once spelled *pikir* and still drops its first letter: *memikirkan* think about.", "*Kaji* has two verbs: *mengkaji* study, research, and *mengaji* recite the Quran."],
-"callout": { "lang": "KR", "title": "Compared with Korean and Italian", "items": ["The nasal shifts to where the next consonant is made, as in Italian _impossibile, indiretto_.", "Korean does the reverse and nasalises the stop itself: 국물 [궁물]."] } },
+"callout": { "lang": "KR", "title": "Compared with English, Italian, Mandarin and Korean", "items": ["The nasal shifts to where the next consonant is made, as in English _impossible, indirect_ and Italian _impossibile, indiretto_.", "Fast Mandarin does it too: 面包 _miànbāo_ often sounds like _miàmbāo_.", "Korean does the reverse and nasalises the stop itself: 국물 [궁물]."] } },
 "di": { "label": "di-", "name": "Object-first verb for he/she, they and named people. No sound changes at all.", "tables": [
 { "head": ["Active", "With di-", "Meaning"], "rows": [
 ["*menulis*", "*ditulis*", "be written: the t comes back"],
@@ -57,7 +58,7 @@
 ["*menyapu*", "*disapu*", "be swept: the s comes back"],
 ["*menggunakan*", "*digunakan*", "be used: [-kan] stays"]
 ] } ],
-"notes": ["[Di-] is also a quick test for the root: *ditadbir* has the same t as *mentadbir*, but *ditulis* brings back the t that *menulis* lost.", "The prefix [di-] is written together: *dibuat* made. The preposition *di* is written apart: *di rumah* at home."] },
+"notes": ["[Di-] is also a quick test for the root: *ditadbir* has the same t as *mentadbir*, but *ditulis* brings back the t that *menulis* lost.", "[Di-] ends in a vowel, so it joins any root with nothing to adjust, and so do [ke-] and [se-].", "The prefix [di-] is written together: *dibuat* made. The preposition *di* is written apart: *di rumah* at home."] },
 "kan-i": { "label": "-kan / -i", "name": "Both add an object. -kan moves something or makes it happen. -i aims at a place or person that stays put.", "tables": [
 { "head": ["Suffix", "Use", "Examples"], "rows": [
 ["[-kan]", "make it happen", "*tidur* → *menidurkan* put to sleep · *besar* → *membesarkan* enlarge, bring up"],
@@ -95,7 +96,7 @@
 ["No nasal before l, m, n, ng, ny, r, w, y", "*melawat* → *pelawat* visitor · *menyanyi* → *penyanyi* singer"],
 ["[pe-] without a nasal is a different prefix", "*pesakit* patient, but *penyakit* disease · *pesuruh* errand person, but *penyuruh* the one who gives the order · *petani* farmer (*bertani* to farm)"]
 ] } ],
-"notes": ["[peN-] follows the same nasal rule as [meN-]: *menulis* and *penulis*, *menyapu* and *penyapu*.", "Verbs in [be-] and [bel-] give [pe-] and [pel-]: *bekerja*, *pekerja*, *pekerjaan*; *belajar*, *pelajar*, *pelajaran*.", "That is why *pelajar* is a learner but *pengajar* is a teacher.",
+"notes": ["[peN-] follows the same nasal rule as [meN-], for the same reason: the nasal matches the next sound. So *menulis* and *penulis*, *menyapu* and *penyapu*.", "Verbs in [be-] and [bel-] give [pe-] and [pel-]: *bekerja*, *pekerja*, *pekerjaan*; *belajar*, *pelajar*, *pelajaran*.", "[per-] drops its r before r too, so that two r sounds do not meet: *rasa* → *perasaan* feeling.", "That is why *pelajar* is a learner but *pengajar* is a teacher.",
 "[juru-] in front of a word names a skilled job: *jurutera* engineer, *jururawat* nurse, *juruterbang* pilot, *jurugambar* photographer."] }
 },
 "rules": {
